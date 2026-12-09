@@ -12,6 +12,7 @@ Canais: Mente Próspera (MP), Fora do Mapa (FM), Corte Seco (CS), Modo Hype (MH)
   - Título "A We Pink inaugura nesta quinta-feira, 10/12, no centro de Caruaru", sumindo aos 5 s.
   - Só o fim foi cortado, logo depois da última fala. Legenda normal e qualidade original.
   - Enviado para revisão, sem publicar.
+  - v2: o título passou a ser IDÊNTICO à referência que o Diogo colocou em `0-Referencias` (Reel de concessionária, HB20): Montserrat Bold em caixa normal, caixas brancas justas, barra vermelha atrás e o texto deslizando de dentro da barra. **Esse é o novo padrão de título** (`ferramentas/video/editar.py`, estilo "deslizante").
 
 ## 08/12/2026 (propostas A, B e C aprovadas)
 - **A) Corte Seco no YouTube: parado.**
