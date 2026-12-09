@@ -2,8 +2,9 @@
 
 Estilo:
   - Título (padrão "deslizante", pedido em 09/12, copiado da referência Drive 0-Referencias/420fe98e…mp4):
-    Montserrat Bold em caixa normal, preto em caixas brancas justas, barra vermelha atrás; cada linha sai de
-    dentro da barra para a direita em ~1 s com desaceleração e volta para dentro antes de sumir (padrão 5 s).
+    Montserrat Bold em MAIÚSCULAS (pedido em 09/12; --titulo-minusculas desliga), preto em caixas brancas justas,
+    barra vermelha atrás; cada linha sai de dentro da barra para a direita em ~1 s com desaceleração e volta
+    para dentro antes de sumir (padrão: some aos 10 s).
     O estilo antigo (maiúsculas, caixas maiores, wipe) continua em --titulo-estilo caixa.
   - Legenda karaokê ~78% da altura: 1 a 3 palavras em maiúsculas, branco com contorno preto,
     palavra atual em vermelho (#E10600). Quebra em pontuação e pausas.
@@ -62,6 +63,8 @@ def titulo_deslizante(linhas, a):
     bx, by0, passo, bh, pad = 158 * s, 202 * s + 10 * s, 36.5 * s, 34 * s, 8 * s
     by0 = a.altura * (212 / 1280)
     caixas = []
+    if a.titulo_maiusculas:
+        linhas = [l.upper() for l in linhas]
     for i, l in enumerate(linhas):
         b = ft.getbbox(l)
         caixas.append(dict(txt=l, w=(b[2] - b[0]) + 2 * pad, ink0=b[0], y=by0 + i * passo))
@@ -184,7 +187,8 @@ if __name__ == '__main__':
     s = p.add_subparsers(dest='cmd', required=True)
     x = s.add_parser('transcrever'); x.add_argument('video'); x.add_argument('saida'); x.set_defaults(f=transcrever)
     x = s.add_parser('legendar'); x.add_argument('palavras'); x.add_argument('saida')
-    x.add_argument('--titulo', default=''); x.add_argument('--titulo-ate', type=float, default=5.0)
+    x.add_argument('--titulo', default=''); x.add_argument('--titulo-ate', type=float, default=10.0)
+    x.add_argument('--titulo-minusculas', dest='titulo_maiusculas', action='store_false', help='mantém maiúsculas/minúsculas como digitado')
     x.add_argument('--titulo-estilo', choices=['deslizante', 'caixa'], default='deslizante')
     x.add_argument('--titulo-dy', type=float, default=0.0, help='ajuste vertical do texto dentro da caixa (px na escala 720)')
     x.add_argument('--fim', type=float, required=True)
