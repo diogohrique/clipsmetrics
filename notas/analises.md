@@ -2,6 +2,13 @@
 
 As mais novas ficam no topo. Os números completos de cada dia estão em `relatorios/metricas/dados/`. Os relatórios semanais estão em `relatorios/semanal/`.
 
+## 09/12/2026: @diogohrique, conteúdo local (Caruaru) puxa alcance
+- We Pink em Caruaru, poucas horas depois de postar: 1.712 views, alcance 1.078, **40 compartilhamentos** (2,3% das views; os outros posts de dezembro ficaram em 0 a 4) e 60 curtidas.
+- Já é o melhor post de dezembro. O 2º melhor ("Um funcionário que ganha R$ 2 mil", 01/12) teve 1.489 views e 2 compartilhamentos.
+- O que puxa é o compartilhamento: gente de Caruaru manda para conhecidos. É o melhor sinal para atrair seguidores de fora.
+- Tempo médio de 9,9 s em 31 s de vídeo: o gancho segura, mas dá para encurtar.
+- Diogo: "2ª vez que falo de Caruaru e o vídeo vai bem". Proposta: uma série local fixa (ver conversa de 09/12).
+
 ## 09/12/2026: crescimento dos canais
 Medianas dos posts com 1 a 7 dias:
 
