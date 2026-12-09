@@ -6,3 +6,4 @@ client_secret*.json
 token*.json
 .dev.vars
 .wrangler/
+__pycache__/
