@@ -140,6 +140,16 @@ def main():
             p, s = res
             posts += p
             seg.setdefault(canal, {})[rede] = s
+    # Seguidores do TikTok: a página pública não traz, o Cut.Pro traz (followers_count).
+    try:
+        req = urllib.request.Request('https://api.cut.pro/api/v1/connections?platform=tiktok&limit=50',
+                                     headers={'X-Api-Key': 'injetada-pelo-proxy'})
+        tt = {c['username']: c.get('followers_count') for c in json.load(urllib.request.urlopen(req, timeout=60))['connections']}
+        for canal, c in CANAIS.items():
+            if c['tt'] and tt.get(c['tt']) is not None:
+                seg.setdefault(canal, {})['tiktok'] = tt[c['tt']]
+    except Exception as e:
+        erros.append(f'seguidores TikTok (Cut.Pro): {str(e)[:120]}')
     data = hoje.strftime('%Y-%m-%d')
     json.dump(posts, open(os.path.join(OUT, f'posts-{data}.json'), 'w'), ensure_ascii=False, indent=1)
     json.dump(seg, open(os.path.join(OUT, f'seguidores-{data}.json'), 'w'), ensure_ascii=False, indent=1)

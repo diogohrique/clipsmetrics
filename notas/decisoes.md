@@ -1,0 +1,50 @@
+# Decisões dos canais
+
+Registro com data de tudo o que o Diogo decidiu. A rotina diária lê este arquivo. Toda decisão nova entra aqui, no topo, no mesmo dia, com commit e push.
+
+Canais: Mente Próspera (MP), Fora do Mapa (FM), Corte Seco (CS), Modo Hype (MH), Casos de Crime (CC) e o perfil pessoal @diogohrique.
+
+## 09/12/2026
+- **Nada se perde:** scripts, dados, notas e análises ficam no GitHub (branch `main`). A rotina termina sempre com commit e push. Credenciais nunca vão para o repositório.
+- **Painel "Central dos Canais"** voltou a ser gerado por `ferramentas/painel/gerar.py`, a partir dos dados coletados. As partes escritas à mão ficam em `relatorios/painel/manual.json`.
+- **Vídeos finais editados** vão para a pasta `2-Editados` do Drive (dentro de `Diogo/`).
+- **We Pink (Caruaru, inauguração em 10/12):**
+  - Título "A We Pink inaugura nesta quinta-feira, 10/12, no centro de Caruaru", sumindo aos 5 s.
+  - Só o fim foi cortado, logo depois da última fala. Legenda normal e qualidade original.
+  - Enviado para revisão, sem publicar.
+
+## 08/12/2026 (propostas A, B e C aprovadas)
+- **A) Corte Seco no YouTube: parado.**
+  - Os itens futuros de YouTube foram apagados.
+  - O CS segue 3/dia só no TikTok e no Instagram.
+- **B) Fora do Mapa no YouTube:**
+  - Descanso até 12/12.
+  - A partir de 13/12: 2/dia só no YouTube, com curiosidades avulsas de outros países, sem "Parte N".
+  - Fontes: Coreia do Norte, Lapônia, Somália, Rússia, Japão, país mais desenvolvido, Suíça e Gibraltar.
+  - Comparar as views por volta de 20/12.
+  - TikTok e IG continuam com o Turcomenistão.
+- **C) Casos de Crime:**
+  - Esposa Perversa curta: P1–3 em 12/12 e P4–6 com os ganchos mais fortes (água no velório, selfie no caixão, arrumada após o crime).
+  - Depois disso, só cortes com nota ≥8 e sem cenas fortes, até ~P12.
+  - Em seguida, "Caso Filho Herói" (nwKoykBXhgc). Reserva: "Maníaco do DF".
+  - O IG fica 3 partes atrás do TikTok.
+- **Horários:**
+  - Um horário diferente todo dia, com um post em cada faixa: 10h–13h30, 14h–17h30 e 18h–21h45.
+  - Os minutos nunca são :00, :15, :30 ou :45.
+  - Cada horário fica a pelo menos 20 min de todos os horários do dia anterior do mesmo canal.
+  - Pelo menos 6 min entre canais.
+- **Recurso das recompensas do TikTok do CC: recusado.** Reaplicar por volta de janeiro.
+
+## Antes (resumo)
+- **25/11:** 3 vídeos/dia em todas as redes. No TikTok, os zerados caíram de 58–72% para 0–11%.
+- **27/11:** Ícaro de Carvalho foi tirado do MP, porque zerava.
+- **02/12:** o programa de recompensas do TikTok do CC foi recusado. As views caíram ~92% desde 29/11.
+- **Sempre valem:**
+  - Nunca narração de IA.
+  - Vídeo novo só com ok do Diogo, com teto de 120 créditos/dia.
+  - Publicar no Instagram pessoal só com "pode postar" no chat.
+  - Não responder comentários nem DMs do @diogohrique.
+  - Só mexer na pasta `Diogo/` do Drive e nunca abrir a planilha SENHAS.
+  - O IG do MP está "não recomendado" (conteúdo não original); esperar decisão do Diogo.
+
+A rotina diária completa, com conexões, legendas e séries, está em `notas/rotina.md`.
