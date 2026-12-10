@@ -2,6 +2,13 @@
 
 As mais novas ficam no topo. Os números completos de cada dia estão em `relatorios/metricas/dados/`. Os relatórios semanais estão em `relatorios/semanal/`.
 
+## 10/12/2026: rotina
+- **@diogohrique no Instagram:** 174 → 215 seguidores (+41) depois da We Pink (17,4 mil views e 407 compartilhamentos em cerca de 1 dia).
+- **Modo Hype no Instagram caiu:** mediana de 116 para 28 views e zerados de 22% para 39%. A saga God of War cansou no IG. O YouTube do MH segue bem (mediana 1.012; o melhor é o mapa do GTA 6, com 3.180).
+- **Casos de Crime no Instagram:** zerados de 4% para 19%, nas partes finais da Suzane.
+- **Instagram do MP e do CS:** continuam mortos (89% e 94% de zerados). Os dois têm cerca de 1 seguidor.
+- **TikTok de todos os canais de cortes:** 0% de zerados, medianas entre 427 e 745.
+
 ## 09/12/2026: @diogohrique, conteúdo local (Caruaru) puxa alcance
 - We Pink em Caruaru, poucas horas depois de postar: 1.712 views, alcance 1.078, **40 compartilhamentos** (2,3% das views; os outros posts de dezembro ficaram em 0 a 4) e 60 curtidas.
 - Já é o melhor post de dezembro. O 2º melhor ("Um funcionário que ganha R$ 2 mil", 01/12) teve 1.489 views e 2 compartilhamentos.
