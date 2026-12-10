@@ -9,7 +9,8 @@ Estilo:
   - Legenda karaokê ~78% da altura: 1 a 3 palavras em maiúsculas, branco com contorno preto,
     palavra atual em vermelho (#E10600). Quebra em pontuação e pausas.
   - Barra de progresso vermelha crescendo no rodapé.
-  - Sem cortes no meio; só corta o fim se pedido. Qualidade original (HEVC 10 bits, HDR HLG, 60 fps).
+  - Cortes: não há padrão; seguem o pedido de cada vídeo (a We Pink teve só o fim cortado, a pedido).
+    Qualidade original (HEVC 10 bits, HDR HLG, 60 fps).
 
 Uso:
   1) transcrever:  python3 ferramentas/video/editar.py transcrever bruto.mov palavras.json
