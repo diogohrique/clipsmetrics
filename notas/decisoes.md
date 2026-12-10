@@ -51,3 +51,9 @@ Canais: Mente Próspera (MP), Fora do Mapa (FM), Corte Seco (CS), Modo Hype (MH)
   - O IG do MP está "não recomendado" (conteúdo não original); esperar decisão do Diogo.
 
 A rotina diária completa, com conexões, legendas e séries, está em `notas/rotina.md`.
+
+## 10/12 — Reels do salário repostado como Trial Reel (teste)
+- Pedido do usuário: "Pega o reels do salário e posta no teste dnv".
+- Fonte: Drive 2-Editados/02 - Quanto custa um funcionario (v2 POSTADO). Arquivo era 8-bit com etiqueta HLG errada; etiqueta trocada pra bt709 sem recomprimir (h264_metadata, -c copy). Tonemap deixava a imagem lavada — não usar quando o arquivo é 8-bit com flag HLG.
+- Postado 10/12 10:07 BRT como Trial Reel, graduation_strategy=MANUAL (primeiro teste real de trial_params em ig.py — funcionou): https://www.instagram.com/reel/DgxOVM5hoJ0/ (media 18418994806093907). Só aparece pra não-seguidores; promover pro perfil é manual no app.
+- Original (01/12): https://www.instagram.com/reel/Dga_rwwRi6h/ — 1.489 views.
