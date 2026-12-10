@@ -60,3 +60,10 @@ A rotina diária completa, com conexões, legendas e séries, está em `notas/ro
 - 10/12 (depois): pedido "Corrige tb o título, no nosso padrão feito ontem". Refeito do bruto (Drive 1-…/02…/IMG_9571.MOV) como v3: mesmos 7 cortes da v2 (achados por correlação de áudio; trechos do bruto em s: 12.039–17.106, 22.317–27.283, 32.332–35.632, 38.818–42.485, 56.185–60.452, 73.69–77.79, 77.958–80.581), título deslizante "ELE GANHA R$ 2 MIL / PRA EMPRESA / CUSTA MUITO MAIS", legenda karaokê, barra de progresso, HEVC 10-bit HLG 1080x1920 30 fps. Em 2-Editados/02…/v3. Aguardando aprovação antes de postar.
 - Dica técnica: cortar vários trechos com trim num filter_complex estoura a memória; cortar trecho a trecho e juntar com concat.
 - 10/12 10:37 BRT: v3 postada como Trial Reel (MANUAL), versão IG 1080x1920 H.264 SDR (tonemap hable, ~7.6 Mbps): https://www.instagram.com/reel/DgxRuJnAPIo/ (media 18030463889869040). O trial anterior (DgxOVM5hoJ0, título antigo) o usuário apaga pelo app.
+
+## 10/12 — We Pink inauguração (vídeo 2 da série Caruaru)
+- Bruto: Drive 1-Brutos/IMG_9680.MOV (4K60 HLG, 26,2 s). Corte só no fim (24,7 s, depois de "ficou linda a loja"), a pedido.
+- Título deslizante "A WE PINK INAUGUROU / EM CARUARU / E OLHA ESSA FILA"; legenda karaokê com trocas Wepick→We Pink, pila→fila.
+- Arquivos em 2-Editados: "WePink - Inauguracao - v1.mp4" (4K HDR) e "… - Instagram (1080p60).mp4".
+- Postado 10/12 15:06 BRT como Trial Reel MANUAL, aprovado pelo usuário ("pode postar no teste"): https://www.instagram.com/reel/DgxwfAmh1h5/ (media 18122249479805924).
+- Decisão: não repostar a We Pink de ontem como teste (vídeo ainda distribuindo, assunto datado, risco de conteúdo repetido); em vez disso, gravar a continuação.
