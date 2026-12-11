@@ -4,6 +4,10 @@ Registro com data de tudo o que o Diogo decidiu. A rotina diária lê este arqui
 
 Canais: Mente Próspera (MP), Fora do Mapa (FM), Corte Seco (CS), Modo Hype (MH), Casos de Crime (CC) e o perfil pessoal @diogohrique.
 
+## 11/12/2026 (noite) — @diogohrique vira perfil de Caruaru
+- Diogo decidiu trabalhar Caruaru de forma geral no perfil pessoal (não só comércio). Contexto: We Pink 19,8 mil views/443 compart.; Casas Bahia 30,4 mil views/350 compart./178 coment.; perfil 174 → 317 seguidores em 3 dias (09–11/12).
+- Próximo vídeo sugerido: "O centro de Caruaru morreu mesmo?" gravado no sábado 13/12 (movimento de Natal), com um lojista que está indo bem.
+
 ## 11/12/2026
 - **Fora do Mapa (TikTok + IG):** depois do Turcomenistão (fim em P49, 15/12), segue com **Colômbia** (Aldinho, sobra da série de novembro, a partir de P14). Só ~12 cortes com nota ≥5: avisar antes de acabar.
 - **Modo Hype:** depois de God of War (fim em P33, 15/12), segue com a **Saga Resident Evil** (PeeWee, 33 cortes prontos, sem custo).
