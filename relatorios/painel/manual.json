@@ -3,13 +3,13 @@
  "alertas": [
   {
    "nivel": "bom",
-   "titulo": "We Pink em Caruaru explodiu no Instagram pessoal",
-   "detalhe": "17,4 mil views e 407 compartilhamentos em ~1 dia; +41 seguidores (174 → 215)."
+   "titulo": "Série Caruaru puxando seguidores no @diogohrique",
+   "detalhe": "We Pink: 19,8 mil views e 443 compartilhamentos. Teste da inauguração (10/12): 3,6 mil views e 37 compartilhamentos em ~18 h. Perfil: 215 → 231 seguidores (+16 em 1 dia)."
   },
   {
    "nivel": "atencao",
    "titulo": "Modo Hype · Instagram caiu",
-   "detalhe": "Mediana de 116 para 28 views e zerados de 22% para 39% em um dia (saga God of War no IG)."
+   "detalhe": "Mediana do IG em 20 views e 44% zerados (saga God of War). A saga acaba em ~2 dias (P33 em 15/12); próxima fonte precisa de ok."
   },
   {
    "nivel": "critico",
@@ -30,6 +30,11 @@
    "nivel": "atencao",
    "titulo": "YouTube do Fora do Mapa em pausa até 12/12",
    "detalhe": "A partir de 13/12: 2/dia só no YT, curiosidades avulsas de outros países, sem 'Parte N'. Comparar ~20/12."
+  },
+  {
+   "nivel": "atencao",
+   "titulo": "Turcomenistão quase no fim (FM TikTok + IG)",
+   "detalhe": "P49 em 15/12; restam ~13 cortes fracos (notas 4–6). Próximo: Colômbia (Aldinho) ou outra fonte, com ok do Diogo."
   }
  ],
  "campeonatos": [
@@ -67,6 +72,13 @@
  "tarefas": [
   {
    "quem": "Você",
+   "tarefa": "Promover para o perfil o teste da inauguração da We Pink (3,6 mil views em 18 h)",
+   "prazo": "hoje",
+   "status": "pendente",
+   "id": "promover-teste-inauguracao"
+  },
+  {
+   "quem": "Você",
    "tarefa": "Refazer o login do YouTube @odiogohenrique (link enviado no chat em 09/12)",
    "prazo": "quando puder",
    "status": "pendente",
@@ -74,9 +86,9 @@
   },
   {
    "quem": "Você",
-   "tarefa": "Gravar vídeos da série Caruaru (ideias no chat de 10/12)",
+   "tarefa": "Série Caruaru: 2 vídeos postados (We Pink e inauguração). Gravar os próximos.",
    "prazo": "esta semana",
-   "status": "pendente",
+   "status": "em andamento",
    "id": "gravar-caruaru"
   },
   {
@@ -118,38 +130,38 @@
  "estoque": [
   {
    "canal": "Casos de Crime",
-   "agendado_ate": "2026-12-14",
+   "agendado_ate": "2026-12-15",
    "cortes_prontos": 100,
    "dura_ate": "fim de dezembro",
-   "obs": "Esposa Perversa P9 em 14/12 (TT/YT), IG P6. Restam ~3 cortes nota ≥8 sem cena forte até ~P12; depois Caso Filho Herói (93 cortes). Reserva: Maníaco do DF."
+   "obs": "Esposa Perversa termina em P12 em 15/12 (TT/YT); IG P9. Próximo: Caso Filho Herói (93 cortes) a partir de 16/12. Reserva: Maníaco do DF."
   },
   {
    "canal": "Fora do Mapa",
-   "agendado_ate": "2026-12-14",
+   "agendado_ate": "2026-12-15",
    "cortes_prontos": 520,
    "dura_ate": "fim de dezembro",
-   "obs": "TT+IG: Turcomenistão P46 em 14/12 (restam ~16 cortes, os melhores já foram). YT: avulsos (Coreia do Norte, Lapônia, Somália, Rússia...)."
+   "obs": "TT+IG: Turcomenistão P49 em 15/12 (restam ~13 cortes fracos). YT: avulsos (15/12: Gibraltar e Suíça)."
   },
   {
    "canal": "Corte Seco",
    "agendado_ate": "2026-12-22",
    "cortes_prontos": 1000,
    "dura_ate": "janeiro",
-   "obs": "3/dia só TikTok + IG. Horários fixos antigos de 13–22/12 são remarcados na janela de 5 dias. Horários de 14/12 já remarcados na regra nova."
+   "obs": "3/dia só TikTok + IG. Horários fixos antigos são remarcados na janela de 5 dias (até 15/12 já na regra nova)."
   },
   {
    "canal": "Mente Próspera",
    "agendado_ate": "2026-12-22",
    "cortes_prontos": 600,
    "dura_ate": "23/12 (fim da Angela)",
-   "obs": "Angela (Karina Bacchi) 3/dia. Horários de 14/12 já remarcados na regra nova."
+   "obs": "Angela (Karina Bacchi) 3/dia. Horários até 15/12 já na regra nova."
   },
   {
    "canal": "Modo Hype",
-   "agendado_ate": "2026-12-14",
+   "agendado_ate": "2026-12-15",
    "cortes_prontos": 530,
    "dura_ate": "fim de dezembro",
-   "obs": "God of War P30 em 14/12; restam ~8 cortes da saga. Só IG + YouTube."
+   "obs": "God of War P33 em 15/12; restam ~5 cortes fracos. Só IG + YouTube."
   }
  ],
  "testes": [
@@ -158,7 +170,14 @@
    "inicio": "2026-12-09",
    "fim": "2026-12-23",
    "status": "em andamento",
-   "resultado": "1º vídeo (We Pink): 17,4 mil views, 407 compartilhamentos, +41 seguidores."
+   "resultado": "We Pink 09/12: 19,8 mil views, 443 compartilhamentos. Inauguração 10/12 (teste): 3,6 mil views em 18 h. Seguidores 174 → 231."
+  },
+  {
+   "teste": "Reels de teste (só não seguidores) no @diogohrique",
+   "inicio": "2026-12-10",
+   "fim": "2026-12-17",
+   "status": "em andamento",
+   "resultado": "Salário v3: 162 views. Inauguração We Pink: 3.609 views, 37 compartilhamentos."
   },
   {
    "teste": "Horários diferentes todo dia (faixas, minutos quebrados, ≥20 min do dia anterior)",

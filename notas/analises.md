@@ -2,6 +2,11 @@
 
 As mais novas ficam no topo. Os números completos de cada dia estão em `relatorios/metricas/dados/`. Os relatórios semanais estão em `relatorios/semanal/`.
 
+## 11/12/2026
+- **@diogohrique:** 215 → 231 seguidores em 1 dia. We Pink (09/12) chegou a 19.805 views e 443 compartilhamentos, mas desacelerou. O reels de teste da inauguração (10/12) fez 3.609 views e 37 compartilhamentos em ~18 h, só para não seguidores. Já o teste do salário v3 fez só 162 views. Conclusão: o tema local (Caruaru) é o que puxa; conteúdo genérico de finanças, mesmo como teste, não.
+- **Canais (7 dias):** YouTube segue o melhor canal de views (CC 1.073, MP 1.026, MH 1.011 de mediana). Instagram do CS (94% zerados) e do MP (83%) continuam mortos. YouTube do FM com 92% zerados (posts antigos do Turcomenistão; os avulsos começam em 13/12).
+- **Estoque:** Turcomenistão e God of War acabam em ~2 dias (só restam cortes nota 4–6). Fontes possíveis já no Cut.Pro: Colômbia (Aldinho, Q7J0U45QXQ8) para o FM; sagas PeeWee (Resident Evil, The Last of Us, Silent Hill, Dead Space, GTA) para o MH — precisam de ok do Diogo se gerarem custo.
+
 ## 10/12/2026: rotina
 - **@diogohrique no Instagram:** 174 → 215 seguidores (+41) depois da We Pink (17,4 mil views e 407 compartilhamentos em cerca de 1 dia).
 - **Modo Hype no Instagram caiu:** mediana de 116 para 28 views e zerados de 22% para 39%. A saga God of War cansou no IG. O YouTube do MH segue bem (mediana 1.012; o melhor é o mapa do GTA 6, com 3.180).
