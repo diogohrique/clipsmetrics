@@ -81,3 +81,4 @@ A rotina diária completa, com conexões, legendas e séries, está em `notas/ro
 - 11/12 10:58 BRT: Casas Bahia postado no IG @diogohrique como reels NORMAL (não teste), a pedido ("no insta pode postar no normal já"): https://www.instagram.com/reel/Dgz416YNm1l/ (media 17993199054087110).
 - 11/12: Casas Bahia postado no TikTok pessoal (conexão 130323197031219200) pelo Cut.Pro. Novo caminho para vídeo pronto: POST /videos/upload {file_name,file_size,destination:'editor'} → PUT no upload_url → POST /videos/upload/complete {video_id,file_name,duration,width,height,destination:'editor'} → edit_id (sem custo) → POST /posts. Post 133932325020499968, completed.
 - YouTube pessoal: link de login reenviado (mesmo PKCE salvo). Depois do login, subir Casas Bahia, We Pink v3 e inauguração.
+- 11/12: YouTube @odiogohenrique reconectado pela API oficial (upload + leitura + Analytics). Casas Bahia v1 4K HDR publicado: https://youtube.com/shorts/gJXxhqJEp7k
