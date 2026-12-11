@@ -2,6 +2,11 @@
 
 As mais novas ficam no topo. Os números completos de cada dia estão em `relatorios/metricas/dados/`. Os relatórios semanais estão em `relatorios/semanal/`.
 
+## 11/12/2026 (tarde) — Casas Bahia viralizou com críticas
+- IG (~3 h): 11.125 views, 301 curtidas, 63 comentários, 23 salvamentos, só 3 compartilhamentos. Perfil 231 → 265 (+34). TikTok 134 views, 0 comentários; YouTube 0 views ainda.
+- Comentários IG (48 principais): ~1/3 "fala fácil, aluga você" (o mais curtido, 51 curtidas: "na teoria é massa, na prática o bicho pega"; aluguel do ponto citado entre 10 e 30 mil); ~1/4 política ("faz o L", petista/bolsonarista) mesmo com o vídeo dizendo que não era sobre governo; ~1/5 debate online x loja física (preço na internet bem menor) — a conversa mais rica, com várias respostas entre os próprios seguidores; ~1/5 apoio (👏, persistência, otimismo); resto pessimismo econômico (juros, impostos, split payment).
+- Leitura: a crítica principal é ao "eu vejo oportunidade" sem dizer oportunidade pra quem e com que conta. Polêmica está gerando alcance e seguidores. Melhor resposta: vídeo de continuação com números (aluguel do ponto, online x físico), não discussão nos comentários.
+
 ## 11/12/2026
 - **@diogohrique:** 215 → 231 seguidores em 1 dia. We Pink (09/12) chegou a 19.805 views e 443 compartilhamentos, mas desacelerou. O reels de teste da inauguração (10/12) fez 3.609 views e 37 compartilhamentos em ~18 h, só para não seguidores. Já o teste do salário v3 fez só 162 views. Conclusão: o tema local (Caruaru) é o que puxa; conteúdo genérico de finanças, mesmo como teste, não.
 - **Canais (7 dias):** YouTube segue o melhor canal de views (CC 1.073, MP 1.026, MH 1.011 de mediana). Instagram do CS (94% zerados) e do MP (83%) continuam mortos. YouTube do FM com 92% zerados (posts antigos do Turcomenistão; os avulsos começam em 13/12).
