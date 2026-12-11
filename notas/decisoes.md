@@ -4,6 +4,11 @@ Registro com data de tudo o que o Diogo decidiu. A rotina diária lê este arqui
 
 Canais: Mente Próspera (MP), Fora do Mapa (FM), Corte Seco (CS), Modo Hype (MH), Casos de Crime (CC) e o perfil pessoal @diogohrique.
 
+## 11/12/2026
+- **Fora do Mapa (TikTok + IG):** depois do Turcomenistão (fim em P49, 15/12), segue com **Colômbia** (Aldinho, sobra da série de novembro, a partir de P14). Só ~12 cortes com nota ≥5: avisar antes de acabar.
+- **Modo Hype:** depois de God of War (fim em P33, 15/12), segue com a **Saga Resident Evil** (PeeWee, 33 cortes prontos, sem custo).
+- **Vídeo Casas Bahia (Caruaru):** padrão de edição (título deslizante, karaokê, barra), cortando só o final. Áudio gravado andando na rua com muito ruído de trânsito: passou por limpeza (passa-alta, redução de ruído, compressão e volume -14 LUFS).
+
 ## 09/12/2026
 - **Nada se perde:** scripts, dados, notas e análises ficam no GitHub (branch `main`). A rotina termina sempre com commit e push. Credenciais nunca vão para o repositório.
 - **Painel "Central dos Canais"** voltou a ser gerado por `ferramentas/painel/gerar.py`, a partir dos dados coletados. As partes escritas à mão ficam em `relatorios/painel/manual.json`.
