@@ -72,3 +72,9 @@ A rotina diária completa, com conexões, legendas e séries, está em `notas/ro
 - Arquivos em 2-Editados: "WePink - Inauguracao - v1.mp4" (4K HDR) e "… - Instagram (1080p60).mp4".
 - Postado 10/12 15:06 BRT como Trial Reel MANUAL, aprovado pelo usuário ("pode postar no teste"): https://www.instagram.com/reel/DgxwfAmh1h5/ (media 18122249479805924).
 - Decisão: não repostar a We Pink de ontem como teste (vídeo ainda distribuindo, assunto datado, risco de conteúdo repetido); em vez disso, gravar a continuação.
+
+## 11/12 — Casas Bahia Caruaru (vídeo 3 da série Caruaru)
+- Bruto: 1-Brutos/IMG_9685.MOV (4K 29,97 fps HLG, 82 s). Corte só no fim (80,8 s, depois de "vamos pra frente").
+- Áudio de rua com muito trânsito: limpeza com highpass 110 Hz, afftdn nr=14 nf=-32, +3 dB em 3 kHz, compressor 3:1, loudnorm -14 LUFS.
+- Legendas: Caruaro→Caruaru, começo→comércio (3x, pelo contexto), "ir existir"→desistir, "E quando"→Enquanto, "ainda sim"→ainda assim — confirmar com o usuário.
+- Título "A CASAS BAHIA FECHOU / NO CENTRO DE CARUARU / E EU VEJO OPORTUNIDADE". Arquivos em 2-Editados (v1 4K e v1 Instagram 1080p). Aguardando aprovação.
