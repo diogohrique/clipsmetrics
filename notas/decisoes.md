@@ -78,3 +78,6 @@ A rotina diária completa, com conexões, legendas e séries, está em `notas/ro
 - Áudio de rua com muito trânsito: limpeza com highpass 110 Hz, afftdn nr=14 nf=-32, +3 dB em 3 kHz, compressor 3:1, loudnorm -14 LUFS.
 - Legendas: Caruaro→Caruaru, começo→comércio (3x, pelo contexto), "ir existir"→desistir, "E quando"→Enquanto, "ainda sim"→ainda assim — confirmar com o usuário.
 - Título "A CASAS BAHIA FECHOU / NO CENTRO DE CARUARU / E EU VEJO OPORTUNIDADE". Arquivos em 2-Editados (v1 4K e v1 Instagram 1080p). Aguardando aprovação.
+- 11/12 10:58 BRT: Casas Bahia postado no IG @diogohrique como reels NORMAL (não teste), a pedido ("no insta pode postar no normal já"): https://www.instagram.com/reel/Dgz416YNm1l/ (media 17993199054087110).
+- 11/12: Casas Bahia postado no TikTok pessoal (conexão 130323197031219200) pelo Cut.Pro. Novo caminho para vídeo pronto: POST /videos/upload {file_name,file_size,destination:'editor'} → PUT no upload_url → POST /videos/upload/complete {video_id,file_name,duration,width,height,destination:'editor'} → edit_id (sem custo) → POST /posts. Post 133932325020499968, completed.
+- YouTube pessoal: link de login reenviado (mesmo PKCE salvo). Depois do login, subir Casas Bahia, We Pink v3 e inauguração.
