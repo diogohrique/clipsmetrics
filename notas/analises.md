@@ -2,6 +2,11 @@
 
 As mais novas ficam no topo. Os números completos de cada dia estão em `relatorios/metricas/dados/`. Os relatórios semanais estão em `relatorios/semanal/`.
 
+## 12/12/2026
+- **@diogohrique:** IG 231 → 542 seguidores em 1 dia. Casas Bahia (11/12): 95.099 views, 985 compartilhamentos, 555 comentários, 167 salvamentos. Polêmica local com opinião de empresário = maior alcance do perfil até hoje. Teste da inauguração: 5.847 views (não foi promovido). TikTok (575 views/7d) e YouTube pessoal (15 inscritos) ainda pequenos: o público de Caruaru está no Instagram.
+- **Canais:** estáveis. YouTube segue o melhor (CC/MP/MH ~1.000 de mediana). IG do CS (94% zerados), MP (78%) e MH (50%) fracos. YT do FM 90% zerados (os avulsos começam em 13/12).
+- **Estoque:** Colômbia acaba ~18/12 (só ~5 cortes fracos depois de 16/12); precisa de próxima fonte para o FM.
+
 ## 11/12/2026 (tarde) — Casas Bahia viralizou com críticas
 - IG (~3 h): 11.125 views, 301 curtidas, 63 comentários, 23 salvamentos, só 3 compartilhamentos. Perfil 231 → 265 (+34). TikTok 134 views, 0 comentários; YouTube 0 views ainda.
 - Comentários IG (48 principais): ~1/3 "fala fácil, aluga você" (o mais curtido, 51 curtidas: "na teoria é massa, na prática o bicho pega"; aluguel do ponto citado entre 10 e 30 mil); ~1/4 política ("faz o L", petista/bolsonarista) mesmo com o vídeo dizendo que não era sobre governo; ~1/5 debate online x loja física (preço na internet bem menor) — a conversa mais rica, com várias respostas entre os próprios seguidores; ~1/5 apoio (👏, persistência, otimismo); resto pessimismo econômico (juros, impostos, split payment).
