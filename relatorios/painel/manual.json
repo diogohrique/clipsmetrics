@@ -3,13 +3,13 @@
  "alertas": [
   {
    "nivel": "bom",
-   "titulo": "Casas Bahia viralizou: @diogohrique passou de 500 seguidores",
-   "detalhe": "Casas Bahia (11/12): 95 mil views, 985 compartilhamentos, 555 comentários (muita crítica). Perfil IG: 231 → 542 em 1 dia. Foco agora: Caruaru em geral."
+   "titulo": "Casas Bahia viralizou: @diogohrique chegou a 584 seguidores",
+   "detalhe": "Casas Bahia (11/12): 109 mil views no IG, 4,9 mil no YouTube. Perfil IG: 231 → 584 em 2 dias. Foco agora: Caruaru em geral."
   },
   {
    "nivel": "atencao",
    "titulo": "Modo Hype · Instagram caiu",
-   "detalhe": "Mediana IG 12 views e 50% zerados. Resident Evil começa em 16/12 (33 cortes)."
+   "detalhe": "Mediana IG 2 views e 56% zerados. Resident Evil começa em 16/12 (P4–6 em 17/12)."
   },
   {
    "nivel": "critico",
@@ -34,7 +34,7 @@
   {
    "nivel": "atencao",
    "titulo": "Fora do Mapa: Colômbia começou (TikTok + IG)",
-   "detalhe": "Colômbia P14–16 em 16/12. Restam ~5 cortes fracos (2 dias): escolher próxima fonte até 14/12."
+   "detalhe": "Colômbia P14–19 agendada (16–17/12). Restam ~5 cortes fracos (até 19/12): escolher próxima fonte até 14/12."
   }
  ],
  "campeonatos": [
@@ -130,38 +130,38 @@
  "estoque": [
   {
    "canal": "Casos de Crime",
-   "agendado_ate": "2026-12-16",
+   "agendado_ate": "2026-12-17",
    "cortes_prontos": 100,
    "dura_ate": "fim de dezembro",
-   "obs": "Caso Filho Herói P1–3 em 16/12 (TT/YT; 90 cortes restantes). IG: Esposa Perversa P10–12 em 16/12, depois Filho Herói."
+   "obs": "Filho Herói P1–6 até 17/12 (TT/YT; 87 cortes restantes). IG: Esposa Perversa termina em 16/12; Filho Herói P1–3 em 17/12."
   },
   {
    "canal": "Fora do Mapa",
-   "agendado_ate": "2026-12-16",
+   "agendado_ate": "2026-12-17",
    "cortes_prontos": 520,
    "dura_ate": "fim de dezembro",
-   "obs": "TT+IG: Colômbia P14–16 em 16/12, restam ~5 cortes. YT: avulsos (16/12: Japão e Islândia)."
+   "obs": "TT+IG: Colômbia até P19 em 17/12, restam ~5 cortes. YT: avulsos (17/12: Coreia do Norte e Lapônia)."
   },
   {
    "canal": "Corte Seco",
    "agendado_ate": "2026-12-22",
    "cortes_prontos": 1000,
    "dura_ate": "janeiro",
-   "obs": "3/dia só TikTok + IG. Horários fixos antigos são remarcados na janela de 5 dias (até 15/12 já na regra nova)."
+   "obs": "3/dia só TikTok + IG. Horários fixos antigos são remarcados na janela de 5 dias (até 17/12 já na regra nova)."
   },
   {
    "canal": "Mente Próspera",
    "agendado_ate": "2026-12-22",
    "cortes_prontos": 600,
    "dura_ate": "23/12 (fim da Angela)",
-   "obs": "Angela (Karina Bacchi) 3/dia. Horários até 15/12 já na regra nova."
+   "obs": "Angela (Karina Bacchi) 3/dia. Horários até 17/12 já na regra nova."
   },
   {
    "canal": "Modo Hype",
-   "agendado_ate": "2026-12-16",
+   "agendado_ate": "2026-12-17",
    "cortes_prontos": 530,
    "dura_ate": "fim de dezembro",
-   "obs": "Resident Evil P1–3 em 16/12 (30 cortes restantes, ~10 dias). Só IG + YouTube."
+   "obs": "Resident Evil P1–6 até 17/12 (~27 cortes restantes, ~9 dias). Só IG + YouTube."
   }
  ],
  "testes": [
@@ -170,7 +170,7 @@
    "inicio": "2026-12-09",
    "fim": "2026-12-23",
    "status": "em andamento",
-   "resultado": "We Pink 20,5 mil views. Casas Bahia 95 mil views, 985 compart. Seguidores IG 174 → 542 (09–12/12)."
+   "resultado": "We Pink 20,5 mil views. Casas Bahia 109 mil views no IG. Seguidores IG 174 → 584 (09–13/12)."
   },
   {
    "teste": "Reels de teste (só não seguidores) no @diogohrique",

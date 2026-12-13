@@ -55,3 +55,9 @@ Medianas dos posts com 1 a 7 dias:
 
 ## Sem dados ainda
 - **YouTube Analytics** (% assistido, inscritos ganhos e perdidos): precisa reconectar o OAuth do YouTube. Hoje o saldo de inscritos sai das fotos diárias.
+
+## 13/12
+- Agendado 17/12 (14 posts): Filho Herói P4–6 (TT/YT), CC IG Filho Herói P1–3, Colômbia P17–19, FM YT Coreia do Norte + Lapônia (Estevam Pelo Mundo), Resident Evil P4–6. MP/CS 17/12 remarcados pela ordem (MP 11:20/15:21/19:29, CS 11:38/15:54/21:41).
+- Casas Bahia: 109 mil views no IG, 4,9 mil no YouTube. Seguidores IG @diogohrique 542 → 584.
+- Zerados IG (7 dias): CS 94%, MP 78%, MH 56%, CC 39%, FM 0%. TikTok sem zerados.
+- Colômbia: depois da P19 restam ~5 cortes (até 19/12). Fonte nova ainda não escolhida.
