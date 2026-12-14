@@ -61,3 +61,10 @@ Medianas dos posts com 1 a 7 dias:
 - Casas Bahia: 109 mil views no IG, 4,9 mil no YouTube. Seguidores IG @diogohrique 542 → 584.
 - Zerados IG (7 dias): CS 94%, MP 78%, MH 56%, CC 39%, FM 0%. TikTok sem zerados.
 - Colômbia: depois da P19 restam ~5 cortes (até 19/12). Fonte nova ainda não escolhida.
+
+## 14/12
+- Agendado 18/12 (14 posts): Filho Herói P7–9 (TT/YT), CC IG Filho Herói P4–6, Colômbia P20–22, FM YT Somália (crianças surdas) + Rússia (ponte há 10 anos), ambos Adilson está aqui, Resident Evil P7–9. MP/CS 18/12 remarcados pela ordem.
+- Análise semanal do CC em relatorios/semanal/2026-12-14-casos-de-crime.md: TikTok +64% (Esposa Perversa P4 11,1 mil, P6 8 mil); YouTube do CC parou de distribuir desde 10/12 20:11 (1–26 views por Short, vídeos públicos); IG −47%.
+- @diogohrique IG 584 → 608. Zerados IG: CS 100%, MP 83%, MH 67%, CC 44%, FM 0%.
+- Colômbia: restam 2 cortes (19/12). Proposto Congo (ZsL513U0jY4, 47 cortes nota ≥6, 0 créditos) a partir de 20/12, aguardando ok.
+- Filas: MP até 21/12, CS até 22/12 (falta o 3º), Angela acaba 23/12. OpusClip vazio.
