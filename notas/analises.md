@@ -68,3 +68,9 @@ Medianas dos posts com 1 a 7 dias:
 - @diogohrique IG 584 → 608. Zerados IG: CS 100%, MP 83%, MH 67%, CC 44%, FM 0%.
 - Colômbia: restam 2 cortes (19/12). Proposto Congo (ZsL513U0jY4, 47 cortes nota ≥6, 0 créditos) a partir de 20/12, aguardando ok.
 - Filas: MP até 21/12, CS até 22/12 (falta o 3º), Angela acaba 23/12. OpusClip vazio.
+
+## 15/12
+- Agendado 19/12 (13 posts): Filho Herói P10–12 (TT/YT; pulado o corte do detalhe dos tiros), CC IG Filho Herói P7–9, Colômbia P23–24 (fim da série; noite vazia), FM YT Gibraltar + Suíça, Resident Evil P10–12. MP/CS 19/12 remarcados.
+- CC TikTok: 58 mil views em 7 dias (Esposa Perversa P6 22,4 mil, P4 16,4 mil). CC YouTube segue morto (mediana 24).
+- @diogohrique IG 608 → 642. Resposta inteira: 8,2 mil views no IG em 1 dia, 24,7 s de tempo médio; TikTok 429; YT 73.
+- Zerados IG: CS 89%, MP 83%, MH 67%, CC 39%, FM 0%.

@@ -4,6 +4,12 @@ Registro com data de tudo o que o Diogo decidiu. A rotina diária lê este arqui
 
 Canais: Mente Próspera (MP), Fora do Mapa (FM), Corte Seco (CS), Modo Hype (MH), Casos de Crime (CC) e o perfil pessoal @diogohrique.
 
+## 14/12 (tarde)
+- Resposta à Casas Bahia (IMG_9714): o Diogo testou a versão sem pausas e disse que "perdeu a essência". Postado INTEIRO (2:43, sem cortes), com áudio limpo, legenda karaokê e título "VOCÊS DISSERAM QUE / A CASAS BAHIA NÃO ERA / OPORTUNIDADE. RESPONDO". Manteve política e "nem todo mundo vai entender" ("polêmica dá seguidor"). IG https://www.instagram.com/reel/Dg7vmbpBK2o/ · YT https://youtube.com/shorts/POkHQJ__DEA · TikTok via Cut.Pro. Regra: em vídeo de fala do Diogo, não cortar pausas sem ele pedir.
+- Qualidade máxima sempre: 4K HDR 10 bits para YouTube/Drive; 1080p crf 12 preset slow para IG/TikTok.
+- Ideias de pauta: assuntos de dinheiro/negócio/trabalho gravados andando no centro de Caruaru (gancho do que aparece na rua).
+- Campeonato Robozinho19 (Kick, R$5/mil a partir de 5 mil views, até 31/12): teste aprovado no YouTube do Modo Hype. 2 VODs processados (0 créditos) com o modelo "MODELO ROBOZINHO" (texto kick.com/robozinho19 confirmado). Falta: versão sem marca-d'água (Diogo clica no site) e câmera do streamer no modelo.
+
 ## 11/12/2026 (noite) — @diogohrique vira perfil de Caruaru
 - Diogo decidiu trabalhar Caruaru de forma geral no perfil pessoal (não só comércio). Contexto: We Pink 19,8 mil views/443 compart.; Casas Bahia 30,4 mil views/350 compart./178 coment.; perfil 174 → 317 seguidores em 3 dias (09–11/12).
 - Próximo vídeo sugerido: "O centro de Caruaru morreu mesmo?" gravado no sábado 13/12 (movimento de Natal), com um lojista que está indo bem.

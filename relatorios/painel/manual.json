@@ -4,12 +4,17 @@
   {
    "nivel": "critico",
    "titulo": "YouTube do Casos de Crime parou de distribuir desde 10/12 à noite",
-   "detalhe": "Shorts faziam 400–1.900 views; desde o post de 10/12 20:11 todos ficam entre 1 e 26 views (públicos e processados). Provável aviso de conteúdo reutilizado. Diogo: conferir o YouTube Studio do CC."
+   "detalhe": "Shorts faziam 400–1.900 views; desde o post de 10/12 20:11 todos ficam entre 1 e 26 views (públicos e processados). Provável aviso de conteúdo reutilizado. Diogo: conferir o YouTube Studio do CC. Em 15/12 segue igual (mediana 24 views)."
   },
   {
    "nivel": "bom",
-   "titulo": "Casas Bahia viralizou: @diogohrique chegou a 608 seguidores",
-   "detalhe": "Casas Bahia (11/12): ~110 mil views no IG, 5,7 mil no YouTube. Perfil IG: 231 → 608 em 3 dias. Foco agora: Caruaru em geral."
+   "titulo": "TikTok do Casos de Crime voltou a crescer",
+   "detalhe": "Esposa Perversa P6 22,4 mil e P4 16,4 mil views. 58 mil views em 7 dias (eram 16 mil)."
+  },
+  {
+   "nivel": "bom",
+   "titulo": "@diogohrique chegou a 642 seguidores no IG",
+   "detalhe": "Casas Bahia (11/12): ~110 mil views. Resposta (14/12, 2:43, inteira): 8,2 mil views no IG em 1 dia, 24,7 s de tempo médio. Perfil IG: 231 → 642."
   },
   {
    "nivel": "atencao",
@@ -39,10 +44,20 @@
   {
    "nivel": "atencao",
    "titulo": "Fora do Mapa: Colômbia começou (TikTok + IG)",
-   "detalhe": "Colômbia até P22 em 18/12; só restam 2 cortes (19/12). Proposta: Congo (47 cortes prontos, 0 créditos) a partir de 20/12 — aguardando ok."
+   "detalhe": "Colômbia termina em P24 em 19/12 (só manhã e tarde; a noite de 19/12 está vazia). Proposta: Congo (47 cortes prontos, 0 créditos) a partir de 19/12 noite — aguardando ok."
   }
  ],
  "campeonatos": [
+  {
+   "nome": "Robozinho19 (Kick)",
+   "canal": "Modo Hype (YouTube)",
+   "inicio": "2026-12-13",
+   "fim": "2026-12-31",
+   "pagamento": "R$5 a cada mil views a partir de 5 mil views, até R$200 por vídeo",
+   "agendado_ate": "",
+   "status": "teste",
+   "obs": "2 VODs processados em 14/12 (85 cortes, 0 créditos, modelo MODELO ROBOZINHO com kick.com/robozinho19). Aguardando versão sem marca-d'água e ajuste da câmera no modelo."
+  },
   {
    "nome": "Angela Sirino (psicanálise)",
    "canal": "Corte Seco + Mente Próspera",
@@ -77,6 +92,13 @@
  "tarefas": [
   {
    "quem": "Você",
+   "tarefa": "Robozinho: liberar sem marca-d'água no Cut.Pro e decidir se põe a câmera dele no modelo",
+   "prazo": "hoje",
+   "status": "pendente",
+   "id": "robozinho-marca"
+  },
+  {
+   "quem": "Você",
    "tarefa": "Abrir o YouTube Studio do Casos de Crime e ver se há aviso (conteúdo reutilizado / direitos autorais)",
    "prazo": "hoje",
    "status": "pendente",
@@ -91,7 +113,7 @@
   },
   {
    "quem": "Você",
-   "tarefa": "Aprovar o Congo como próxima fonte do Fora do Mapa (TikTok + IG) a partir de 20/12",
+   "tarefa": "Aprovar o Congo no Fora do Mapa (TikTok + IG) a partir da noite de 19/12",
    "prazo": "hoje",
    "status": "pendente",
    "id": "fonte-fm-pos-colombia"
@@ -149,17 +171,17 @@
  "estoque": [
   {
    "canal": "Casos de Crime",
-   "agendado_ate": "2026-12-18",
+   "agendado_ate": "2026-12-19",
    "cortes_prontos": 100,
    "dura_ate": "fim de dezembro",
-   "obs": "Filho Herói P1–9 até 18/12 (TT/YT; 84 cortes restantes). IG: Filho Herói P4–6 em 18/12."
+   "obs": "Filho Herói P1–12 até 19/12 (TT/YT). IG: Filho Herói P7–9 em 19/12."
   },
   {
    "canal": "Fora do Mapa",
-   "agendado_ate": "2026-12-18",
+   "agendado_ate": "2026-12-19",
    "cortes_prontos": 520,
    "dura_ate": "fim de dezembro",
-   "obs": "TT+IG: Colômbia até P22 em 18/12, restam 2 cortes. YT: avulsos (18/12: Somália e Rússia)."
+   "obs": "TT+IG: Colômbia acabou (P24 em 19/12, noite vazia). YT: avulsos (19/12: Gibraltar e Suíça)."
   },
   {
    "canal": "Corte Seco",
@@ -177,10 +199,10 @@
   },
   {
    "canal": "Modo Hype",
-   "agendado_ate": "2026-12-18",
+   "agendado_ate": "2026-12-19",
    "cortes_prontos": 530,
    "dura_ate": "fim de dezembro",
-   "obs": "Resident Evil P1–9 até 18/12 (~24 cortes restantes). Só IG + YouTube."
+   "obs": "Resident Evil P1–12 até 19/12 (~21 cortes restantes). Robozinho em teste."
   }
  ],
  "testes": [
@@ -189,7 +211,7 @@
    "inicio": "2026-12-09",
    "fim": "2026-12-23",
    "status": "em andamento",
-   "resultado": "We Pink 20,5 mil views. Casas Bahia ~110 mil views no IG. Seguidores IG 174 → 608 (09–14/12)."
+   "resultado": "Casas Bahia ~110 mil views no IG. Resposta inteira (2:43): 8,2 mil em 1 dia. Seguidores IG 174 → 642 (09–15/12)."
   },
   {
    "teste": "Reels de teste (só não seguidores) no @diogohrique",
