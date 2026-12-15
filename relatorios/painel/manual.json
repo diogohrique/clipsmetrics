@@ -43,8 +43,8 @@
   },
   {
    "nivel": "atencao",
-   "titulo": "Fora do Mapa: Colômbia começou (TikTok + IG)",
-   "detalhe": "Colômbia termina em P24 em 19/12 (só manhã e tarde; a noite de 19/12 está vazia). Proposta: Congo (47 cortes prontos, 0 créditos) a partir de 19/12 noite — aguardando ok."
+   "titulo": "Fora do Mapa: Congo começa em 19/12",
+   "detalhe": "Colômbia termina em P24 (19/12). Congo Parte 1 em 19/12 21:31; 48 cortes prontos, sem custo (~15 dias)."
   }
  ],
  "campeonatos": [
@@ -55,8 +55,8 @@
    "fim": "2026-12-31",
    "pagamento": "R$5 a cada mil views a partir de 5 mil views, até R$200 por vídeo",
    "agendado_ate": "",
-   "status": "teste",
-   "obs": "2 VODs processados em 14/12 (85 cortes, 0 créditos, modelo MODELO ROBOZINHO com kick.com/robozinho19). Aguardando versão sem marca-d'água e ajuste da câmera no modelo."
+   "status": "encerrado",
+   "obs": "Descartado pelo Diogo em 15/12 (não vamos fazer)."
   },
   {
    "nome": "Angela Sirino (psicanálise)",
@@ -92,13 +92,6 @@
  "tarefas": [
   {
    "quem": "Você",
-   "tarefa": "Robozinho: liberar sem marca-d'água no Cut.Pro e decidir se põe a câmera dele no modelo",
-   "prazo": "hoje",
-   "status": "pendente",
-   "id": "robozinho-marca"
-  },
-  {
-   "quem": "Você",
    "tarefa": "Abrir o YouTube Studio do Casos de Crime e ver se há aviso (conteúdo reutilizado / direitos autorais)",
    "prazo": "hoje",
    "status": "pendente",
@@ -110,13 +103,6 @@
    "prazo": "hoje",
    "status": "pendente",
    "id": "responder-casas-bahia"
-  },
-  {
-   "quem": "Você",
-   "tarefa": "Aprovar o Congo no Fora do Mapa (TikTok + IG) a partir da noite de 19/12",
-   "prazo": "hoje",
-   "status": "pendente",
-   "id": "fonte-fm-pos-colombia"
   },
   {
    "quem": "Você",
@@ -180,8 +166,8 @@
    "canal": "Fora do Mapa",
    "agendado_ate": "2026-12-19",
    "cortes_prontos": 520,
-   "dura_ate": "fim de dezembro",
-   "obs": "TT+IG: Colômbia acabou (P24 em 19/12, noite vazia). YT: avulsos (19/12: Gibraltar e Suíça)."
+   "dura_ate": "início de janeiro",
+   "obs": "TT+IG: Congo P1 em 19/12 noite (48 cortes, ~15 dias). YT: avulsos (19/12: Gibraltar e Suíça)."
   },
   {
    "canal": "Corte Seco",
