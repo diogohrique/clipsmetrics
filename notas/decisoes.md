@@ -4,6 +4,14 @@ Registro com data de tudo o que o Diogo decidiu. A rotina diária lê este arqui
 
 Canais: Mente Próspera (MP), Fora do Mapa (FM), Corte Seco (CS), Modo Hype (MH), Casos de Crime (CC) e o perfil pessoal @diogohrique.
 
+## 15/12
+- Fora do Mapa TikTok + IG: CONGO aprovado ("pode arrochar"). Fonte: "CONGO | A Viagem à Selva Mais Sombria…" (Reino Selvagem, ZsL513U0jY4, sub 126022388042833920, 48 cortes com modelo, 0 créditos). Numeração nova: "Congo Parte 1" em 19/12 21:31 (noite), depois 3/dia em ordem de start_time, pulando nota <5. Legendas: TT "Congo Parte N: … 🇨🇩 pergunta Comenta 1 pra sim, 2 pra não #congo #africa #natureza #viagem #cortes"; IG "Congo | Parte N 🇨🇩\n…\n\n…👇\n\n🎥 Reino Selvagem\n#congo #africa #natureza #viagem #cortes".
+- Robozinho19: NÃO vamos fazer (decisão do Diogo). Cortes processados ficam sem uso.
+
+## 15/12
+- Fora do Mapa TikTok + IG: CONGO aprovado ("pode arrochar"). Fonte: "CONGO | A Viagem à Selva Mais Sombria…" (Reino Selvagem, ZsL513U0jY4, sub 126022388042833920, 48 cortes com modelo, 0 créditos). Numeração nova: "Congo Parte 1" em 19/12 21:17, depois 3/dia em ordem de start_time, pulando nota <5. Legendas: TT "Congo Parte N: … 🇨🇩 pergunta Comenta 1 pra sim, 2 pra não #congo #africa #natureza #viagem #cortes"; IG "Congo | Parte N 🇨🇩\n…\n\n…👇\n\n🎥 Reino Selvagem\n#congo #africa #natureza #viagem #cortes".
+- Robozinho19: NÃO vamos fazer (decisão do Diogo). Cortes processados ficam sem uso.
+
 ## 14/12 (tarde)
 - Resposta à Casas Bahia (IMG_9714): o Diogo testou a versão sem pausas e disse que "perdeu a essência". Postado INTEIRO (2:43, sem cortes), com áudio limpo, legenda karaokê e título "VOCÊS DISSERAM QUE / A CASAS BAHIA NÃO ERA / OPORTUNIDADE. RESPONDO". Manteve política e "nem todo mundo vai entender" ("polêmica dá seguidor"). IG https://www.instagram.com/reel/Dg7vmbpBK2o/ · YT https://youtube.com/shorts/POkHQJ__DEA · TikTok via Cut.Pro. Regra: em vídeo de fala do Diogo, não cortar pausas sem ele pedir.
 - Qualidade máxima sempre: 4K HDR 10 bits para YouTube/Drive; 1080p crf 12 preset slow para IG/TikTok.
