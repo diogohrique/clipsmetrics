@@ -74,3 +74,11 @@ Medianas dos posts com 1 a 7 dias:
 - CC TikTok: 58 mil views em 7 dias (Esposa Perversa P6 22,4 mil, P4 16,4 mil). CC YouTube segue morto (mediana 24).
 - @diogohrique IG 608 → 642. Resposta inteira: 8,2 mil views no IG em 1 dia, 24,7 s de tempo médio; TikTok 429; YT 73.
 - Zerados IG: CS 89%, MP 83%, MH 67%, CC 39%, FM 0%.
+
+## 16/12
+- Agendado 20/12 (14 posts): Filho Herói P13–15 (TT/YT), CC IG Filho Herói P10–12, Congo P2–4, FM YT Lapônia (xícara de madeira) + Japão (café em Yubari), Resident Evil P13–15. MP/CS 20/12 remarcados.
+- CC TikTok: 80 mil views em 7 dias, mediana 1.536 (Filho Herói P1 5 mil). CC YouTube: 0–6 views por post (mediana 12).
+- FM YouTube avulsos: 25 views somadas em 4 posts — quase zerado (comparar ~20/12).
+- @diogohrique IG 642 → 648. Resposta: 9,1 mil IG, 685 TT, 150 YT.
+- Zerados IG: CS 72%, MP 72%, MH 56%, CC 33%, FM 0%.
+- Ideia de pauta do Diogo: "Nunca compre nada de quem não precisa vender" — roteiro entregue (negociação justa, sem exemplos de gente em dificuldade).

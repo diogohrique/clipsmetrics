@@ -4,17 +4,17 @@
   {
    "nivel": "critico",
    "titulo": "YouTube do Casos de Crime parou de distribuir desde 10/12 à noite",
-   "detalhe": "Shorts faziam 400–1.900 views; desde o post de 10/12 20:11 todos ficam entre 1 e 26 views (públicos e processados). Provável aviso de conteúdo reutilizado. Diogo: conferir o YouTube Studio do CC. Em 15/12 segue igual (mediana 24 views)."
+   "detalhe": "Shorts faziam 400–1.900 views; desde 10/12 20:11 ficam entre 0 e 26 views (mediana 12 em 16/12). Provável aviso de conteúdo reutilizado. Diogo: conferir o YouTube Studio do CC."
   },
   {
    "nivel": "bom",
    "titulo": "TikTok do Casos de Crime voltou a crescer",
-   "detalhe": "Esposa Perversa P6 22,4 mil e P4 16,4 mil views. 58 mil views em 7 dias (eram 16 mil)."
+   "detalhe": "80 mil views em 7 dias (eram 16 mil na semana de 30/11). Esposa Perversa P6 22 mil, P4 16 mil. Mediana 1.536."
   },
   {
    "nivel": "bom",
-   "titulo": "@diogohrique chegou a 642 seguidores no IG",
-   "detalhe": "Casas Bahia (11/12): ~110 mil views. Resposta (14/12, 2:43, inteira): 8,2 mil views no IG em 1 dia, 24,7 s de tempo médio. Perfil IG: 231 → 642."
+   "titulo": "@diogohrique chegou a 648 seguidores no IG",
+   "detalhe": "Casas Bahia (11/12): ~110 mil views. Resposta (14/12, 2:43, inteira): 9,1 mil views no IG, 685 no TikTok, 150 no YT. Perfil IG: 231 → 648."
   },
   {
    "nivel": "atencao",
@@ -45,6 +45,11 @@
    "nivel": "atencao",
    "titulo": "Fora do Mapa: Congo começa em 19/12",
    "detalhe": "Colômbia termina em P24 (19/12). Congo Parte 1 em 19/12 21:31; 48 cortes prontos, sem custo (~15 dias)."
+  },
+  {
+   "nivel": "atencao",
+   "titulo": "YouTube do Fora do Mapa (avulsos) quase zerado",
+   "detalhe": "4 avulsos com 24 h ou mais somam 25 views (13–15/12). Comparação marcada para ~20/12."
   }
  ],
  "campeonatos": [
@@ -157,17 +162,17 @@
  "estoque": [
   {
    "canal": "Casos de Crime",
-   "agendado_ate": "2026-12-19",
+   "agendado_ate": "2026-12-20",
    "cortes_prontos": 100,
    "dura_ate": "fim de dezembro",
-   "obs": "Filho Herói P1–12 até 19/12 (TT/YT). IG: Filho Herói P7–9 em 19/12."
+   "obs": "Filho Herói P1–15 até 20/12 (TT/YT). IG: Filho Herói P10–12 em 20/12."
   },
   {
    "canal": "Fora do Mapa",
-   "agendado_ate": "2026-12-19",
+   "agendado_ate": "2026-12-20",
    "cortes_prontos": 520,
    "dura_ate": "início de janeiro",
-   "obs": "TT+IG: Congo P1 em 19/12 noite (48 cortes, ~15 dias). YT: avulsos (19/12: Gibraltar e Suíça)."
+   "obs": "TT+IG: Congo P1 (19/12) e P2–4 (20/12); 44 cortes restantes. YT: avulsos (20/12: Lapônia e Japão)."
   },
   {
    "canal": "Corte Seco",
@@ -185,10 +190,10 @@
   },
   {
    "canal": "Modo Hype",
-   "agendado_ate": "2026-12-19",
+   "agendado_ate": "2026-12-20",
    "cortes_prontos": 530,
    "dura_ate": "fim de dezembro",
-   "obs": "Resident Evil P1–12 até 19/12 (~21 cortes restantes). Robozinho em teste."
+   "obs": "Resident Evil P1–15 até 20/12 (~17 cortes restantes, ~6 dias). Só IG + YouTube."
   }
  ],
  "testes": [
@@ -197,7 +202,7 @@
    "inicio": "2026-12-09",
    "fim": "2026-12-23",
    "status": "em andamento",
-   "resultado": "Casas Bahia ~110 mil views no IG. Resposta inteira (2:43): 8,2 mil em 1 dia. Seguidores IG 174 → 642 (09–15/12)."
+   "resultado": "Casas Bahia ~110 mil views no IG. Resposta inteira (2:43): 9,1 mil no IG. Seguidores IG 174 → 648 (09–16/12)."
   },
   {
    "teste": "Reels de teste (só não seguidores) no @diogohrique",
