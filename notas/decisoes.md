@@ -4,6 +4,9 @@ Registro com data de tudo o que o Diogo decidiu. A rotina diária lê este arqui
 
 Canais: Mente Próspera (MP), Fora do Mapa (FM), Corte Seco (CS), Modo Hype (MH), Casos de Crime (CC) e o perfil pessoal @diogohrique.
 
+## 17/12
+- YouTube do Casos de Crime: Diogo conferiu o status da conta no YouTube Studio, sem nenhum aviso (tudo ok). A queda de 10–14/12 não foi penalidade; distribuição voltou em parte desde 14/12.
+
 ## 15/12
 - Fora do Mapa TikTok + IG: CONGO aprovado ("pode arrochar"). Fonte: "CONGO | A Viagem à Selva Mais Sombria…" (Reino Selvagem, ZsL513U0jY4, sub 126022388042833920, 48 cortes com modelo, 0 créditos). Numeração nova: "Congo Parte 1" em 19/12 21:31 (noite), depois 3/dia em ordem de start_time, pulando nota <5. Legendas: TT "Congo Parte N: … 🇨🇩 pergunta Comenta 1 pra sim, 2 pra não #congo #africa #natureza #viagem #cortes"; IG "Congo | Parte N 🇨🇩\n…\n\n…👇\n\n🎥 Reino Selvagem\n#congo #africa #natureza #viagem #cortes".
 - Robozinho19: NÃO vamos fazer (decisão do Diogo). Cortes processados ficam sem uso.

@@ -4,7 +4,7 @@
   {
    "nivel": "atencao",
    "titulo": "YouTube do Casos de Crime voltou a distribuir em parte",
-   "detalhe": "Zerado de 10/12 à noite até 14/12. Desde 14/12 à noite: Esposa Perversa P9 384, P10 1.067, P11 338, P12 1.034 views. Filho Herói P1–3 (16/12): 4, 2 e 70 views. Diogo: ainda vale olhar o YouTube Studio."
+   "detalhe": "Zerado de 10/12 à noite até 14/12. Desde 14/12 à noite: Esposa Perversa P10 1.067 e P12 1.034 views; Filho Herói P1–3 (16/12): 4, 2 e 70. Diogo conferiu o YouTube Studio em 17/12: conta sem avisos, tudo ok."
   },
   {
    "nivel": "bom",
@@ -98,8 +98,8 @@
   {
    "quem": "Você",
    "tarefa": "Abrir o YouTube Studio do Casos de Crime e ver se há aviso (conteúdo reutilizado / direitos autorais)",
-   "prazo": "hoje",
-   "status": "pendente",
+   "prazo": "17/12",
+   "status": "feito",
    "id": "yt-studio-cc"
   },
   {

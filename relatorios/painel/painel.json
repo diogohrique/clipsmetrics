@@ -49,16 +49,16 @@
    "canal": "Fora do Mapa",
    "rede": "instagram",
    "posts": 18,
-   "views": 4507,
-   "mediana": 138,
+   "views": 4539,
+   "mediana": 142,
    "zerados_pct": 0,
-   "ig_tempo_s": 10.9
+   "ig_tempo_s": 11.0
   },
   {
    "canal": "Fora do Mapa",
    "rede": "tiktok",
    "posts": 18,
-   "views": 6772,
+   "views": 6901,
    "mediana": 433,
    "zerados_pct": 0,
    "ig_tempo_s": null
@@ -85,8 +85,8 @@
    "canal": "Mente Próspera",
    "rede": "tiktok",
    "posts": 18,
-   "views": 6962,
-   "mediana": 396,
+   "views": 7021,
+   "mediana": 399,
    "zerados_pct": 0,
    "ig_tempo_s": null
   },
@@ -94,8 +94,8 @@
    "canal": "Mente Próspera",
    "rede": "youtube",
    "posts": 18,
-   "views": 15202,
-   "mediana": 1009,
+   "views": 14242,
+   "mediana": 1006,
    "zerados_pct": 0,
    "ig_tempo_s": null
   },
@@ -140,7 +140,7 @@
   {
    "canal": "Mente Próspera",
    "inscritos": 33,
-   "views_7d": 15202,
+   "views_7d": 14242,
    "pct_assistido": null,
    "duracao_media_s": null,
    "ganhos": 6,
@@ -3204,7 +3204,7 @@
   {
    "nivel": "atencao",
    "titulo": "YouTube do Casos de Crime voltou a distribuir em parte",
-   "detalhe": "Zerado de 10/12 à noite até 14/12. Desde 14/12 à noite: Esposa Perversa P9 384, P10 1.067, P11 338, P12 1.034 views. Filho Herói P1–3 (16/12): 4, 2 e 70 views. Diogo: ainda vale olhar o YouTube Studio."
+   "detalhe": "Zerado de 10/12 à noite até 14/12. Desde 14/12 à noite: Esposa Perversa P10 1.067 e P12 1.034 views; Filho Herói P1–3 (16/12): 4, 2 e 70. Diogo conferiu o YouTube Studio em 17/12: conta sem avisos, tudo ok."
   },
   {
    "nivel": "bom",
@@ -3298,8 +3298,8 @@
   {
    "quem": "Você",
    "tarefa": "Abrir o YouTube Studio do Casos de Crime e ver se há aviso (conteúdo reutilizado / direitos autorais)",
-   "prazo": "hoje",
-   "status": "pendente",
+   "prazo": "17/12",
+   "status": "feito",
    "id": "yt-studio-cc"
   },
   {
@@ -3442,7 +3442,7 @@
  ],
  "_meta": [
   {
-   "atualizado": "2026-12-17T12:22:00Z",
+   "atualizado": "2026-12-17T14:35:50Z",
    "base": "posts-2026-12-17.json"
   }
  ]
