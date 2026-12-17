@@ -82,3 +82,11 @@ Medianas dos posts com 1 a 7 dias:
 - @diogohrique IG 642 → 648. Resposta: 9,1 mil IG, 685 TT, 150 YT.
 - Zerados IG: CS 72%, MP 72%, MH 56%, CC 33%, FM 0%.
 - Ideia de pauta do Diogo: "Nunca compre nada de quem não precisa vender" — roteiro entregue (negociação justa, sem exemplos de gente em dificuldade).
+
+## 17/12
+- Agendado 21/12 (14 posts): Filho Herói P16–18 (TT/YT), CC IG Filho Herói P13–15, Congo P5–7, FM YT Islândia (sem exército, 140 presos) + Coreia do Norte (mausoléu), Resident Evil P16–18. MP/CS 21/12 remarcados. MP sem nada em 22–23/12; CS 22/12 só com 2.
+- CC YouTube voltou a distribuir em parte desde 14/12 à noite (Esposa Perversa P10 1.067, P12 1.034), mas Filho Herói P1–3 ficou em 4/2/70. CC TikTok: 83 mil views/7d, mediana 1.634, 0% zerados; seguidores 85.522 → 85.619.
+- FM YouTube avulsos: 6 posts somam 27 views (mediana 1, 83% zerados). Comparação ~20/12.
+- Zerados IG: MP 67%, MH 61%, CS 56%, CC 39%, FM 0%. MP YT (mediana 1.009) e MH YT (1.048) seguem bons.
+- @diogohrique IG 648 → 665. Casas Bahia 119,7 mil views, 1.379 compart. "Não compre" (16/12): 3,2 mil IG, 1,9 mil YT, 304 TikTok (post do TikTok publicado). Reels de teste encerrados: posts normais rendem mais.
+- RE: ~12 cortes com nota ≥6 após P18 (~4 dias). Congo: 41 cortes restantes.
