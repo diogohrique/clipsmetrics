@@ -90,3 +90,11 @@ Medianas dos posts com 1 a 7 dias:
 - Zerados IG: MP 67%, MH 61%, CS 56%, CC 39%, FM 0%. MP YT (mediana 1.009) e MH YT (1.048) seguem bons.
 - @diogohrique IG 648 → 665. Casas Bahia 119,7 mil views, 1.379 compart. "Não compre" (16/12): 3,2 mil IG, 1,9 mil YT, 304 TikTok (post do TikTok publicado). Reels de teste encerrados: posts normais rendem mais.
 - RE: ~12 cortes com nota ≥6 após P18 (~4 dias). Congo: 41 cortes restantes.
+
+## 18/12
+- Agendado 22/12 (18 posts): Filho Herói P19–21 (TT/YT), CC IG P16–18, Congo P8–10, FM YT Suíça (Valfenda) + Somália (ex-al-Shabaab engenheiro), Resident Evil P19–21, MP 3 cortes da Angela (evento 5 mil mulheres, casa de 1.200 m², marido/fé) e o 3º do CS (solteira esperando Jesus). CS 22/12 remarcado. MP e CS sem nada em 23/12.
+- CC YouTube voltou: Filho Herói P4 898 e P5 1.071 views. CC TikTok 83,7 mil/7d, mediana 1.657; seguidores 85.714.
+- FM YouTube avulsos: 8 posts, 30 views (88% zerados).
+- Zerados IG: MP 72%, MH 50%, CS 39%, CC 39%, FM 0%. MP YT +8 inscritos (33 → 41).
+- @diogohrique IG 665 → 669. Casas Bahia 120,8 mil; "Não compre" 3,3 mil IG, 2,2 mil YT.
+- RE: ~9 cortes com nota ≥6 restantes (~3 dias, acaba ~25/12). Congo: 38.
