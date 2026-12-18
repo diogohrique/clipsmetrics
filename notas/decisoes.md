@@ -5,6 +5,7 @@ Registro com data de tudo o que o Diogo decidiu. A rotina diária lê este arqui
 Canais: Mente Próspera (MP), Fora do Mapa (FM), Corte Seco (CS), Modo Hype (MH), Casos de Crime (CC) e o perfil pessoal @diogohrique.
 
 ## 18/12
+- @diogohrique, vídeo "Loja em ponto próprio pode estar te fazendo perder dinheiro" (1-Brutos/IMG_9755.MOV, 4K HLG, 96,6 s): corte só no fim (95,2 s, antes de bater na câmera), sem cortar pausas. Título "TUA LOJA EM PONTO / PRÓPRIO PODE ESTAR / TE FAZENDO PERDER / DINHEIRO" e legenda aprovados ("Se tua empresa é do lucro real e a loja fica em ponto próprio… elisão fiscal: legal e permitida. #caruaru #empreendedorismo #impostos #dinheiro"). Publicar só depois do "pode postar".
 - Fontes depois da Angela (aprovado "usar as recomendadas"): MP = Joel Jota (ansiedade/autossabotagem) alternando com Divã Podcast (Ana Beatriz Barbosa); CS = Flow Podcast com comediantes (Fábio Porchat, Afonso Padilha, Rafael Portugal). Começa 24/12. 23/12 fecha MP e CS com a Angela do JesusCopy (fontes nunca usadas). Detalhes e legendas em notas/rotina.md.
 
 ## 17/12
