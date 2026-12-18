@@ -3,45 +3,45 @@
   {
    "canal": "Casos de Crime",
    "rede": "instagram",
-   "posts": 18,
-   "views": 1094,
-   "mediana": 17,
-   "zerados_pct": 22,
-   "ig_tempo_s": 21.1
+   "posts": 17,
+   "views": 1216,
+   "mediana": 19,
+   "zerados_pct": 24,
+   "ig_tempo_s": 22.8
   },
   {
    "canal": "Casos de Crime",
    "rede": "tiktok",
-   "posts": 18,
-   "views": 83668,
-   "mediana": 1657,
+   "posts": 19,
+   "views": 77305,
+   "mediana": 1245,
    "zerados_pct": 0,
    "ig_tempo_s": null
   },
   {
    "canal": "Casos de Crime",
    "rede": "youtube",
-   "posts": 18,
-   "views": 3113,
-   "mediana": 15,
+   "posts": 19,
+   "views": 5061,
+   "mediana": 16,
    "zerados_pct": 11,
    "ig_tempo_s": null
   },
   {
    "canal": "Corte Seco",
    "rede": "instagram",
-   "posts": 18,
-   "views": 1664,
-   "mediana": 122,
-   "zerados_pct": 39,
+   "posts": 19,
+   "views": 1802,
+   "mediana": 124,
+   "zerados_pct": 37,
    "ig_tempo_s": 12.4
   },
   {
    "canal": "Corte Seco",
    "rede": "tiktok",
-   "posts": 18,
-   "views": 7946,
-   "mediana": 460,
+   "posts": 19,
+   "views": 8485,
+   "mediana": 459,
    "zerados_pct": 0,
    "ig_tempo_s": null
   },
@@ -49,27 +49,27 @@
    "canal": "Fora do Mapa",
    "rede": "instagram",
    "posts": 18,
-   "views": 4540,
-   "mediana": 138,
+   "views": 3449,
+   "mediana": 133,
    "zerados_pct": 0,
-   "ig_tempo_s": 10.5
+   "ig_tempo_s": 9.9
   },
   {
    "canal": "Fora do Mapa",
    "rede": "tiktok",
    "posts": 18,
-   "views": 6558,
-   "mediana": 424,
+   "views": 6004,
+   "mediana": 382,
    "zerados_pct": 0,
    "ig_tempo_s": null
   },
   {
    "canal": "Fora do Mapa",
    "rede": "youtube",
-   "posts": 8,
+   "posts": 9,
    "views": 30,
    "mediana": 0,
-   "zerados_pct": 88,
+   "zerados_pct": 89,
    "ig_tempo_s": null
   },
   {
@@ -85,7 +85,7 @@
    "canal": "Mente Próspera",
    "rede": "tiktok",
    "posts": 18,
-   "views": 6510,
+   "views": 6438,
    "mediana": 372,
    "zerados_pct": 0,
    "ig_tempo_s": null
@@ -94,7 +94,7 @@
    "canal": "Mente Próspera",
    "rede": "youtube",
    "posts": 18,
-   "views": 16131,
+   "views": 17097,
    "mediana": 1011,
    "zerados_pct": 0,
    "ig_tempo_s": null
@@ -102,18 +102,18 @@
   {
    "canal": "Modo Hype",
    "rede": "instagram",
-   "posts": 18,
-   "views": 999,
-   "mediana": 5,
-   "zerados_pct": 50,
-   "ig_tempo_s": 10.9
+   "posts": 17,
+   "views": 949,
+   "mediana": 10,
+   "zerados_pct": 47,
+   "ig_tempo_s": 10.5
   },
   {
    "canal": "Modo Hype",
    "rede": "youtube",
-   "posts": 18,
-   "views": 20777,
-   "mediana": 1096,
+   "posts": 17,
+   "views": 19218,
+   "mediana": 1056,
    "zerados_pct": 0,
    "ig_tempo_s": null
   }
@@ -122,7 +122,7 @@
   {
    "canal": "Casos de Crime",
    "inscritos": 584,
-   "views_7d": 3113,
+   "views_7d": 5061,
    "pct_assistido": null,
    "duracao_media_s": null,
    "ganhos": 6,
@@ -140,7 +140,7 @@
   {
    "canal": "Mente Próspera",
    "inscritos": 41,
-   "views_7d": 16131,
+   "views_7d": 17097,
    "pct_assistido": null,
    "duracao_media_s": null,
    "ganhos": 14,
@@ -158,7 +158,7 @@
   {
    "canal": "Modo Hype",
    "inscritos": 22,
-   "views_7d": 20777,
+   "views_7d": 19218,
    "pct_assistido": null,
    "duracao_media_s": null,
    "ganhos": 9,
@@ -1277,13 +1277,6 @@
   {
    "canal": "Casos de Crime",
    "rede": "tiktok",
-   "titulo": "Caso Suzane von Richthofen Parte 31: os vizinhos contam que a casa do....",
-   "views": 6829,
-   "id": "7718082315129277702"
-  },
-  {
-   "canal": "Casos de Crime",
-   "rede": "tiktok",
    "titulo": "Caso Esposa Perversa Parte 7: a filha conta que o pai sempre dizia qu....",
    "views": 5234,
    "id": "7719181348363193607"
@@ -1359,11 +1352,18 @@
    "id": "7719290754732002568"
   },
   {
+   "canal": "Mente Próspera",
+   "rede": "youtube",
+   "titulo": "Uma casa de 10.500 m² 🏡 #shorts",
+   "views": 1392,
+   "id": "dT1bye-cLCc"
+  },
+  {
    "canal": "Modo Hype",
    "rede": "youtube",
-   "titulo": "Kratos tem DNA brasileiro 🇧🇷 | God of War Parte 20 #shorts",
-   "views": 1460,
-   "id": "NIEYw0dy74M"
+   "titulo": "Baldur imortal ⚡ | God of War Parte 23 #shorts",
+   "views": 1381,
+   "id": "S7YMcm3JOSA"
   }
  ],
  "seguidores_hist": [
@@ -3261,18 +3261,13 @@
  "alertas": [
   {
    "nivel": "critico",
-   "titulo": "Fora do Mapa · YouTube: 88% zerados",
-   "detalhe": "8 posts em 7 dias, mediana de 0 views."
+   "titulo": "Fora do Mapa · YouTube: 89% zerados",
+   "detalhe": "9 posts em 7 dias, mediana de 0 views."
   },
   {
    "nivel": "critico",
    "titulo": "Mente Próspera · Instagram: 72% zerados",
    "detalhe": "18 posts em 7 dias, mediana de 0 views."
-  },
-  {
-   "nivel": "critico",
-   "titulo": "Modo Hype · Instagram: 50% zerados",
-   "detalhe": "18 posts em 7 dias, mediana de 5 views."
   },
   {
    "nivel": "bom",
@@ -3344,7 +3339,7 @@
    "pagamento": "R$1 a cada mil views, até R$200 por vídeo",
    "agendado_ate": "2026-12-22",
    "status": "ativo",
-   "obs": "Karina Bacchi como fonte desde 06/12."
+   "obs": "Karina Bacchi como fonte desde 06/12; 23/12 fecha com JesusCopy. Depois: MP Joel Jota/Divã, CS Flow."
   },
   {
    "nome": "Ícaro de Carvalho",
@@ -3426,9 +3421,9 @@
   },
   {
    "quem": "Você",
-   "tarefa": "Fonte do Mente Próspera e do Corte Seco a partir de 23/12 (Angela acaba 23/12; MP e CS sem posts em 23/12)",
+   "tarefa": "Fonte do MP e do CS depois da Angela: decidido em 18/12 (MP Joel Jota + Divã/Ana Beatriz; CS Flow com comediantes)",
    "prazo": "2026-12-18",
-   "status": "pendente",
+   "status": "feito",
    "id": "mp-cs-pos-angela"
   }
  ],
@@ -3452,14 +3447,14 @@
    "agendado_ate": "2026-12-22",
    "cortes_prontos": 1000,
    "dura_ate": "janeiro",
-   "obs": "3/dia só TikTok + IG. 22/12 completo (3º post = Angela). Nada em 23/12."
+   "obs": "22/12 completo; 23/12 Angela (JesusCopy). A partir de 24/12: Flow com Porchat, Afonso Padilha e Rafael Portugal (~290 cortes, sem custo). Só TikTok + IG."
   },
   {
    "canal": "Mente Próspera",
    "agendado_ate": "2026-12-22",
    "cortes_prontos": 600,
-   "dura_ate": "23/12 (fim da Angela)",
-   "obs": "22/12: 3 cortes da Angela (carreira/fé leve). Nada em 23/12; depois precisa de nova fonte."
+   "dura_ate": "fevereiro",
+   "obs": "22/12 Angela; 23/12 Angela (JesusCopy). A partir de 24/12: Joel Jota (ansiedade) alternando com Divã/Ana Beatriz (~200 cortes, sem custo)."
   },
   {
    "canal": "Modo Hype",
@@ -3515,7 +3510,7 @@
  ],
  "_meta": [
   {
-   "atualizado": "2026-12-18T12:20:27Z",
+   "atualizado": "2026-12-18T18:56:59Z",
    "base": "posts-2026-12-18.json"
   }
  ]

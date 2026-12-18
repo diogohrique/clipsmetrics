@@ -71,7 +71,7 @@
    "pagamento": "R$1 a cada mil views, até R$200 por vídeo",
    "agendado_ate": "2026-12-22",
    "status": "ativo",
-   "obs": "Karina Bacchi como fonte desde 06/12."
+   "obs": "Karina Bacchi como fonte desde 06/12; 23/12 fecha com JesusCopy. Depois: MP Joel Jota/Divã, CS Flow."
   },
   {
    "nome": "Ícaro de Carvalho",
@@ -153,9 +153,9 @@
   },
   {
    "quem": "Você",
-   "tarefa": "Fonte do Mente Próspera e do Corte Seco a partir de 23/12 (Angela acaba 23/12; MP e CS sem posts em 23/12)",
+   "tarefa": "Fonte do MP e do CS depois da Angela: decidido em 18/12 (MP Joel Jota + Divã/Ana Beatriz; CS Flow com comediantes)",
    "prazo": "2026-12-18",
-   "status": "pendente",
+   "status": "feito",
    "id": "mp-cs-pos-angela"
   }
  ],
@@ -179,14 +179,14 @@
    "agendado_ate": "2026-12-22",
    "cortes_prontos": 1000,
    "dura_ate": "janeiro",
-   "obs": "3/dia só TikTok + IG. 22/12 completo (3º post = Angela). Nada em 23/12."
+   "obs": "22/12 completo; 23/12 Angela (JesusCopy). A partir de 24/12: Flow com Porchat, Afonso Padilha e Rafael Portugal (~290 cortes, sem custo). Só TikTok + IG."
   },
   {
    "canal": "Mente Próspera",
    "agendado_ate": "2026-12-22",
    "cortes_prontos": 600,
-   "dura_ate": "23/12 (fim da Angela)",
-   "obs": "22/12: 3 cortes da Angela (carreira/fé leve). Nada em 23/12; depois precisa de nova fonte."
+   "dura_ate": "fevereiro",
+   "obs": "22/12 Angela; 23/12 Angela (JesusCopy). A partir de 24/12: Joel Jota (ansiedade) alternando com Divã/Ana Beatriz (~200 cortes, sem custo)."
   },
   {
    "canal": "Modo Hype",

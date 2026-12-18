@@ -4,6 +4,9 @@ Registro com data de tudo o que o Diogo decidiu. A rotina diária lê este arqui
 
 Canais: Mente Próspera (MP), Fora do Mapa (FM), Corte Seco (CS), Modo Hype (MH), Casos de Crime (CC) e o perfil pessoal @diogohrique.
 
+## 18/12
+- Fontes depois da Angela (aprovado "usar as recomendadas"): MP = Joel Jota (ansiedade/autossabotagem) alternando com Divã Podcast (Ana Beatriz Barbosa); CS = Flow Podcast com comediantes (Fábio Porchat, Afonso Padilha, Rafael Portugal). Começa 24/12. 23/12 fecha MP e CS com a Angela do JesusCopy (fontes nunca usadas). Detalhes e legendas em notas/rotina.md.
+
 ## 17/12
 - YouTube do Casos de Crime: Diogo conferiu o status da conta no YouTube Studio, sem nenhum aviso (tudo ok). A queda de 10–14/12 não foi penalidade; distribuição voltou em parte desde 14/12.
 
