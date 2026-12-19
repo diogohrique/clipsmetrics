@@ -98,3 +98,11 @@ Medianas dos posts com 1 a 7 dias:
 - Zerados IG: MP 72%, MH 50%, CS 39%, CC 39%, FM 0%. MP YT +8 inscritos (33 → 41).
 - @diogohrique IG 665 → 669. Casas Bahia 120,8 mil; "Não compre" 3,3 mil IG, 2,2 mil YT.
 - RE: ~9 cortes com nota ≥6 restantes (~3 dias, acaba ~25/12). Congo: 38.
+
+## 19/12
+- Agendado 23/12 (20 posts): Filho Herói P22–24 (TT/YT), CC IG P19–21, Congo P11–13, FM YT Gibraltar (casamento de Lennon e Yoko) + Rússia (mercearia de Seiza), Resident Evil P22–24, MP 3 e CS 3 com a Angela (JesusCopy, temas leves: amor no banco, copo d'água na fila, metas e humilhação / palco de 50 mil, Freud e versículo, psicanalista escondida). Último dia da Angela.
+- MP YouTube: 41 → 77 inscritos em 1 dia; 28,6 mil views/7d.
+- CC TikTok 76 mil/7d, mediana 1.448; seguidores 85.800. CC YT: Filho Herói P4 894, P5 1.149, P6 192; P7–9 com 0–2.
+- FM YT avulsos: 10 posts, 31 views (90% zerados); mas Somália (explosões) fez 1.010 em <24 h.
+- @diogohrique IG 669 → 681. "Loja em ponto próprio" (áudio novo): 1,8 mil IG, 556 YT, 336 TT em <24 h. TikTok do post de 18/12 publicado.
+- RE: só 3 cortes bons restantes (24/12). Congo: 35.

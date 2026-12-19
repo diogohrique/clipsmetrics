@@ -9,12 +9,22 @@
   {
    "nivel": "bom",
    "titulo": "TikTok do Casos de Crime voltou a crescer",
-   "detalhe": "83,7 mil views em 7 dias, mediana 1.657, nenhum zerado. Seguidores 85.619 → 85.714."
+   "detalhe": "76 mil views em 7 dias, mediana 1.448, nenhum zerado. Seguidores 85.714 → 85.800."
   },
   {
    "nivel": "bom",
-   "titulo": "@diogohrique chegou a 669 seguidores no IG",
-   "detalhe": "Casas Bahia 120,8 mil views no IG. 'Não compre nada de quem não precisa vender': 3,3 mil IG, 2,2 mil YT, 372 TikTok. Resposta: 9,4 mil IG."
+   "titulo": "@diogohrique chegou a 681 seguidores no IG",
+   "detalhe": "'Loja em ponto próprio' (18/12, áudio novo): 1,8 mil IG, 556 YT e 336 TikTok em menos de 24 h. 'Não compre': 3,4 mil IG, 2,2 mil YT. Casas Bahia segue acima de 120 mil."
+  },
+  {
+   "nivel": "bom",
+   "titulo": "YouTube do Mente Próspera: 41 → 77 inscritos em 1 dia",
+   "detalhe": "28,6 mil views em 7 dias (eram 16 mil ontem), mediana 1.007, nenhum zerado."
+  },
+  {
+   "nivel": "atencao",
+   "titulo": "Modo Hype: Resident Evil acaba em 24/12",
+   "detalhe": "Só restam 3 cortes com nota ≥6 (P25–27 em 24/12). Precisa da próxima saga para 25/12: sugestão The Last of Us (PeeWee, 53 cortes com nota ≥7, sem custo)."
   },
   {
    "nivel": "atencao",
@@ -44,12 +54,12 @@
   {
    "nivel": "bom",
    "titulo": "Fora do Mapa: Congo no ar desde 19/12",
-   "detalhe": "Congo P1–10 agendados até 22/12; 38 cortes restantes. TT+IG do FM: mediana 424 (TT) e 138 (IG), nenhum zerado."
+   "detalhe": "Congo P1–13 agendados até 23/12; 35 cortes restantes. TT+IG do FM: mediana 389 (TT) e 134 (IG), nenhum zerado."
   },
   {
    "nivel": "atencao",
    "titulo": "YouTube do Fora do Mapa (avulsos) quase zerado",
-   "detalhe": "8 avulsos com 24 h ou mais somam 30 views (88% zerados). Proposta de pausa em 20/12 se continuar assim."
+   "detalhe": "10 avulsos com 24 h ou mais somam 31 views (90% zerados). Exceção: Somália (explosões, 18/12) fez 1.010 views em menos de 24 h. Comparação final em 20/12."
   }
  ],
  "campeonatos": [
@@ -69,7 +79,7 @@
    "inicio": "2026-11-18",
    "fim": "2026-12-23",
    "pagamento": "R$1 a cada mil views, até R$200 por vídeo",
-   "agendado_ate": "2026-12-22",
+   "agendado_ate": "2026-12-23",
    "status": "ativo",
    "obs": "Karina Bacchi como fonte desde 06/12; 23/12 fecha com JesusCopy. Depois: MP Joel Jota/Divã, CS Flow."
   },
@@ -157,43 +167,50 @@
    "prazo": "2026-12-18",
    "status": "feito",
    "id": "mp-cs-pos-angela"
+  },
+  {
+   "quem": "Você",
+   "tarefa": "Escolher a próxima saga do Modo Hype depois do Resident Evil (sugestão: The Last of Us)",
+   "prazo": "2026-12-20",
+   "status": "pendente",
+   "id": "mh-proxima-saga"
   }
  ],
  "estoque": [
   {
    "canal": "Casos de Crime",
-   "agendado_ate": "2026-12-22",
+   "agendado_ate": "2026-12-23",
    "cortes_prontos": 100,
    "dura_ate": "fim de dezembro",
-   "obs": "Filho Herói P1–21 até 22/12 (TT/YT). IG: Filho Herói P16–18 em 22/12."
+   "obs": "Filho Herói P1–24 até 23/12 (TT/YT). IG: P19–21 em 23/12."
   },
   {
    "canal": "Fora do Mapa",
-   "agendado_ate": "2026-12-22",
+   "agendado_ate": "2026-12-23",
    "cortes_prontos": 520,
    "dura_ate": "início de janeiro",
-   "obs": "TT+IG: Congo P1–10 até 22/12; 38 cortes restantes. YT: avulsos (22/12: Suíça e Somália)."
+   "obs": "TT+IG: Congo P1–13 até 23/12; 35 cortes restantes. YT: avulsos (23/12: Gibraltar e Rússia)."
   },
   {
    "canal": "Corte Seco",
-   "agendado_ate": "2026-12-22",
+   "agendado_ate": "2026-12-23",
    "cortes_prontos": 1000,
    "dura_ate": "janeiro",
-   "obs": "22/12 completo; 23/12 Angela (JesusCopy). A partir de 24/12: Flow com Porchat, Afonso Padilha e Rafael Portugal (~290 cortes, sem custo). Só TikTok + IG."
+   "obs": "23/12: Angela (JesusCopy). A partir de 24/12: Flow com Porchat, Afonso Padilha e Rafael Portugal. Só TikTok + IG."
   },
   {
    "canal": "Mente Próspera",
-   "agendado_ate": "2026-12-22",
+   "agendado_ate": "2026-12-23",
    "cortes_prontos": 600,
    "dura_ate": "fevereiro",
-   "obs": "22/12 Angela; 23/12 Angela (JesusCopy). A partir de 24/12: Joel Jota (ansiedade) alternando com Divã/Ana Beatriz (~200 cortes, sem custo)."
+   "obs": "23/12: Angela (JesusCopy). A partir de 24/12: Joel Jota alternando com Divã/Ana Beatriz."
   },
   {
    "canal": "Modo Hype",
-   "agendado_ate": "2026-12-22",
+   "agendado_ate": "2026-12-23",
    "cortes_prontos": 530,
    "dura_ate": "fim de dezembro",
-   "obs": "Resident Evil P1–21 até 22/12 (~9 cortes com nota ≥6 restantes, ~3 dias). Só IG + YouTube."
+   "obs": "Resident Evil P1–24 até 23/12; só 3 cortes bons (24/12). Próxima saga a decidir."
   }
  ],
  "testes": [
