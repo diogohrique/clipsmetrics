@@ -4,6 +4,9 @@ Registro com data de tudo o que o Diogo decidiu. A rotina diária lê este arqui
 
 Canais: Mente Próspera (MP), Fora do Mapa (FM), Corte Seco (CS), Modo Hype (MH), Casos de Crime (CC) e o perfil pessoal @diogohrique.
 
+## 19/12
+- @diogohrique, vídeo do último sábado antes do Natal (1-Brutos/IMG_9764.MOV, 64 s): corte só no fim (62,7 s, depois do "valeu", antes da mão na câmera), áudio novo, sem cortar pausas. Título "COMO ESTÃO AS VENDAS / NO ÚLTIMO SÁBADO / ANTES DO NATAL?" e legenda aprovados. Vídeo DATADO: publicar só em 19/12 (nunca no YouTube depois). Publicar depois do "pode postar".
+
 ## 18/12
 - NOVO PADRÃO DE ÁUDIO (Diogo: "áudio novo bem melhor"): o filtro antigo (afftdn + compressor) subia o barulho da rua junto com a voz. Agora: highpass=f=110,arnndn=m=ferramentas/video/modelos/bd.rnnn:mix=0.85,equalizer=f=3000:t=q:w=1:g=3,acompressor=threshold=-20dB:ratio=2:attack=15:release=250,loudnorm=I=-14:TP=-1.5:LRA=11, saída 48 kHz AAC 256k. Medido no IMG_9755: diferença voz/fundo 4,7 dB (antigo) → 11,5 dB (novo). Modelo RNNoise "beguiling-drafter" (GregorR/rnnoise-models) salvo no repositório.
 - "Loja em ponto próprio" postado com o áudio novo em 18/12: IG https://www.instagram.com/reel/DhGg1-SuLWN/ , YT https://youtube.com/shorts/LHVWBECqmVI , TikTok Cut.Pro post 136553383313670144. Drive 2-Editados: v2 4K 19sItycEHakiUk06BWTyRQUkdAbN5oiuW, v2 1080p 1fKNAmRifwmOfNhzLqFnzCsac467yUwsv (link público removido).
