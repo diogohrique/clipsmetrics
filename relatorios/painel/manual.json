@@ -2,29 +2,34 @@
  "nota": "Partes do painel escritas à mão (o resto vem dos dados coletados). Atualize aqui e rode ferramentas/painel/gerar.py.",
  "alertas": [
   {
+   "nivel": "atencao",
+   "titulo": "Submissões do Cut.Pro expiram em 30 dias",
+   "detalhe": "Congo expirou em 19/12; quase todas as outras vencem em 22–23/12. Os cortes continuam postando: a lista de 3.825 cortes foi salva no repositório (relatorios/estoque/cortes.json)."
+  },
+  {
    "nivel": "bom",
    "titulo": "YouTube do Casos de Crime voltou a distribuir",
    "detalhe": "Conta sem avisos (Diogo conferiu em 17/12). Filho Herói P4 898 e P5 1.071 views (17/12); Esposa Perversa P10 e P12 passaram de mil. Ainda oscila (P6 com 1 view)."
   },
   {
-   "nivel": "bom",
-   "titulo": "TikTok do Casos de Crime voltou a crescer",
-   "detalhe": "76 mil views em 7 dias, mediana 1.448, nenhum zerado. Seguidores 85.714 → 85.800."
+   "nivel": "critico",
+   "titulo": "Casos de Crime · TikTok: Filho Herói não pegou",
+   "detalhe": "Esposa Perversa fazia 1–34 mil por post; Filho Herói P1–12 fica entre 107 e 436 views. Mediana do TT caiu de 1.448 para 458. Proposta: trocar para o Maníaco do DF começando pelos ganchos mais fortes."
   },
   {
    "nivel": "bom",
-   "titulo": "@diogohrique chegou a 681 seguidores no IG",
-   "detalhe": "'Loja em ponto próprio' (18/12, áudio novo): 1,8 mil IG, 556 YT e 336 TikTok em menos de 24 h. 'Não compre': 3,4 mil IG, 2,2 mil YT. Casas Bahia segue acima de 120 mil."
+   "titulo": "@diogohrique chegou a 691 seguidores no IG",
+   "detalhe": "Último sábado antes do Natal (19/12): 2,9 mil IG em 1 dia. Loja em ponto próprio: 1,9 mil IG, 577 YT, 494 TT. YouTube pessoal 23 → 25 inscritos."
   },
   {
    "nivel": "bom",
-   "titulo": "YouTube do Mente Próspera: 41 → 77 inscritos em 1 dia",
-   "detalhe": "28,6 mil views em 7 dias (eram 16 mil ontem), mediana 1.007, nenhum zerado."
+   "titulo": "YouTube do Mente Próspera: 41 → 81 inscritos em 2 dias",
+   "detalhe": "30,2 mil views em 7 dias, mediana 1.044, nenhum zerado."
   },
   {
    "nivel": "atencao",
    "titulo": "Modo Hype: Resident Evil acaba em 24/12",
-   "detalhe": "Só restam 3 cortes com nota ≥6 (P25–27 em 24/12). Precisa da próxima saga para 25/12: sugestão The Last of Us (PeeWee, 53 cortes com nota ≥7, sem custo)."
+   "detalhe": "Resident Evil termina em 24/12 (P25–27). Para 25/12 precisa de nova saga: The Last of Us (53 cortes ≥7) ou Metal Gear (46). Dead Space e GTA San Andreas expiraram no Cut.Pro."
   },
   {
    "nivel": "atencao",
@@ -54,12 +59,12 @@
   {
    "nivel": "bom",
    "titulo": "Fora do Mapa: Congo no ar desde 19/12",
-   "detalhe": "Congo P1–13 agendados até 23/12; 35 cortes restantes. TT+IG do FM: mediana 389 (TT) e 134 (IG), nenhum zerado."
+   "detalhe": "Congo P1–16 agendados até 24/12; 31 cortes restantes. Submissão expirou em 19/12, mas os cortes continuam postando (lista salva em cache)."
   },
   {
-   "nivel": "atencao",
+   "nivel": "critico",
    "titulo": "YouTube do Fora do Mapa (avulsos) quase zerado",
-   "detalhe": "10 avulsos com 24 h ou mais somam 31 views (90% zerados). Exceção: Somália (explosões, 18/12) fez 1.010 views em menos de 24 h. Comparação final em 20/12."
+   "detalhe": "Semana 13–19/12: 14 avulsos, 1.049 views, mas 1.012 vieram de um só (Somália, explosões). Os outros 13 somam 37. Proposta: pausar ou manter 1/dia só com temas de perigo."
   }
  ],
  "campeonatos": [
@@ -80,7 +85,7 @@
    "fim": "2026-12-23",
    "pagamento": "R$1 a cada mil views, até R$200 por vídeo",
    "agendado_ate": "2026-12-23",
-   "status": "ativo",
+   "status": "encerrado",
    "obs": "Karina Bacchi como fonte desde 06/12; 23/12 fecha com JesusCopy. Depois: MP Joel Jota/Divã, CS Flow."
   },
   {
@@ -179,38 +184,38 @@
  "estoque": [
   {
    "canal": "Casos de Crime",
-   "agendado_ate": "2026-12-23",
+   "agendado_ate": "2026-12-24",
    "cortes_prontos": 100,
    "dura_ate": "fim de dezembro",
-   "obs": "Filho Herói P1–24 até 23/12 (TT/YT). IG: P19–21 em 23/12."
+   "obs": "Filho Herói P1–27 até 24/12 (TT/YT). IG: P22–24 em 24/12. Reserva: Maníaco do DF (56 cortes)."
   },
   {
    "canal": "Fora do Mapa",
-   "agendado_ate": "2026-12-23",
+   "agendado_ate": "2026-12-24",
    "cortes_prontos": 520,
    "dura_ate": "início de janeiro",
-   "obs": "TT+IG: Congo P1–13 até 23/12; 35 cortes restantes. YT: avulsos (23/12: Gibraltar e Rússia)."
+   "obs": "TT+IG: Congo P1–16 até 24/12 (só 2 em 24/12); 31 restantes. YT: avulsos (24/12: Somália e Coreia)."
   },
   {
    "canal": "Corte Seco",
-   "agendado_ate": "2026-12-23",
+   "agendado_ate": "2026-12-24",
    "cortes_prontos": 1000,
    "dura_ate": "janeiro",
-   "obs": "23/12: Angela (JesusCopy). A partir de 24/12: Flow com Porchat, Afonso Padilha e Rafael Portugal. Só TikTok + IG."
+   "obs": "Desde 24/12: Flow com Porchat, Afonso Padilha e Rafael Portugal. Só TikTok + IG."
   },
   {
    "canal": "Mente Próspera",
-   "agendado_ate": "2026-12-23",
+   "agendado_ate": "2026-12-24",
    "cortes_prontos": 600,
    "dura_ate": "fevereiro",
-   "obs": "23/12: Angela (JesusCopy). A partir de 24/12: Joel Jota alternando com Divã/Ana Beatriz."
+   "obs": "Desde 24/12: Joel Jota (Augusto Cury) alternando com Divã/Ana Beatriz."
   },
   {
    "canal": "Modo Hype",
-   "agendado_ate": "2026-12-23",
+   "agendado_ate": "2026-12-24",
    "cortes_prontos": 530,
    "dura_ate": "fim de dezembro",
-   "obs": "Resident Evil P1–24 até 23/12; só 3 cortes bons (24/12). Próxima saga a decidir."
+   "obs": "Resident Evil termina em 24/12 (P25–27). Próxima saga a decidir."
   }
  ],
  "testes": [

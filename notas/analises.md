@@ -106,3 +106,10 @@ Medianas dos posts com 1 a 7 dias:
 - FM YT avulsos: 10 posts, 31 views (90% zerados); mas Somália (explosões) fez 1.010 em <24 h.
 - @diogohrique IG 669 → 681. "Loja em ponto próprio" (áudio novo): 1,8 mil IG, 556 YT, 336 TT em <24 h. TikTok do post de 18/12 publicado.
 - RE: só 3 cortes bons restantes (24/12). Congo: 35.
+
+## 20/12
+- Cut.Pro: submissões expiram 30 dias após a criação (Congo expirou 19/12; a maioria vence 22–23/12). Teste: corte de sub expirada posta e renderiza normal. Cache de 73 subs / 3.825 cortes salvo em relatorios/estoque/cortes.json. Dead Space, GTA SA, Ícaro e outras já tinham expirado (sem cache).
+- Agendado 24/12: Filho Herói P25–27, CC IG P22–24, Congo P14–16, FM YT Somália (comissário explodido) + Coreia (museu de guerra), RE P25–27 (fim), MP estreia Augusto Cury/Joel Jota + Divã (Ana Beatriz), CS estreia Flow (Rafael Portugal, Porchat).
+- CC TikTok: Filho Herói P1–12 com 107–436 views (Esposa Perversa fazia 1–34 mil). Mediana do TT 1.448 → 458. O caso não pegou no TikTok; no YT P4/P5 ~1 mil.
+- FM YouTube semana 13–19/12: 14 posts, 1.049 views, mas 1.012 de um só (Somália/explosões). 13 outros somam 37.
+- MP YouTube 77 → 81 (30,2 mil views/7d). @diogohrique IG 681 → 691; sábado antes do Natal 2,9 mil IG em 1 dia (YT 0).

@@ -47,3 +47,6 @@ SITUAÇÃO: o foco do usuário é crescer views e seguidores. Teto de 120 crédi
    d) git add -A && git commit -m "Rotina de DD/MM" && git push origin main (tentar até 4 vezes se falhar a rede). Nunca commitar credenciais (/root/.segredos fica fora do repositório).
 
 NOTA TÉCNICA (11/12): ao remarcar os horários fixos antigos de MP (12:00/17:30/21:30) e CS (12:00/18:00/21:00), classificar a faixa pela ORDEM do dia (1º=manhã, 2º=tarde, 3º=noite), não pela hora — o 18:00 do CS é o post da tarde. Já deu post duplicado duas vezes por isso.
+
+CACHE DE CORTES (20/12): as submissões do Cut.Pro EXPIRAM 30 dias depois de criadas (GET clips dá 410 SUBMISSION_EXPIRED), mas os edit_id continuam postando e renderizando normalmente (testado com o Congo em 20/12). A lista de todos os cortes fica salva em relatorios/estoque/cortes.json (por sub: video, titulo, autor, clips com edit_id/start_time/end_time/rating/title/description). Quando a sub der 410, usar o cache. Ao usar fonte nova, adicionar ao cache antes de expirar.
+
