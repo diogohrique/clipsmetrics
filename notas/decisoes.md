@@ -5,6 +5,7 @@ Registro com data de tudo o que o Diogo decidiu. A rotina diária lê este arqui
 Canais: Mente Próspera (MP), Fora do Mapa (FM), Corte Seco (CS), Modo Hype (MH), Casos de Crime (CC) e o perfil pessoal @diogohrique.
 
 ## 21/12
+- Casos de Crime: TROCAR o Filho Herói pelo MANÍACO DO DF (decisão do Diogo). Fonte: Investigação Criminal "O Maníaco do Distrito Federal" (8r2j4WeW2qs, sub 127330154917269504, no cache). TikTok/YouTube: Maníaco P1–3 em 25/12 (os posts do Filho Herói P28–30 de 25/12 foram apagados); o Filho Herói fecha em P27. Instagram: Filho Herói P25–27 em 25/12 e Maníaco P1 a partir de 26/12 (segue 3 partes atrás). Ordem da história, nota ≥7, pulando detalhe gráfico (esganadura, crime sexual). Legendas no mesmo formato: "Caso Maníaco do DF Parte N: …".
 - Modo Hype: próxima saga = THE LAST OF US (decisão do Diogo). Fonte: PeeWee "Saga The Last of Us" (Q4Mz1SEN1iM, sub 127118782929440768, no cache). Começa em 25/12 com P1–3, 3/dia em ordem de start_time, pulando nota <7. Legendas: IG "Saga The Last of Us | Parte N 🍄\n…\n\n…👇\n\n🎥 PeeWee\n#thelastofus #games #cortes"; YT "Título | The Last of Us Parte N #shorts", descrição "pergunta Créditos: PeeWee. #thelastofus #games", cat 20.
 
 ## 19/12

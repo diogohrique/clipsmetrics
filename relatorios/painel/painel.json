@@ -3519,9 +3519,9 @@
    "detalhe": "Conta sem avisos (Diogo conferiu em 17/12). Filho Herói P4 898 e P5 1.071 views (17/12); Esposa Perversa P10 e P12 passaram de mil. Ainda oscila (P6 com 1 view)."
   },
   {
-   "nivel": "critico",
-   "titulo": "Casos de Crime · TikTok: Filho Herói não pegou",
-   "detalhe": "Esposa Perversa fazia 1–34 mil por post; Filho Herói P1–12 fica entre 107 e 436 views. Mediana do TT caiu de 1.448 para 458. Proposta: trocar para o Maníaco do DF começando pelos ganchos mais fortes."
+   "nivel": "atencao",
+   "titulo": "Casos de Crime: Maníaco do DF começa em 25/12",
+   "detalhe": "Filho Herói não pegou no TikTok (107–436 views por post). Decisão do Diogo em 21/12: trocar. TikTok/YouTube P1–3 em 25/12; Instagram começa em 26/12."
   },
   {
    "nivel": "bom",
@@ -3694,7 +3694,7 @@
    "agendado_ate": "2026-12-25",
    "cortes_prontos": 100,
    "dura_ate": "fim de dezembro",
-   "obs": "Filho Herói P1–30 até 25/12 (TT/YT). IG: P25–27 em 25/12. Reserva: Maníaco do DF (56 cortes)."
+   "obs": "Filho Herói encerrado em P27 (TT/YT 24/12, IG 25/12). Maníaco do DF desde 25/12 no TT/YT (P1–3); IG a partir de 26/12. 56 cortes."
   },
   {
    "canal": "Fora do Mapa",
@@ -3771,7 +3771,7 @@
  ],
  "_meta": [
   {
-   "atualizado": "2026-12-21T20:23:17Z",
+   "atualizado": "2026-12-21T20:38:29Z",
    "base": "posts-2026-12-21.json"
   }
  ]

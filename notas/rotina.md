@@ -52,3 +52,4 @@ CACHE DE CORTES (20/12): as submissões do Cut.Pro EXPIRAM 30 dias depois de cri
 
 
 - MH (21/12): saga The Last of Us (PeeWee, Q4Mz1SEN1iM, sub 127118782929440768, cache) desde 25/12, P1–3 em 25/12; 3/dia, ordem de start_time, pulando nota <7. Tag #thelastofus, emoji 🍄.
+- CC (21/12): série Maníaco do DF (8r2j4WeW2qs, sub 127330154917269504, cache) desde 25/12 no TikTok/YT (P1–3 em 25/12: 127332033055301632, 127332033076273152, 127332033084661760). IG começa em 26/12 com P1–3 (os mesmos edit_id), seguindo 3 partes atrás. Ordem da história, nota ≥7, pulando detalhe gráfico. Filho Herói encerrado em P27.
