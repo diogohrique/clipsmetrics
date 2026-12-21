@@ -113,3 +113,8 @@ Medianas dos posts com 1 a 7 dias:
 - CC TikTok: Filho Herói P1–12 com 107–436 views (Esposa Perversa fazia 1–34 mil). Mediana do TT 1.448 → 458. O caso não pegou no TikTok; no YT P4/P5 ~1 mil.
 - FM YouTube semana 13–19/12: 14 posts, 1.049 views, mas 1.012 de um só (Somália/explosões). 13 outros somam 37.
 - MP YouTube 77 → 81 (30,2 mil views/7d). @diogohrique IG 681 → 691; sábado antes do Natal 2,9 mil IG em 1 dia (YT 0).
+
+## 21/12
+- Casos de Crime, semana 14–20/12 contra 07–13/12: TikTok 82,2 mil → 15,8 mil views (−81%, mediana 995 → 267). YouTube 11 mil → 5,8 mil (mediana 401 → 8). Instagram 1,6 mil → 1,8 mil, com tempo médio 15,9 → 25 s. A queda é a troca da Esposa Perversa pelo Filho Herói. Relatório: relatorios/semanal/2026-12-21-casos-de-crime.md.
+- 7 dias: YouTube do Mente Próspera 33,6 mil views, mediana 1.058, 83 inscritos. Fora do Mapa no YouTube: 92% zerados (1.028 views em 12 posts, 1.012 de um só).
+- 25/12 agendado (17 posts), exceto o Modo Hype, que espera a decisão da próxima saga.
