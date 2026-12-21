@@ -32,9 +32,9 @@
    "detalhe": "33,6 mil views em 7 dias, mediana 1.058, nenhum zerado. Melhor: \"Toda pessoa difícil na sua vida tem uma função\" (18,5 mil)."
   },
   {
-   "nivel": "critico",
-   "titulo": "Modo Hype: 25/12 sem post",
-   "detalhe": "Resident Evil acaba em 24/12. Falta a decisão da próxima saga: The Last of Us (53 cortes ≥7) ou Metal Gear (46). Os outros canais já estão agendados até 25/12."
+   "nivel": "bom",
+   "titulo": "Modo Hype: The Last of Us começa em 25/12",
+   "detalhe": "Decisão do Diogo em 21/12. P1–3 agendados em 25/12 (Instagram + YouTube). 50 cortes com nota ≥7."
   },
   {
    "nivel": "atencao",
@@ -182,7 +182,7 @@
    "quem": "Você",
    "tarefa": "Escolher a próxima saga do Modo Hype depois do Resident Evil (sugestão: The Last of Us)",
    "prazo": "2026-12-20",
-   "status": "pendente",
+   "status": "feito",
    "id": "mh-proxima-saga"
   }
  ],
@@ -217,10 +217,10 @@
   },
   {
    "canal": "Modo Hype",
-   "agendado_ate": "2026-12-24",
+   "agendado_ate": "2026-12-25",
    "cortes_prontos": 530,
    "dura_ate": "fim de dezembro",
-   "obs": "Resident Evil termina em 24/12 (P25–27). Próxima saga a decidir."
+   "obs": "Saga The Last of Us desde 25/12 (P1–3). Resident Evil terminou em 24/12."
   }
  ],
  "testes": [

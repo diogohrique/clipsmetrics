@@ -4,6 +4,9 @@ Registro com data de tudo o que o Diogo decidiu. A rotina diária lê este arqui
 
 Canais: Mente Próspera (MP), Fora do Mapa (FM), Corte Seco (CS), Modo Hype (MH), Casos de Crime (CC) e o perfil pessoal @diogohrique.
 
+## 21/12
+- Modo Hype: próxima saga = THE LAST OF US (decisão do Diogo). Fonte: PeeWee "Saga The Last of Us" (Q4Mz1SEN1iM, sub 127118782929440768, no cache). Começa em 25/12 com P1–3, 3/dia em ordem de start_time, pulando nota <7. Legendas: IG "Saga The Last of Us | Parte N 🍄\n…\n\n…👇\n\n🎥 PeeWee\n#thelastofus #games #cortes"; YT "Título | The Last of Us Parte N #shorts", descrição "pergunta Créditos: PeeWee. #thelastofus #games", cat 20.
+
 ## 19/12
 - @diogohrique, vídeo do último sábado antes do Natal (1-Brutos/IMG_9764.MOV, 64 s): corte só no fim (62,7 s, depois do "valeu", antes da mão na câmera), áudio novo, sem cortar pausas. Título "COMO ESTÃO AS VENDAS / NO ÚLTIMO SÁBADO / ANTES DO NATAL?" e legenda aprovados. Vídeo DATADO: publicar só em 19/12 (nunca no YouTube depois). Postado em 19/12 ("pode postar"): IG https://www.instagram.com/reel/DhIgo69B51d/ , YT https://youtube.com/shorts/zyNz-BoX2lM , TikTok Cut.Pro post 136834429158555648. Drive 2-Editados: 4K 18PF3dTW6XPSlLMlrC-7z4S_AG7LI9gd8, 1080p 1oZ1BjLhu_j4rg0A3mIp88dlyfS25L3mI (link público removido).
 

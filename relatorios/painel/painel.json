@@ -4,17 +4,17 @@
    "canal": "Casos de Crime",
    "rede": "instagram",
    "posts": 18,
-   "views": 1439,
-   "mediana": 62,
+   "views": 1484,
+   "mediana": 114,
    "zerados_pct": 17,
-   "ig_tempo_s": 27.3
+   "ig_tempo_s": 24.2
   },
   {
    "canal": "Casos de Crime",
    "rede": "tiktok",
    "posts": 18,
-   "views": 15015,
-   "mediana": 307,
+   "views": 7927,
+   "mediana": 246,
    "zerados_pct": 0,
    "ig_tempo_s": null
   },
@@ -22,26 +22,26 @@
    "canal": "Casos de Crime",
    "rede": "youtube",
    "posts": 18,
-   "views": 5833,
-   "mediana": 72,
-   "zerados_pct": 28,
+   "views": 5772,
+   "mediana": 48,
+   "zerados_pct": 39,
    "ig_tempo_s": null
   },
   {
    "canal": "Corte Seco",
    "rede": "instagram",
    "posts": 18,
-   "views": 2518,
-   "mediana": 158,
+   "views": 2467,
+   "mediana": 156,
    "zerados_pct": 11,
-   "ig_tempo_s": 12.7
+   "ig_tempo_s": 11.9
   },
   {
    "canal": "Corte Seco",
    "rede": "tiktok",
    "posts": 18,
-   "views": 9464,
-   "mediana": 494,
+   "views": 9566,
+   "mediana": 508,
    "zerados_pct": 0,
    "ig_tempo_s": null
   },
@@ -49,16 +49,16 @@
    "canal": "Fora do Mapa",
    "rede": "instagram",
    "posts": 18,
-   "views": 3433,
+   "views": 6062,
    "mediana": 125,
    "zerados_pct": 0,
-   "ig_tempo_s": 11.0
+   "ig_tempo_s": 11.7
   },
   {
    "canal": "Fora do Mapa",
    "rede": "tiktok",
    "posts": 18,
-   "views": 6272,
+   "views": 6214,
    "mediana": 310,
    "zerados_pct": 0,
    "ig_tempo_s": null
@@ -67,8 +67,8 @@
    "canal": "Fora do Mapa",
    "rede": "youtube",
    "posts": 12,
-   "views": 1028,
-   "mediana": 0,
+   "views": 1029,
+   "mediana": 1,
    "zerados_pct": 83,
    "ig_tempo_s": null
   },
@@ -76,17 +76,17 @@
    "canal": "Mente Próspera",
    "rede": "instagram",
    "posts": 18,
-   "views": 327,
+   "views": 205,
    "mediana": 2,
-   "zerados_pct": 67,
-   "ig_tempo_s": 6.9
+   "zerados_pct": 72,
+   "ig_tempo_s": 6.2
   },
   {
    "canal": "Mente Próspera",
    "rede": "tiktok",
    "posts": 18,
-   "views": 5842,
-   "mediana": 306,
+   "views": 6258,
+   "mediana": 327,
    "zerados_pct": 0,
    "ig_tempo_s": null
   },
@@ -94,8 +94,8 @@
    "canal": "Mente Próspera",
    "rede": "youtube",
    "posts": 18,
-   "views": 33649,
-   "mediana": 1058,
+   "views": 34452,
+   "mediana": 1064,
    "zerados_pct": 0,
    "ig_tempo_s": null
   },
@@ -103,18 +103,18 @@
    "canal": "Modo Hype",
    "rede": "instagram",
    "posts": 18,
-   "views": 1928,
-   "mediana": 135,
-   "zerados_pct": 17,
-   "ig_tempo_s": 9.8
+   "views": 2202,
+   "mediana": 140,
+   "zerados_pct": 11,
+   "ig_tempo_s": 10.1
   },
   {
    "canal": "Modo Hype",
    "rede": "youtube",
    "posts": 18,
-   "views": 15421,
-   "mediana": 938,
-   "zerados_pct": 11,
+   "views": 13291,
+   "mediana": 857,
+   "zerados_pct": 22,
    "ig_tempo_s": null
   }
  ],
@@ -122,7 +122,7 @@
   {
    "canal": "Casos de Crime",
    "inscritos": 585,
-   "views_7d": 5833,
+   "views_7d": 5772,
    "pct_assistido": null,
    "duracao_media_s": null,
    "ganhos": 7,
@@ -131,7 +131,7 @@
   {
    "canal": "Fora do Mapa",
    "inscritos": 61,
-   "views_7d": 1028,
+   "views_7d": 1029,
    "pct_assistido": null,
    "duracao_media_s": null,
    "ganhos": 0,
@@ -140,7 +140,7 @@
   {
    "canal": "Mente Próspera",
    "inscritos": 83,
-   "views_7d": 33649,
+   "views_7d": 34452,
    "pct_assistido": null,
    "duracao_media_s": null,
    "ganhos": 55,
@@ -158,7 +158,7 @@
   {
    "canal": "Modo Hype",
    "inscritos": 23,
-   "views_7d": 15421,
+   "views_7d": 13291,
    "pct_assistido": null,
    "duracao_media_s": null,
    "ganhos": 4,
@@ -1250,25 +1250,11 @@
    "id": "MQGd2CGv7fw"
   },
   {
-   "canal": "Casos de Crime",
-   "rede": "tiktok",
-   "titulo": "Caso Esposa Perversa Parte 7: a filha conta que o pai sempre dizia qu....",
-   "views": 5315,
-   "id": "7719181348363193607"
-  },
-  {
    "canal": "Modo Hype",
    "rede": "youtube",
    "titulo": "O vírus que começou tudo 🧪 | Resident Evil Parte 1 #shorts",
    "views": 2888,
    "id": "WIeTe6LyA8M"
-  },
-  {
-   "canal": "Casos de Crime",
-   "rede": "tiktok",
-   "titulo": "Caso Esposa Perversa Parte 8: a vizinha ouve a esposa gritando ao tel....",
-   "views": 2142,
-   "id": "7719212777176386834"
   },
   {
    "canal": "Mente Próspera",
@@ -1346,6 +1332,20 @@
    "titulo": "A corrida atrás do pai | Caso Filho Herói Parte 5 #shorts",
    "views": 1156,
    "id": "P8PvzqqcrEg"
+  },
+  {
+   "canal": "Mente Próspera",
+   "rede": "youtube",
+   "titulo": "Acordar às 5h contra a sua biologia te deixa mais explosivo 😤 #shorts",
+   "views": 1142,
+   "id": "Hy5b7iVJRNs"
+  },
+  {
+   "canal": "Mente Próspera",
+   "rede": "youtube",
+   "titulo": "Fazer tudo ao mesmo tempo é como abrir vários ralos na piscina 🧠 #shor...",
+   "views": 1134,
+   "id": "Y4LRXtZV6yo"
   }
  ],
  "seguidores_hist": [
@@ -3496,11 +3496,11 @@
   {
    "nivel": "critico",
    "titulo": "Fora do Mapa · YouTube: 83% zerados",
-   "detalhe": "12 posts em 7 dias, mediana de 0 views."
+   "detalhe": "12 posts em 7 dias, mediana de 1 views."
   },
   {
    "nivel": "critico",
-   "titulo": "Mente Próspera · Instagram: 67% zerados",
+   "titulo": "Mente Próspera · Instagram: 72% zerados",
    "detalhe": "18 posts em 7 dias, mediana de 2 views."
   },
   {
@@ -3534,9 +3534,9 @@
    "detalhe": "33,6 mil views em 7 dias, mediana 1.058, nenhum zerado. Melhor: \"Toda pessoa difícil na sua vida tem uma função\" (18,5 mil)."
   },
   {
-   "nivel": "critico",
-   "titulo": "Modo Hype: 25/12 sem post",
-   "detalhe": "Resident Evil acaba em 24/12. Falta a decisão da próxima saga: The Last of Us (53 cortes ≥7) ou Metal Gear (46). Os outros canais já estão agendados até 25/12."
+   "nivel": "bom",
+   "titulo": "Modo Hype: The Last of Us começa em 25/12",
+   "detalhe": "Decisão do Diogo em 21/12. P1–3 agendados em 25/12 (Instagram + YouTube). 50 cortes com nota ≥7."
   },
   {
    "nivel": "atencao",
@@ -3684,7 +3684,7 @@
    "quem": "Você",
    "tarefa": "Escolher a próxima saga do Modo Hype depois do Resident Evil (sugestão: The Last of Us)",
    "prazo": "2026-12-20",
-   "status": "pendente",
+   "status": "feito",
    "id": "mh-proxima-saga"
   }
  ],
@@ -3719,10 +3719,10 @@
   },
   {
    "canal": "Modo Hype",
-   "agendado_ate": "2026-12-24",
+   "agendado_ate": "2026-12-25",
    "cortes_prontos": 530,
    "dura_ate": "fim de dezembro",
-   "obs": "Resident Evil termina em 24/12 (P25–27). Próxima saga a decidir."
+   "obs": "Saga The Last of Us desde 25/12 (P1–3). Resident Evil terminou em 24/12."
   }
  ],
  "testes": [
@@ -3771,7 +3771,7 @@
  ],
  "_meta": [
   {
-   "atualizado": "2026-12-21T12:20:50Z",
+   "atualizado": "2026-12-21T20:23:17Z",
    "base": "posts-2026-12-21.json"
   }
  ]

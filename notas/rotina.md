@@ -50,3 +50,5 @@ NOTA TÉCNICA (11/12): ao remarcar os horários fixos antigos de MP (12:00/17:30
 
 CACHE DE CORTES (20/12): as submissões do Cut.Pro EXPIRAM 30 dias depois de criadas (GET clips dá 410 SUBMISSION_EXPIRED), mas os edit_id continuam postando e renderizando normalmente (testado com o Congo em 20/12). A lista de todos os cortes fica salva em relatorios/estoque/cortes.json (por sub: video, titulo, autor, clips com edit_id/start_time/end_time/rating/title/description). Quando a sub der 410, usar o cache. Ao usar fonte nova, adicionar ao cache antes de expirar.
 
+
+- MH (21/12): saga The Last of Us (PeeWee, Q4Mz1SEN1iM, sub 127118782929440768, cache) desde 25/12, P1–3 em 25/12; 3/dia, ordem de start_time, pulando nota <7. Tag #thelastofus, emoji 🍄.
