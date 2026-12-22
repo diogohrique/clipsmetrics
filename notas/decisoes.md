@@ -5,6 +5,7 @@ Registro com data de tudo o que o Diogo decidiu. A rotina diária lê este arqui
 Canais: Mente Próspera (MP), Fora do Mapa (FM), Corte Seco (CS), Modo Hype (MH), Casos de Crime (CC) e o perfil pessoal @diogohrique.
 
 ## 22/12
+- @diogohrique: vídeo Casas Bahia (o original de 11/12, 30 mil views) repostado como REELS TESTE (só para não seguidores, graduation_strategy MANUAL: o Diogo decide no app se compartilha com os seguidores), a pedido ("faz algo imperceptível só pra mudar o arquivo e posta no reels teste"). Arquivo novo: recorte de 3–5 px reescalado, brilho +0,4%, áudio −0,2 dB, sem metadados; mesma legenda. https://www.instagram.com/reel/DhQI1GiS8je/ (22/12 10:16 BRT). Drive 2-Editados 1oqKJv788wT1KOTk1tkyzUaKjyfnPj0zH (link público removido).
 - Fora do Mapa no YouTube: 1 post/dia (faixa da noite), SÓ temas de perigo (ataques, guerra, países fechados/proibidos, lugares perigosos). Decisão do Diogo ("pode seguir as 2"). Aplicado na fila de 22 a 26/12: ficaram al-Shabaab (22), Batalha de Mogadíscio (23, novo), comissário explodido (24), guia norte-coreano e a foto proibida (25, novo), maior ataque da Somália (26).
 - Mente Próspera no Instagram: 1 post/dia em vez de 3 (só o post da noite leva o IG; TikTok e YouTube seguem 3/dia). Motivo: 78% zerados, 6,3 s de tempo médio, conta "não recomendada". Aplicado de 22 a 26/12 (itens de IG da manhã e da tarde apagados).
 
