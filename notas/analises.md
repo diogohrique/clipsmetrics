@@ -123,3 +123,10 @@ Medianas dos posts com 1 a 7 dias:
 - 26/12 agendado (20 posts): Maníaco do DF P4–6 TT/YT e P1–3 IG; Congo P20–22; FM YT Somália e Rússia; The Last of Us P4–6; MP Cury/Divã; CS Porchat, Rafael Portugal, Afonso Padilha.
 - 7 dias: YouTube do MP 39 mil views (mediana 1.067), 89 inscritos (+6). Instagram do MP: 78% zerados, 203 views em 18 posts, 6,3 s de tempo médio. FM no IG: Congo P3 com 1.540 views; 6,1 mil views no IG em 7 dias. FM YouTube segue 92% zerado.
 - Seguidores: @diogohrique IG 701 (+6); CC TikTok 86.054 (+84).
+
+## 22/12 — Por que os canais de cortes não convertem em seguidores
+- Seguidores por mil views (15→22/12): MP YouTube 1,4; CC YouTube 1,3; IGs 0,5–0,75; MH YouTube 0,4; FM TikTok 0,3; MP TikTok 0,1; CS TikTok 0 (20 mil views em 14 dias e 0 seguidores). O CC TikTok ganhou 670 numa base de 86 mil.
+- Comentários ~0 por mil views em todos os canais, mesmo com "Comenta 1 pra sim, 2 pra não" em todo post: a chamada não funciona (e a Meta reduz isca de engajamento).
+- Bios genéricas ("Novos Cortes todos os dias!", "Siga, curta e compartilhe!"), sem promessa clara nem série nomeada. IG do MP "não recomendado" (conteúdo não original).
+- O CC mostrou que o que muda o crescimento é a série: Esposa Perversa até 34 mil por post; Filho Herói 100–400.
+- Propostas: concentrar nos que convertem (MP YouTube, MH YouTube, CC); deixar os cortes mais "originais" (contexto/resumo na tela, fim pedindo pra seguir pra próxima parte); trocar a chamada de comentário por pergunta específica; bios com promessa e nome das séries; Parte 1 fixada no perfil; testar a P1 de várias séries e continuar a que ganhar; IG dos canais de cortes com menos volume.
