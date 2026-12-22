@@ -3582,9 +3582,14 @@
    "detalhe": "18 posts em 7 dias, mediana de 2 views."
   },
   {
-   "nivel": "atencao",
-   "titulo": "Instagram do Mente Próspera: 78% zerados",
-   "detalhe": "18 posts em 7 dias, 203 views, tempo médio 6,3 s. A conta segue \"não recomendada\". Proposta: postar 1/dia no IG em vez de 3, ou usar outro formato."
+   "nivel": "bom",
+   "titulo": "Instagram do Mente Próspera: agora 1/dia",
+   "detalhe": "Decisão do Diogo em 22/12 (78% zerados com 3/dia). Só o post da noite vai para o IG; TikTok e YouTube seguem 3/dia."
+  },
+  {
+   "nivel": "bom",
+   "titulo": "YouTube do Fora do Mapa: 1/dia só perigo",
+   "detalhe": "Decisão do Diogo em 22/12 (92% zerados com 2/dia). Fila de 22 a 26/12 ajustada: Somália e Coreia do Norte."
   },
   {
    "nivel": "atencao",
@@ -3632,9 +3637,9 @@
    "detalhe": "234 mil → 18 mil views (30/11–06/12); recurso das recompensas recusado em 08/12. Reaplicar em janeiro."
   },
   {
-   "nivel": "atencao",
-   "titulo": "Instagram do Mente Próspera: não recomendado",
-   "detalhe": "Marcado por conteúdo não original. Aguardando decisão do Diogo."
+   "nivel": "bom",
+   "titulo": "Instagram do Mente Próspera: agora 1/dia",
+   "detalhe": "Decisão do Diogo em 22/12 (78% zerados com 3/dia). Só o post da noite vai para o IG; TikTok e YouTube seguem 3/dia."
   },
   {
    "nivel": "atencao",
@@ -3854,7 +3859,7 @@
  ],
  "_meta": [
   {
-   "atualizado": "2026-12-22T12:20:10Z",
+   "atualizado": "2026-12-22T12:27:07Z",
    "base": "posts-2026-12-22.json"
   }
  ]
