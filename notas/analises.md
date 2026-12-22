@@ -118,3 +118,8 @@ Medianas dos posts com 1 a 7 dias:
 - Casos de Crime, semana 14–20/12 contra 07–13/12: TikTok 82,2 mil → 15,8 mil views (−81%, mediana 995 → 267). YouTube 11 mil → 5,8 mil (mediana 401 → 8). Instagram 1,6 mil → 1,8 mil, com tempo médio 15,9 → 25 s. A queda é a troca da Esposa Perversa pelo Filho Herói. Relatório: relatorios/semanal/2026-12-21-casos-de-crime.md.
 - 7 dias: YouTube do Mente Próspera 33,6 mil views, mediana 1.058, 83 inscritos. Fora do Mapa no YouTube: 92% zerados (1.028 views em 12 posts, 1.012 de um só).
 - 25/12 agendado (17 posts), exceto o Modo Hype, que espera a decisão da próxima saga.
+
+## 22/12
+- 26/12 agendado (20 posts): Maníaco do DF P4–6 TT/YT e P1–3 IG; Congo P20–22; FM YT Somália e Rússia; The Last of Us P4–6; MP Cury/Divã; CS Porchat, Rafael Portugal, Afonso Padilha.
+- 7 dias: YouTube do MP 39 mil views (mediana 1.067), 89 inscritos (+6). Instagram do MP: 78% zerados, 203 views em 18 posts, 6,3 s de tempo médio. FM no IG: Congo P3 com 1.540 views; 6,1 mil views no IG em 7 dias. FM YouTube segue 92% zerado.
+- Seguidores: @diogohrique IG 701 (+6); CC TikTok 86.054 (+84).

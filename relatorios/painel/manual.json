@@ -3,6 +3,11 @@
  "alertas": [
   {
    "nivel": "atencao",
+   "titulo": "Instagram do Mente Próspera: 78% zerados",
+   "detalhe": "18 posts em 7 dias, 203 views, tempo médio 6,3 s. A conta segue \"não recomendada\". Proposta: postar 1/dia no IG em vez de 3, ou usar outro formato."
+  },
+  {
+   "nivel": "atencao",
    "titulo": "Casos de Crime: semana 14–20/12",
    "detalhe": "TikTok 82,2 mil → 15,8 mil views (−81%) com a troca para o Filho Herói; YouTube 11 mil → 5,8 mil; Instagram +13% e tempo médio 15,9 → 25 s. Relatório em relatorios/semanal/2026-12-21-casos-de-crime.md."
   },
@@ -23,13 +28,13 @@
   },
   {
    "nivel": "bom",
-   "titulo": "@diogohrique chegou a 695 seguidores no IG",
+   "titulo": "@diogohrique chegou a 701 seguidores no IG",
    "detalhe": "Último sábado antes do Natal (19/12): 2,9 mil IG em 1 dia. Loja em ponto próprio: 1,9 mil IG, 577 YT, 494 TT. YouTube pessoal 23 → 25 inscritos."
   },
   {
    "nivel": "bom",
-   "titulo": "YouTube do Mente Próspera: 41 → 83 inscritos",
-   "detalhe": "33,6 mil views em 7 dias, mediana 1.058, nenhum zerado. Melhor: \"Toda pessoa difícil na sua vida tem uma função\" (18,5 mil)."
+   "titulo": "YouTube do Mente Próspera: 41 → 89 inscritos",
+   "detalhe": "39 mil views em 7 dias, mediana 1.067, nenhum zerado. \"Toda pessoa difícil na sua vida tem uma função\" já passa de 23 mil."
   },
   {
    "nivel": "bom",
@@ -189,38 +194,38 @@
  "estoque": [
   {
    "canal": "Casos de Crime",
-   "agendado_ate": "2026-12-25",
+   "agendado_ate": "2026-12-26",
    "cortes_prontos": 100,
    "dura_ate": "fim de dezembro",
-   "obs": "Filho Herói encerrado em P27 (TT/YT 24/12, IG 25/12). Maníaco do DF desde 25/12 no TT/YT (P1–3); IG a partir de 26/12. 56 cortes."
+   "obs": "Maníaco do DF: TT/YT P1–6 até 26/12; IG P1–3 em 26/12. Filho Herói encerrado em P27. 56 cortes."
   },
   {
    "canal": "Fora do Mapa",
-   "agendado_ate": "2026-12-25",
+   "agendado_ate": "2026-12-26",
    "cortes_prontos": 520,
    "dura_ate": "início de janeiro",
-   "obs": "TT+IG: Congo P1–19 até 25/12; 29 restantes. YT: avulsos (25/12: Gibraltar e Japão)."
+   "obs": "TT+IG: Congo P1–22 até 26/12; 26 restantes. YT: avulsos (26/12: Somália e Rússia)."
   },
   {
    "canal": "Corte Seco",
-   "agendado_ate": "2026-12-25",
+   "agendado_ate": "2026-12-26",
    "cortes_prontos": 1000,
    "dura_ate": "janeiro",
    "obs": "Desde 24/12: Flow com Porchat, Afonso Padilha e Rafael Portugal. Só TikTok + IG."
   },
   {
    "canal": "Mente Próspera",
-   "agendado_ate": "2026-12-25",
+   "agendado_ate": "2026-12-26",
    "cortes_prontos": 600,
    "dura_ate": "fevereiro",
    "obs": "Desde 24/12: Joel Jota (Augusto Cury) alternando com Divã/Ana Beatriz."
   },
   {
    "canal": "Modo Hype",
-   "agendado_ate": "2026-12-25",
+   "agendado_ate": "2026-12-26",
    "cortes_prontos": 530,
    "dura_ate": "fim de dezembro",
-   "obs": "Saga The Last of Us desde 25/12 (P1–3). Resident Evil terminou em 24/12."
+   "obs": "Saga The Last of Us desde 25/12 (P1–6 até 26/12)."
   }
  ],
  "testes": [
