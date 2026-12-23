@@ -113,3 +113,10 @@ Compare com posts da mesma época e do mesmo caso, nunca com a média geral. Só
 - Refazer o vídeo: `python animacao/mixar.py animacao/narracoes/top5_ar.flac 0 61.77 animacao/cenas/top5_ar.sons.json MIX.wav 8.9,37.3,44.8` e depois `node animacao/animar.js animacao/cenas/top5_ar.js animacao/narracoes/top5_ar.flac animacao/cenas/top5_ar.palavras.json 0 SAIDA.mp4 --audio MIX.wav`.
 - Instalar: ver `LEIA-ME.md` (Python + `requirements.txt`, Node 18+ com `playwright` e Chromium dentro de `animacao/`, ffmpeg e curl no PATH). Efeitos novos: earshot, `pip install "earshot @ git+https://github.com/Leonxlnx/earshot"`.
 - A chave do Gemini nunca entra no repositório: segredo de rede no ambiente ou variável `GEMINI_API_KEY`.
+
+
+## Adiantar a animação antes do áudio (23/12)
+- `python scripts/falsa.py ROTEIRO.txt PALAVRAS.json SILENCIO.wav` gera tempos estimados e um áudio mudo para montar e conferir os quadros sem gastar narração.
+- Nas cenas novas, os tempos vêm de `ancoras([...])` (em motor.js), que acha as palavras-âncora na narração. `'>palavra'` = início da palavra seguinte, `'<palavra'` = fim da palavra. `NAR` é a duração da narração. Use `DUR=Math.max(NAR+.6,TL+4.1)`.
+- Quando o áudio real chegar: narrar, transcrever e renderizar. A cena se ajusta sozinha. Evite âncoras em números ("sessenta" pode virar "60" na transcrição).
+- Peças prontas no motor: marOnda, arvoreB, pinheiro, pilula, carimbo, barco, navio, balao, contorno, tituloDuplo, marcaFM.
