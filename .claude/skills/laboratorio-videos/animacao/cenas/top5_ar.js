@@ -2,7 +2,6 @@
 //@imagem LOGO ../marcas/foradomapa_tela.jpg
 // Vídeo completo. Os tempos abaixo são da narração antiga + O (abertura gravada depois).
 const O=3.804, S5=O+5.08, S4=O+12.6, S3=O+21.05, S2=O+27.28, S1=O+34.9, SF=S1+15.8, TC=56.45, TL=57.29, DUR=61.77, CORTES=[O-.08,O+2.5,S5,S4,S3,S2,O+32.72,S1,SF,TL];
-const passa=(x,L)=>((x%L)+L)%L;
 // 1. abertura: cinco picos com bandeira
 function abre(t){ceu('#0e1238','#3a3f8f','#f0937a');for(let i=0;i<60;i++){g.globalAlpha=.4+.6*Math.abs(Math.sin(t*2+i));circ(rnd(i)*W,rnd(i+40)*900,1.5+rnd(i+80)*2.4,'#fff')}g.globalAlpha=1;brilho(540,1350,800,'#ffb066',.6);
  const z=1+.05*t;g.save();g.translate(540,1300);g.scale(z,z);g.translate(-540,-1300);serra(1500,520,5,'#5a4d92',100,'#e8e4fa');

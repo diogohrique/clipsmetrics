@@ -9,7 +9,7 @@ Regras seguidas em todos:
 - Os números estão conferidos em fonte (lista no fim de cada canal).
 - Onde as fontes divergem, o texto usa o número mais seguro ou "cerca de".
 
-STATUS: aguardando aprovação do Diogo. Nada narrado ainda.
+STATUS 23/12: FM aprovado pelo Diogo. Prontos (videos_skill/, fora do git): FM5 Ilha das Cobras, FM2 Tristan, FM3 Whittier. FM1 Oymyakon e FM4 Longyearbyen esperam a cota diária do Gemini (10 narrações/dia, libera ~05h BRT). CC, MH e MP aguardam aprovação.
 
 ---
 

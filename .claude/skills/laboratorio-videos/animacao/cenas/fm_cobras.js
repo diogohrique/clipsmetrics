@@ -1,7 +1,6 @@
 //@imagem LOGO ../marcas/foradomapa_tela.jpg
 // A ILHA BRASILEIRA ONDE NENHUM TURISTA PODE PISAR (Ilha da Queimada Grande). Tempos da narração fm_cobras.wav (39,04 s).
 const S2=5.1, S3=8.86, S4=16.76, S5=20.3, S6=25.48, S7=28.86, S8=35.06, TC=36.78, TL=37.6, DUR=41.6, CORTES=[S2,S3,S4,S5,S6,S7,32.8,S8,TL];
-const passa=(x,L)=>((x%L)+L)%L;
 function mar(y,c1,c2,t,amp=10){const d=g.createLinearGradient(0,y,0,H);d.addColorStop(0,c1);d.addColorStop(1,c2);g.fillStyle=d;g.beginPath();g.moveTo(-50,H+50);for(let x=-50;x<=W+50;x+=20)g.lineTo(x,y+Math.sin(x/70+t*2.2)*amp);g.lineTo(W+50,H+50);g.fill();
  g.strokeStyle='rgba(255,255,255,.35)';g.lineWidth=5;g.lineCap='round';for(let i=0;i<14;i++){const yy=y+60+i*55,x=passa(rnd(i)*1400+t*(30+i*4),1400)-200;g.globalAlpha=.6-.03*i;g.beginPath();g.moveTo(x,yy);g.lineTo(x+60+rnd(i+3)*80,yy);g.stroke()}g.globalAlpha=1}
 function arvore(x,y,e,s,t,c='#2f8f4e'){g.save();g.translate(x,y);g.scale(e,e);g.rotate(Math.sin(t*1.5+s)*.03);ret(-9,-120,18,120,6,'#6b4a2f');[[0,-150,70],[-45,-120,52],[45,-118,55],[0,-205,48]].forEach(([a,b,r],i)=>circ(a,b,r,i%2?c:cor(c,'#12301f',.18)));circ(-18,-170,20,'rgba(255,255,255,.12)');g.restore()}
