@@ -5,6 +5,7 @@ Registro com data de tudo o que o Diogo decidiu. A rotina diária lê este arqui
 Canais: Mente Próspera (MP), Fora do Mapa (FM), Corte Seco (CS), Modo Hype (MH), Casos de Crime (CC) e o perfil pessoal @diogohrique.
 
 ## 23/12
+- CAMPEONATOS ("DEIXA"): não entrar em nenhum agora. Avaliados os 18 abertos no Cut.Pro em 23/12 (Gabriel Utzig 4 descartado; Telma Abrahão e Ana Regina eram os que combinavam com o MP). Não oferecer de novo sem o Diogo pedir.
 - MENTE PRÓSPERA, ESTILO ("Trocar e seguir assim"): focar no estilo do viral "Toda pessoa difícil na sua vida tem uma função" (23 mil views no YouTube). Por dia: 2 cortes de relações do dia a dia com virada para quem assiste (pessoas difíceis, família, pais, casamento, narcisistas, traição, amizade) + 1 história real de superação. Parar com sucesso/prosperidade abstratos e dicas de saúde/ciência. Títulos no formato "Toda X na sua vida…" / "O problema não é o outro…", 30–55 s. Trocados 7 posts de 24 a 27/12.
 
 ## 22/12
