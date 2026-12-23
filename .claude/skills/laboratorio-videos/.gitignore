@@ -1,0 +1,12 @@
+midia/
+trabalho/
+cortes/
+analise/
+animacao/trabalho/
+*_q/
+voz/
+*.zip
+__pycache__/
+.env
+*.key
+testes/

@@ -1,0 +1,21 @@
+{
+ "video": "/home/user/laboratorio-cortes/midia/bloco3.mp4",
+ "transcricao": "/home/user/laboratorio-cortes/trabalho/c13_corrigido.json",
+ "inicio": 196.7,
+ "fim": 221.66,
+ "gancho": "Foi expulso da sala|*e virou amigo dele*",
+ "enfase": [
+  [
+   199.6,
+   0.8
+  ],
+  [
+   215.0,
+   1.5
+  ]
+ ],
+ "corrige": {
+  "opulatório": "ambulatório"
+ },
+ "post": "Ele usou o consultório sem saber de quem era"
+}

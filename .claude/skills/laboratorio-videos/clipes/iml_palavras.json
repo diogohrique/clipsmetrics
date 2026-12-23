@@ -1,0 +1,19 @@
+{
+ "video": "/home/user/laboratorio-cortes/midia/bloco3.mp4",
+ "transcricao": "/home/user/laboratorio-cortes/trabalho/c13_corrigido.json",
+ "inicio": 156.55,
+ "fim": 186.1,
+ "gancho": "Ele abriu a ficha no IML|*e conhecia a vítima*",
+ "enfase": [
+  [
+   172.5,
+   2.4
+  ],
+  [
+   185.0,
+   1.1
+  ]
+ ],
+ "post": "Era mais um plantão no IML, até ele ler o nome na ficha",
+ "animacao": "palavras"
+}

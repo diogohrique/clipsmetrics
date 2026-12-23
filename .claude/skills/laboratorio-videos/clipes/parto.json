@@ -1,0 +1,21 @@
+{
+ "video": "/home/user/laboratorio-cortes/midia/bloco2.mp4",
+ "transcricao": "/home/user/laboratorio-cortes/trabalho/c2.json",
+ "inicio": 235.5,
+ "fim": 284.95,
+ "gancho": "Era só um parto fácil|*até ele ver a barriga*",
+ "enfase": [
+  [
+   257.0,
+   2.6
+  ],
+  [
+   277.3,
+   2.1
+  ]
+ ],
+ "corrige": {
+  "Gerdi": "Gerd"
+ },
+ "post": "O colega disse que era tranquilo. Aí ele viu o tamanho da barriga"
+}
