@@ -4,6 +4,9 @@ Registro com data de tudo o que o Diogo decidiu. A rotina diária lê este arqui
 
 Canais: Mente Próspera (MP), Fora do Mapa (FM), Corte Seco (CS), Modo Hype (MH), Casos de Crime (CC) e o perfil pessoal @diogohrique.
 
+## 23/12
+- MENTE PRÓSPERA, ESTILO ("Trocar e seguir assim"): focar no estilo do viral "Toda pessoa difícil na sua vida tem uma função" (23 mil views no YouTube). Por dia: 2 cortes de relações do dia a dia com virada para quem assiste (pessoas difíceis, família, pais, casamento, narcisistas, traição, amizade) + 1 história real de superação. Parar com sucesso/prosperidade abstratos e dicas de saúde/ciência. Títulos no formato "Toda X na sua vida…" / "O problema não é o outro…", 30–55 s. Trocados 7 posts de 24 a 27/12.
+
 ## 22/12
 - GANHAR SEGUIDORES ("não precisa mudar as bios, o resto pode fazer"): (1) aviso de seguir no fim de todos os cortes agendados (80 cortes de 22 a 26/12; o Cut.Pro refaz o render sozinho); (2) "Comenta 1 pra sim, 2 pra não" removido das legendas de 81 posts da fila e abolido; (3) Parte 1 de cada série fixada no perfil: o Diogo faz no app; (4) teste de série com Parte 1 de 2–3 candidatas quando uma série acabar; (5) Corte Seco no Instagram só 1/dia (noite). Bios mantidas. Scripts em ferramentas/cutpro/.
 - Drive (pedido "deixa só as versões finais e as brutas"): 14 itens na lixeira (recuperáveis por 30 dias): versões substituídas de Funcionário (v2 IG teste SDR, v3, v3 Instagram SDR), Loja em ponto próprio v1 (4K e IG), Resposta Casas Bahia v1 sem pausas, WePink Caruaru v1 e v2, Coach 01–05 substituídos e a pasta teste-edicao-2026-11-30. Mantidos: todos os brutos, versões postadas/aprovadas, carrosséis, roteiros, referências e a planilha de controle. Depois, a pedido ("apagar pastas vazias"), as 18 pastas de pauta vazias de 1-Brutos também foram para a lixeira; as pautas continuam em 5-Roteiros.
