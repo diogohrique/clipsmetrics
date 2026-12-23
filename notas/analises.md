@@ -137,3 +137,10 @@ Medianas dos posts com 1 a 7 dias:
 - Piores: FM YouTube 92% zerados (ainda reflete os 2/dia antigos; 1/dia só perigo começou em 22/12); MP IG 78% zerados (1/dia desde 22/12); CC YouTube mediana 7 (56% zerados).
 - Reel de teste Casas Bahia (22/12): 1.593 views, 1.349 alcance, 16,5 s médio, 7 compart. em ~1 dia.
 - Aviso de seguir no fim e pergunta específica nas legendas valem desde os posts de 22/12 à noite: medir seguidores/mil views em 29/12 contra a semana 15–22/12.
+
+## 23/12 — Que estilo viralizou no Mente Próspera
+- Só 1 viral de verdade: YouTube "Toda pessoa difícil na sua vida tem uma função" (16/12, 23,3 mil views, 961 likes = 4,1%, 20 comentários). Fonte: Top of Mind, "As pessoas difíceis revelam o que você precisa mudar em ti" (JZSwbG3hFgs, Andrea Vermont e Cleiton Pinheiro; sub expirada e fora do cache). 41 s. No TikTok o mesmo corte fez só 503: é efeito do Shorts.
+- O corte irmão "A pessoa difícil não é o outro — é você" fez 1.053 (19 likes). "Ele se recusou a repetir o conselho" 1.928. O padrão: relações do dia a dia + uma virada que aponta para quem assiste ("na SUA vida", "é VOCÊ"), lição prática e universal, sem precisar conhecer quem fala.
+- 2º bloco (~1,1–1,3 mil, 2% de likes): histórias reais de superação (Hilária Mireski: câncer, paliativos, fumo aos 6 anos).
+- O que vai mal: sucesso/prosperidade abstratos ("Sem plantar não existe colheita" 172, "medo de prosperar" 334, "coração ensinável" 595) e dica de saúde/ciência (café, acordar às 5h).
+- Estoque livre nesse estilo: Paulo Vieira (infância/família/traição repete o pai), Ana Beatriz (filho de narcisista, psicopatas no Divã), Cury (votos de casamento, traidor chamado de amigo), Ana Claudia (sofrer contamina a família), Cleiton (mãe tóxica atrai pessoas tóxicas).
