@@ -9,7 +9,7 @@ Regras seguidas em todos:
 - Os números estão conferidos em fonte (lista no fim de cada canal).
 - Onde as fontes divergem, o texto usa o número mais seguro ou "cerca de".
 
-STATUS 23/12: FM aprovado pelo Diogo. Prontos (videos_skill/, fora do git): FM5 Ilha das Cobras, FM2 Tristan, FM3 Whittier. FM1 Oymyakon e FM4 Longyearbyen: animação pronta (cenas fm_frio.js e fm_longyear.js com âncoras); só falta narrar (cota diária do Gemini), transcrever e renderizar (10 narrações/dia, libera ~05h BRT). CC, MH e MP aguardam aprovação.
+STATUS 23/12: os 20 roteiros foram aprovados pelo Diogo; os detalhes sem fonte foram trocados por fatos conferidos (ver CONFERIDO abaixo de cada canal). Prontos (videos_skill/, fora do git): FM5 Ilha das Cobras, FM2 Tristan, FM3 Whittier. FM1 Oymyakon e FM4 Longyearbyen: animação pronta (cenas fm_frio.js e fm_longyear.js com âncoras); só falta narrar (cota diária do Gemini), transcrever e renderizar (10 narrações/dia, libera ~05h BRT). CC, MH e MP aguardam aprovação.
 
 ---
 
@@ -88,8 +88,8 @@ Linha do canal: crimes sem violência gráfica (assaltos, fugas e golpes). Nada 
 ### CC1 — O MAIOR FURTO DA HISTÓRIA DO BRASIL
 > Eles alugaram uma casa, abriram uma loja de grama sintética e cavaram um túnel até o cofre do Banco Central.
 > Fortaleza, 2005. Durante três meses, a quadrilha fingia vender grama na fachada. Lá dentro, cavava.
-> Foram cerca de oitenta metros de túnel, com iluminação e até ar-condicionado, passando por baixo de uma avenida.
-> Num fim de semana de agosto, eles chegaram no cofre, quebraram mais de um metro de concreto e levaram cento e sessenta e quatro milhões de reais em notas de cinquenta.
+> Foram cerca de oitenta metros de túnel, passando por baixo de uma avenida. A areia saía em sacos, e os vizinhos achavam que era da grama.
+> Num fim de semana de agosto, eles furaram o piso de concreto do cofre e levaram cento e sessenta e quatro milhões de reais em notas de cinquenta.
 > Ninguém percebeu nada até segunda-feira.
 > Muita gente foi presa nos anos seguintes. Mas, segundo a Justiça Federal, só uns vinte e sete milhões voltaram. O resto nunca apareceu.
 > Onde você acha que foi parar esse dinheiro? Comenta aqui e segue o Casos de Crime.
@@ -100,8 +100,8 @@ Conferir antes: a loja de grama sintética, o ar-condicionado no túnel e "mais 
 ### CC2 — A TAÇA DO TRI QUE FOI ROUBADA E NUNCA MAIS APARECEU
 > O Brasil ganhou a taça pra sempre. E perdeu ela numa noite.
 > Em 1970, depois do tricampeonato, a Jules Rimet virou do Brasil em definitivo.
-> Ela ficava exposta na sede da CBF, no Rio de Janeiro, atrás de um vidro à prova de balas. Só que a moldura era de madeira.
-> Na noite de 19 de dezembro de 1983, ladrões renderam o vigia, arrancaram a moldura e levaram a taça.
+> Ela ficava exposta na sede da CBF, no Rio de Janeiro, atrás de um vidro à prova de balas. Só que o vidro era preso numa moldura de madeira.
+> Na noite de 19 de dezembro de 1983, ladrões renderam o vigia, arrombaram a moldura com um pé de cabra e levaram a taça.
 > A polícia disse que ela foi derretida e vendida como ouro. Os acusados foram condenados, mas sempre negaram essa versão. E a própria FIFA já disse que não tem certeza.
 > A taça original nunca foi encontrada. A que a CBF tem hoje é uma réplica.
 > Você acha que ela ainda existe em algum lugar? Comenta aqui e segue o Casos de Crime.
@@ -123,7 +123,7 @@ Conferir antes: a data de 11 de junho e as "mais de cinquenta capas de chuva" (P
 
 ### CC4 — O HOMEM QUE SEQUESTROU UM AVIÃO E SUMIU NO AR
 > Ele sequestrou um avião, pegou o dinheiro e pulou de paraquedas no meio da noite. Nunca mais foi visto.
-> Estados Unidos, 1971. Um homem que se apresentou como Dan Cooper mostrou uma bomba numa maleta a uma comissária.
+> Estados Unidos, 1971. Um homem que se apresentou como Dan Cooper entregou um bilhete a uma comissária: ele tinha uma bomba na maleta.
 > Ele pediu duzentos mil dólares e quatro paraquedas. No pouso em Seattle, trocou os passageiros pelo dinheiro e mandou o avião decolar de novo.
 > No meio do voo, abriu a porta traseira e pulou, na chuva, de noite, sobre a floresta.
 > Nove anos depois, um menino acampando com a família achou cinco mil e oitocentos dólares enterrados na beira de um rio. Os números de série batiam com os do resgate.
@@ -135,10 +135,10 @@ Conferir antes: o detalhe da "maleta mostrada à comissária" é muito citado, m
 
 ### CC5 — O MAIOR ROUBO DE DIAMANTES DA HISTÓRIA
 > Dez camadas de segurança. E eles passaram por todas.
-> Antuérpia, na Bélgica, 2003. O cofre do Centro de Diamantes ficava no subsolo, com sensor de calor, sensor de movimento, câmera e uma porta de três toneladas.
+> Antuérpia, na Bélgica, 2003. O cofre do Centro de Diamantes ficava no subsolo, protegido por dez camadas de segurança.
 > Mas um dos ladrões, Leonardo Notarbartolo, alugou uma sala no próprio prédio, dois anos antes. Assim ele podia entrar e estudar o cofre todo dia.
 > Num fim de semana de fevereiro, a quadrilha abriu mais de cem cofres particulares e levou diamantes, ouro e joias que valeriam mais de cem milhões de dólares.
-> Eles só foram pegos por causa do lixo que deixaram numa estrada, com notas e documentos.
+> Eles só foram pegos por causa do lixo que jogaram perto de uma rodovia. No meio dele tinha documentos e um recibo de supermercado.
 > Notarbartolo foi condenado a dez anos. Mas a maior parte das pedras nunca foi encontrada.
 > Você acha que foi o crime perfeito? Comenta aqui e segue o Casos de Crime.
 
@@ -163,7 +163,7 @@ Linha: curiosidades de games. Desenhos nossos e genéricos, sem copiar personage
 > O fungo entra no corpo da formiga e passa a controlar o que ela faz. Ela larga o formigueiro, sobe numa planta e trava a mandíbula numa folha.
 > Dias depois, nasce um talo da cabeça dela, que solta esporos em cima das outras formigas lá embaixo.
 > O criador do jogo, Neil Druckmann, tirou a ideia de um documentário da BBC, o Planet Earth, que mostrava exatamente essa cena.
-> A boa notícia: esse fungo não consegue infectar humanos. Nosso corpo é quente demais pra ele.
+> A boa notícia: esse fungo não consegue infectar humanos. Ele é especialista em formigas, e o nosso corpo é quente demais pra ele.
 > Você jogaria no modo mais difícil? Comenta aqui e segue o Modo Hype.
 
 Cenas: floresta úmida com cogumelos / formiga andando em fila e uma saindo da linha / formiga subindo a folha / talo crescendo e esporos caindo (estilizado, nada nojento) / TV antiga mostrando um documentário / termômetro humano "37°" com um X no fungo.
@@ -281,7 +281,7 @@ Visual: rua de periferia com campinho de terra / sequência de 9 placas "NÃO" c
 Conferir antes: as fontes divergem sobre a lista de clubes (Wikipedia diz Corinthians, Palmeiras, Santos, Atlético-MG e Portuguesa; o ge inclui o próprio São Paulo e o Nacional-SP). Por isso o texto cita só três clubes que aparecem nas duas versões e não diz por onde ele entrou. "Campeão do mundo pelo clube" (1992/93) é conhecido, mas não estava na busca. Conferir.
 
 ### MP5 — DOZE EDITORAS DISSERAM NÃO PRA HARRY POTTER
-> Doze editoras recusaram o livro que depois vendeu mais de quinhentos milhões de cópias.
+> Doze editoras recusaram o livro que virou uma das séries mais vendidas da história.
 > No começo dos anos noventa, J.K. Rowling estava separada, criando a filha sozinha e sem dinheiro. Ela mesma diz que foi a pessoa mais fracassada que conhecia.
 > Mesmo assim, escrevia. Terminou o primeiro livro de Harry Potter e mandou pra editoras.
 > Doze disseram não.
@@ -297,3 +297,15 @@ Obs.: hoje a J.K. Rowling é uma figura polêmica, e isso pode puxar comentário
 Fontes MP:
 - Cafu: [Wikipedia](https://www.Wikipedia.org/wiki/Cafu), [Gazeta SP (9 rejeições)](https://www.gazetasp.com.br/esportes/cafu-ouviu-9-rejeicoes-antes-de-virar-pentacampeao-mundial-e-deixar-uma-licao-eterna-sobre-nunca-desistir-para-cada-nao-vou-atras-de-um-sim/)
 - Rowling: [CBC](https://www.cbc.ca/1.4093971), [Biography](https://www.biography.com/authors-writers/a99894286/jk-rowling-harry-potter-facts), [NZ Herald (a filha de 8 anos)](https://nzherald.co.nz/lifestyle/revealed-the-eight-year-old-girl-who-saved-harry-potter/UTQCYL6RAEUSL4V5JH7MMP3WTE)
+
+
+## CONFERIDO (23/12, depois da aprovação)
+- CC1: a loja de grama sintética é confirmada (Senado/O Povo). Saíram o ar-condicionado e o "mais de um metro de concreto", que não têm fonte.
+- CC2: vidro à prova de balas preso em moldura de madeira, arrombada com pé de cabra (O Tempo/EM, ABola).
+- CC3: 11/06/1962 e bote de mais de 50 capas de chuva (FBI).
+- CC4: o bilhete à comissária dizendo que tinha uma bomba na maleta (FBI, Wikipedia).
+- CC5: 10 camadas de segurança, e o lixo jogado perto da rodovia E19 com recibo de supermercado (Wikipedia). A "porta de 3 toneladas" saiu.
+- MH1: os fungos não aguentam a temperatura do corpo e esse é especialista em formigas (Casadevall/PubMed, Science News).
+- MH4: Mario Kart 8 Deluxe com 72 mi (Nintendo IR, 30/09/2026), RDR2 com 85 mi (Take-Two), Minecraft com 350 mi (Guinness). ATENÇÃO: algumas listas põem PUBG (~75 mi) no top 5. Confirmar antes de postar ou citar a fonte na legenda.
+- MP4: campeão do mundo pelo São Paulo em 1992 e 1993, 3 finais de Copa e capitão em 2002 (FIFA).
+- MP5: "a pessoa mais fracassada que eu conhecia" está no discurso de Harvard, 2008 (Harvard Gazette). A frase das "500 milhões" saiu.
