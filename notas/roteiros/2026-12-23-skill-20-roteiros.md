@@ -65,13 +65,13 @@ Cuidado: nada de corpo ou caixão aberto na animação. Só cruzes e gelo.
 > A trinta e cinco quilômetros do litoral de São Paulo existe uma ilha onde nenhum turista pode pisar.
 > É a Ilha da Queimada Grande, a famosa Ilha das Cobras.
 > Ela é o único lugar do planeta onde vive a jararaca-ilhoa, uma serpente que não existe em nenhum outro lugar e está criticamente ameaçada de extinção.
-> Ilhada há milhares de anos, sem bicho no chão pra comer, ela aprendeu a caçar pássaros que param pra descansar na ilha.
+> Há cerca de onze mil anos, o mar subiu e isolou a ilha. Sem ratos pra comer, a cobra aprendeu a subir nas árvores e caçar as aves que param ali pra descansar.
 > Hoje, só pesquisadores autorizados e a Marinha podem desembarcar lá.
 > E aquela história de cinco cobras por metro quadrado? É mito. Ainda assim, ninguém quer conferir de perto.
 > Você teria coragem de pisar lá? Comenta aqui e segue o Fora do Mapa.
 
 Cenas: litoral de SP e barco se afastando / ilha verde com farol / cobra amarelada no galho (estilizada, sem bote no rosto) / pássaro pousando numa árvore / placa "DESEMBARQUE PROIBIDO" e barco da Marinha.
-Conferir antes: a frase "há milhares de anos" (a separação do continente é estimada em ~11 mil anos; buscar a fonte antes de narrar).
+Conferido: isolada há ~11 mil anos e sem ratos, caça aves migratórias (Revista Oeste, Unesp, Agência FAPESP).
 
 Fontes FM:
 - Oymyakon: [Wikipedia](https://en.wikipedia.com/wiki/Oymyakon), [Guinness](https://guinnessworldrecords.com/world-records/lowest-temperature-inhabited), [OMM](https://wmo.int/ar/asu-map?map=Temp_013), [Explorersweb (escola)](https://explorersweb.com/worlds-coldest-town-school-day-off/)

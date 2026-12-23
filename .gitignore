@@ -7,3 +7,4 @@ token*.json
 .dev.vars
 .wrangler/
 __pycache__/
+videos_skill/
