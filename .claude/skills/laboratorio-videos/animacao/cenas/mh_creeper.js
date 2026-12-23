@@ -1,0 +1,20 @@
+// O MONSTRO QUE ERA PRA SER UM PORCO (Creeper, 2009). Tempos por âncora (roteiro mh_creeper.txt). Bloco genérico, sem a arte do jogo.
+const [S2,S3,S4,S5,S6,S7,S8,S9,TC,TL]=ancoras(['>porco','2009','trocou','Em','comportamento','Notch','Depois','Nasceu','Comenta','segue']);
+const DUR=Math.max(NAR+.6,TL+4.1), CORTES=[S2,S3,S4,S5,S6,S7,S8,S9,TL];
+// bicho de blocos: corpo w x h, cabeça e quatro patas; k de 0 (porco deitado) a 1 (em pé)
+function bicho(x,y,e,k,c,olhos=1,t=0){g.save();g.translate(x,y);g.scale(e,e);const bw=mix(300,110,k),bh=mix(110,300,k),lg=mix(70,46,k),cab=mix(120,120,k);
+ const L=k<.5?[-bw/2+20,-bw/2+80,bw/2-80,bw/2-20]:[-bw/2,-bw/2+60,-bw/2,-bw/2+60];for(const lx of L)ret(lx-(k<.5?20:0),-lg,k<.5?40:50,lg,4,cor(c,'#000000',.2));
+ ret(-bw/2,-lg-bh,bw,bh,6,c);const hx=k<.5?bw/2-40:-cab/2,hy=k<.5?-lg-bh-20:-lg-bh-cab;ret(hx,hy,cab,cab,6,cor(c,'#ffffff',.08));if(olhos){ret(hx+22,hy+34,24,24,2,'#12101f');ret(hx+cab-46,hy+34,24,24,2,'#12101f');}g.restore()}
+function grama(t){ceu('#5fb3ff','#bfe6ff');for(let i=0;i<14;i++){ret(i*80,1250,80,80,0,i%2?'#5aa83a':'#4f9a33');ret(i*80,1330,80,620,0,'#8a5a36')}for(let i=0;i<3;i++)nuvem(passa(i*420+t*30,1400)-200,300+i*80,1.2,'#fff')}
+function abre(t){grama(t);g.globalAlpha=.85;g.fillStyle='#12101f';g.fillRect(0,0,W,H);g.globalAlpha=1;brilho(540,1000,500,'#3fe0a0',.3);bicho(540,1250,1.6,1,'#12101f',0);txt('?',540,700,160,'#3fe0a0',{esc:1+.06*Math.sin(t*5)})}
+function porco(t){grama(t);bicho(540,1250,1.8,0,'#f2a0b8',1,t);carimbo('PORCO',540,700,seg(t,S2,S2+.3),'#ff5b7a',100)}
+function notch(t){neon(t);ret(180,640,720,480,20,'#12101f');ret(200,660,680,420,10,'#1d2240');for(let i=0;i<10;i++)ret(230,690+i*36,mix(100,560,rnd(i)),14,4,['#7c4dff','#3fe0a0','#ffd23e'][i%3]);ret(500,1120,80,60,6,'#12101f');silhueta(540,1500,1.3,'#07060f',0);pilula('2009',560,seg(t,S3,S3+.3),'#ffd23e','#12101f',58)}
+function troca(t){neon(t,'#0a1a2a','#123a4a','#3fe0a0');const k=sai(seg(t,S4+1.2,S4+2.4));g.save();g.translate(540,780);ret(-380,-110,760,220,24,'#12101f');txt('ALTURA',mix(-200,200,k),-40,48,'#3fe0a0',{borda:0});txt('COMPRIMENTO',mix(200,-200,k),40,48,'#ffd23e',{borda:0});g.restore();
+ pilula('TROCOU DOIS NÚMEROS',1230,seg(t,S4,S4+.3),'#ff5b7a','#fff',52)}
+function vira(t){grama(t);const k=sai(seg(t,S5+.4,S5+2.2));bicho(540,1250,1.7,k,cor('#f2a0b8','#f2a0b8',0),1,t);pilula(k<.5?'DEITADO':'EM PÉ',560,1,'#12101f','#fff',58)}
+function olha(t){grama(t);gente(860,1250,2.2,3,t);bicho(320,1250,1.5,1,'#f2a0b8',1,t);const k=seg(t,S6+1,S6+1.6);if(k>0){g.save();g.globalAlpha=.25*k;pol([[340,800],[860,920],[860,1000]],'#fff');g.restore()}pilula('FICAR OLHANDO PRO JOGADOR',620,seg(t,S6+.6,S6+.9),'#12101f','#fff',44)}
+function vira2(t){grama(t);g.globalAlpha=.5;g.fillStyle='#12101f';g.fillRect(0,0,W,H);g.globalAlpha=1;const k=seg(t,S7+.6,S7+1.8);bicho(540,1250,1.9,1,cor('#f2a0b8','#3fa35a',k),1,t);carimbo('VIROU MONSTRO',540,640,seg(t,S7+2,S7+2.3),'#3fe0a0',80)}
+function explode(t){grama(t);const k=seg(t,S8+.6,S8+1.8),f=1+.08*Math.sin(t*30)*k;g.save();g.translate(540,1250);g.scale(f,f);bicho(0,0,1.9,1,cor('#3fa35a','#ffffff',.5*Math.max(0,Math.sin(t*20))*k),1,t);g.restore();
+ if(seg(t,S8+2,S8+2.1)>0){const q=seg(t,S8+2,S8+2.8);brilho(540,1000,900*q,'#fff2b0',1-q);for(let i=0;i<20;i++)ret(540+Math.cos(i)*q*600,1000+Math.sin(i*1.3)*q*500,40,40,2,'#3fa35a')}txt('SSSS...',540,620,90,'#3fe0a0',{a:k})}
+function fim(t){neon(t,'#0a1a2a','#123a4a','#3fe0a0');bicho(540,1250,1.6,1,'#3fa35a',1,t);const k=mola(seg(t,S9-.6,S9-.2));if(k>0){g.save();g.translate(540,520);g.scale(k,k);txt('ERRO QUE',0,0,96,'#fff');txt('VIROU ACERTO',0,120,110,'#3fe0a0');g.restore()}balao(540,800,mola(seg(t,TC-.05,TC+.35)))}
+function quadro(t,n){limpa();treme(t,[.3,S8+2],()=>{t<S2?abre(t):t<S3?porco(t):t<S4?notch(t):t<S5?troca(t):t<S6?vira(t):t<S7?olha(t):t<S8?vira2(t):t<S9-.6?explode(t):t<TL?fim(t):marcaCanal(t,TL,'MODO HYPE','#7c4dff','#140a2a',icMH)});CORTES.forEach(c=>flash(t,c));vinheta(.5);tituloDuplo(t,['O MONSTRO DO MINECRAFT','ERA PRA SER UM PORCO'],TL);legenda(t,LEG);grao(n)}

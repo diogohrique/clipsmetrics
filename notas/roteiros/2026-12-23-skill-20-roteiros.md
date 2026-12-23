@@ -309,3 +309,10 @@ Fontes MP:
 - MH4: Mario Kart 8 Deluxe com 72 mi (Nintendo IR, 30/09/2026), RDR2 com 85 mi (Take-Two), Minecraft com 350 mi (Guinness). ATENÇÃO: algumas listas põem PUBG (~75 mi) no top 5. Confirmar antes de postar ou citar a fonte na legenda.
 - MP4: campeão do mundo pelo São Paulo em 1992 e 1993, 3 finais de Copa e capitão em 2002 (FIFA).
 - MP5: "a pessoa mais fracassada que eu conhecia" está no discurso de Harvard, 2008 (Harvard Gazette). A frase das "500 milhões" saiu.
+
+## ANIMAÇÕES ADIANTADAS (23/12)
+As 15 cenas estão em `animacao/cenas/`: cc_bc, cc_taca, cc_alcatraz, cc_cooper, cc_antuerpia, mh_fungo, mh_atari, mh_creeper, mh_top5, mh_bigode, mp_dificil, mp_casa, mp_procura, mp_cafu, mp_rowling.
+- Todas usam âncoras e foram conferidas com áudio falso (falsa.py).
+- O final usa `marcaCanal` (selo desenhado + nome + SEGUE O CANAL), porque não há logos de CC, MH e MP em `marcas/`.
+- Personagens e jogos são desenhos genéricos, sem arte original: o encanador tem outras cores, o bicho de blocos não tem a boca do Creeper, e não há capas.
+- Falta: narrar (máximo de 10 por dia no Gemini; FM primeiro), transcrever, `.corrige.json`, `.sons.json`, mix e render.

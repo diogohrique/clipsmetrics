@@ -1,0 +1,12 @@
+// TOP 5 JOGOS MAIS VENDIDOS DA HISTÓRIA. Tempos por âncora (roteiro mh_top5.txt). Sem capas nem logos: só nome + número.
+const [N5,N4,N3,N2,N1,QUA,S9,TC,TL]=ancoras(['passou','Número','Número','Número','Número','número','quase','aí','Comenta','segue']).slice(1);
+const DUR=Math.max(NAR+.6,TL+4.1), CORTES=[N5,N4,N3,N2,N1,S9,TL];
+const J=[['MARIO KART 8',70,'#e2384a',N5,N4],['WII SPORTS',83,'#59c8ff',N4,N3],['RED DEAD REDEMPTION 2',85,'#b8452f',N3,N2],['GTA V',220,'#2fae60',N2,N1],['MINECRAFT',350,'#3fa35a',N1,S9]];
+function abre(t){neon(t);const k=mola(seg(t,0,.4));g.save();g.translate(540,860);g.scale(k,k);txt('TOP',0,-120,150,'#fff');txt('5',0,90,330,'#7c4dff',{esc:1+.04*Math.sin(t*6)});g.restore();for(let i=0;i<5;i++){const q=sai(seg(t,.6+i*.15,1.2+i*.15));ret(160+i*160,1250-q*(80+i*70),110,q*(80+i*70),10,cor('#7c4dff','#ffd23e',i/4))}}
+function barra(t,i){const [nome,v,c,a,b]=J[i];neon(t,'#120a2a','#2a0f4a',c);const n=5-i,k=mola(seg(t,a,a+.35));g.save();g.translate(540,560);g.scale(k,k);circ(0,0,110,c);txt(String(n),0,8,150,'#fff');g.restore();
+ g.save();g.font='900 80px M';const w=g.measureText(nome).width;g.restore();txt(nome,540,760,Math.min(80,80*920/w),'#fff',{a:seg(t,a+.2,a+.5)});
+ const max=350,q=sai(seg(t,a+.6,a+1.6)),h=mix(0,520*v/max,q);ret(390,1270-Math.max(h,0),300,Math.max(h,0),20,c);txt('+'+Math.round(mix(0,v,q))+' MI',540,1270-h-50,70,'#ffd23e',{a:q>0?1:0});
+ controle(540,1290,.0001,t);if(i==1)pilula('VINHA COM O CONSOLE',1330,seg(t,a+2.4,a+2.7),'#12101f','#fff',40);if(i==3)pilula('DESDE 2013',1330,seg(t,a+2.4,a+2.7),'#12101f','#fff',44)}
+function numero1(t){barra(t,4);const k=seg(t,QUA,QUA+.6);if(k>0){g.fillStyle=`rgba(10,8,24,${Math.min(1,k*1.6)*.97})`;g.fillRect(0,0,W,H);for(let i=0;i<60;i++){const q=sai(lim(k*2-i*.02));if(q>0)gente(130+(i%10)*92,900+Math.floor(i/10)*90,.55,i,t)}txt('≈ 1 CÓPIA POR',540,560,70,'#fff',{a:k});txt('HABITANTE DOS EUA',540,660,70,'#ffd23e',{a:k})}}
+function fim(t){neon(t);controle(540,1150,1.5,t);const k=mola(seg(t,S9+.05,S9+.45));if(k>0){g.save();g.translate(540,520);g.scale(k,k);txt('QUAL VOCÊ',0,0,96,'#fff');txt('JÁ JOGOU?',0,120,130,'#7c4dff');g.restore()}balao(540,820,mola(seg(t,TC-.05,TC+.35)))}
+function quadro(t,n){limpa();treme(t,[.3,N1+1.6],()=>{t<N5?abre(t):t<N4?barra(t,0):t<N3?barra(t,1):t<N2?barra(t,2):t<N1?barra(t,3):t<S9?numero1(t):t<TL?fim(t):marcaCanal(t,TL,'MODO HYPE','#7c4dff','#140a2a',icMH)});CORTES.forEach(c=>flash(t,c));vinheta(.5);tituloDuplo(t,['TOP 5 JOGOS','MAIS VENDIDOS DA HISTÓRIA'],TL);legenda(t,LEG);grao(n)}
