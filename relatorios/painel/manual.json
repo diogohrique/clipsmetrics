@@ -3,6 +3,16 @@
  "alertas": [
   {
    "nivel": "bom",
+   "titulo": "Aviso de seguir no fim dos cortes",
+   "detalhe": "Desde 22/12 todo corte agendado termina com \"Segue pra ver a Parte N+1\" (séries) ou \"Segue pra mais\". Legendas sem \"Comenta 1/2\", agora com pergunta do vídeo. Corte Seco no IG: 1/dia."
+  },
+  {
+   "nivel": "bom",
+   "titulo": "Reel de teste da Casas Bahia: 1.593 views em 1 dia",
+   "detalhe": "Postado como teste (só para não seguidores) em 22/12: 1.349 de alcance, 16,5 s de tempo médio, 7 compartilhamentos. Decidir em 24/12 se compartilha com os seguidores."
+  },
+  {
+   "nivel": "bom",
    "titulo": "Instagram do Mente Próspera: agora 1/dia",
    "detalhe": "Decisão do Diogo em 22/12 (78% zerados com 3/dia). Só o post da noite vai para o IG; TikTok e YouTube seguem 3/dia."
   },
@@ -127,6 +137,13 @@
  "tarefas": [
   {
    "quem": "Você",
+   "tarefa": "Fixar no perfil a Parte 1 das séries: Congo (Fora do Mapa), The Last of Us (Modo Hype, 25/12) e Maníaco do DF (Casos de Crime, 25/12 TikTok e 26/12 IG)",
+   "prazo": "26/12",
+   "status": "pendente",
+   "id": "fixar-parte1"
+  },
+  {
+   "quem": "Você",
    "tarefa": "Abrir o YouTube Studio do Casos de Crime e ver se há aviso (conteúdo reutilizado / direitos autorais)",
    "prazo": "17/12",
    "status": "feito",
@@ -199,38 +216,38 @@
  "estoque": [
   {
    "canal": "Casos de Crime",
-   "agendado_ate": "2026-12-26",
+   "agendado_ate": "2026-12-27",
    "cortes_prontos": 100,
    "dura_ate": "fim de dezembro",
-   "obs": "Maníaco do DF: TT/YT P1–6 até 26/12; IG P1–3 em 26/12. Filho Herói encerrado em P27. 56 cortes."
+   "obs": "Maníaco do DF: TT/YT P1–9 até 27/12; IG P1–6. Filho Herói encerrado em P27."
   },
   {
    "canal": "Fora do Mapa",
-   "agendado_ate": "2026-12-26",
+   "agendado_ate": "2026-12-27",
    "cortes_prontos": 520,
    "dura_ate": "início de janeiro",
-   "obs": "TT+IG: Congo P1–22 até 26/12; 26 restantes. YT: avulsos (26/12: Somália e Rússia)."
+   "obs": "TT+IG: Congo P1–25 até 27/12; 23 restantes. YT 1/dia à noite, só perigo (Somália e Coreia do Norte)."
   },
   {
    "canal": "Corte Seco",
-   "agendado_ate": "2026-12-26",
+   "agendado_ate": "2026-12-27",
    "cortes_prontos": 1000,
    "dura_ate": "janeiro",
    "obs": "Desde 24/12: Flow com Porchat, Afonso Padilha e Rafael Portugal. Só TikTok + IG."
   },
   {
    "canal": "Mente Próspera",
-   "agendado_ate": "2026-12-26",
+   "agendado_ate": "2026-12-27",
    "cortes_prontos": 600,
    "dura_ate": "fevereiro",
    "obs": "Desde 24/12: Joel Jota (Augusto Cury) alternando com Divã/Ana Beatriz."
   },
   {
    "canal": "Modo Hype",
-   "agendado_ate": "2026-12-26",
+   "agendado_ate": "2026-12-27",
    "cortes_prontos": 530,
    "dura_ate": "fim de dezembro",
-   "obs": "Saga The Last of Us desde 25/12 (P1–6 até 26/12)."
+   "obs": "The Last of Us P1–9 até 27/12 (IG + YouTube)."
   }
  ],
  "testes": [

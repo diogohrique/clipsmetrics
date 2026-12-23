@@ -130,3 +130,10 @@ Medianas dos posts com 1 a 7 dias:
 - Bios genéricas ("Novos Cortes todos os dias!", "Siga, curta e compartilhe!"), sem promessa clara nem série nomeada. IG do MP "não recomendado" (conteúdo não original).
 - O CC mostrou que o que muda o crescimento é a série: Esposa Perversa até 34 mil por post; Filho Herói 100–400.
 - Propostas: concentrar nos que convertem (MP YouTube, MH YouTube, CC); deixar os cortes mais "originais" (contexto/resumo na tela, fim pedindo pra seguir pra próxima parte); trocar a chamada de comentário por pergunta específica; bios com promessa e nome das séries; Parte 1 fixada no perfil; testar a P1 de várias séries e continuar a que ganhar; IG dos canais de cortes com menos volume.
+
+## 23/12 — números (7 dias, posts com 24 h+)
+- Seguidores em 1 dia: MP YouTube 89→94, FM IG 12→14, FM TT 11→12, CS TT 33→34, CC TT 86.054→86.131, @diogohrique IG 701→705.
+- MP YouTube segue o motor: 41,3 mil views/7d, mediana 1.098. MH YouTube 14 mil (mediana 857). CS TikTok 10,4 mil (mediana 525).
+- Piores: FM YouTube 92% zerados (ainda reflete os 2/dia antigos; 1/dia só perigo começou em 22/12); MP IG 78% zerados (1/dia desde 22/12); CC YouTube mediana 7 (56% zerados).
+- Reel de teste Casas Bahia (22/12): 1.593 views, 1.349 alcance, 16,5 s médio, 7 compart. em ~1 dia.
+- Aviso de seguir no fim e pergunta específica nas legendas valem desde os posts de 22/12 à noite: medir seguidores/mil views em 29/12 contra a semana 15–22/12.
