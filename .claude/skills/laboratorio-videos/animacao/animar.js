@@ -1,7 +1,7 @@
 // Uso: node animar.js CENA.js NARRACAO.wav PALAVRAS.json INICIO SAIDA.mp4 [--quadros 1,2.5,6] [--audio MIX.wav]
 const {chromium}=require('playwright'),fs=require('fs'),path=require('path'),{spawnSync}=require('child_process');
 const [cena,nar,pal,ini0,saida]=process.argv.slice(2),op=k=>{const i=process.argv.indexOf(k);return i<0?null:process.argv[i+1]},FPS=30,ini=+ini0;
-const FIX={'Larinconada,':'La Rinconada,','graus':'grau.','Nagko,':'Nagqu,','Monte':'Mont'};
+const _fx=cena.replace(/\.js$/,'.corrige.json'),FIX=fs.existsSync(_fx)?JSON.parse(fs.readFileSync(_fx)):{}; // correções de legenda só desta cena
 (async()=>{const d=__dirname,fonte=fs.readFileSync(path.join(d,'../scripts/fontes/Montserrat-Black.ttf')).toString('base64');
 let ws=[];for(const s of JSON.parse(fs.readFileSync(pal)))for(const w of s.words){if(/^[.,]\d/.test(w.w)&&ws.length){ws.at(-1).w+=w.w;ws.at(-1).e=w.e}else ws.push({...w,w:FIX[w.w]||w.w})}
 const html=`<style>@font-face{font-family:M;src:url(data:font/ttf;base64,${fonte})}body{margin:0}</style><canvas id=c width=1080 height=1920></canvas><script>${fs.readFileSync(path.join(d,'motor.js'))}\n${fs.readFileSync(cena,'utf8').replace(/^\/\/@inclui (\S+) como (\S+)$/gm,(_,f,n)=>`const ${n}=(()=>{${fs.readFileSync(path.join(path.dirname(cena),f),'utf8')};return{cena,DUR}})();`).replace(/^\/\/@imagem (\S+) (\S+)$/gm,(_,n,f)=>`const ${n}=new Image();${n}.src='data:image/jpeg;base64,${fs.readFileSync(path.join(path.dirname(cena),f)).toString('base64')}';IMGS.push(${n});`)}</script>`;

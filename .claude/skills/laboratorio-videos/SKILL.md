@@ -1,6 +1,6 @@
 ---
-name: laboratorio-cortes
-description: Transforma um vídeo longo em cortes verticais para TikTok, Reels e Shorts. Transcreve, escolhe e pontua os momentos, mostra uma tabela para aprovação e só então edita com câmera seguindo o rosto, gancho e legenda. Use quando pedirem cortes, clips, shorts, melhores momentos ou para pontuar trechos de um vídeo.
+name: laboratorio-videos
+description: Duas coisas. (1) Cortes: transforma um vídeo longo em cortes verticais para TikTok, Reels e Shorts; transcreve, escolhe e pontua os momentos, mostra uma tabela para aprovação e só então edita com câmera seguindo o rosto, gancho e legenda. (2) Vídeos animados narrados feitos do zero (desenhados por código, narração Gemini TTS voz Puck, trilha e efeitos), como o "Top 5 lugares onde falta ar" do Fora do Mapa. Use quando pedirem cortes, clips, shorts, melhores momentos, pontuar trechos, ou um vídeo animado/narrado/história/top 5 para algum canal.
 ---
 
 # Laboratório de cortes
@@ -102,7 +102,7 @@ Compare com posts da mesma época e do mesmo caso, nunca com a média geral. Só
 3. Uma cena por arquivo em `animacao/cenas/NOME.js`: `DUR`, `quadro(t,n)`, cenário próprio para cada lugar; nunca repetir a mesma montanha.
 4. Conferir antes: `node animacao/animar.js CENA NARRACAO PALAVRAS INICIO SAIDA --quadros 1,3,5` e olhar os quadros.
 5. Sons em `cenas/NOME.sons.json`; `animacao/mixar.py` junta voz, trilha gerada e efeitos (earshot). Escutar o nome que a earshot devolve: ela pode trocar o som pedido.
-6. Render final com `--audio MIX.wav`. Título em CAPS, legenda com a palavra falada em amarelo, nada cobrindo rosto.
+6. Render final com `--audio MIX.wav`. Correções de palavra na legenda (nome errado pelo Whisper) vão em `cenas/NOME.corrige.json` ({"palavra como saiu": "como deve ficar"}), uma por vídeo; nunca no `animar.js`. Título em CAPS, legenda com a palavra falada em amarelo, nada cobrindo rosto.
 
 ### Aprendizados do primeiro vídeo (Top 5 lugares onde falta ar)
 
@@ -111,5 +111,5 @@ Compare com posts da mesma época e do mesmo caso, nunca com a média geral. Só
 - Uma cena pode juntar outras: `//@inclui ARQUIVO.js como NOME` e `//@imagem NOME caminho`.
 - Voz sempre bem acima da trilha: `mixar.py` já deixa a fala uns 2,5 dB mais alta que no piloto.
 - Refazer o vídeo: `python animacao/mixar.py animacao/narracoes/top5_ar.flac 0 61.77 animacao/cenas/top5_ar.sons.json MIX.wav 8.9,37.3,44.8` e depois `node animacao/animar.js animacao/cenas/top5_ar.js animacao/narracoes/top5_ar.flac animacao/cenas/top5_ar.palavras.json 0 SAIDA.mp4 --audio MIX.wav`.
-- Instalar: Python (`requirements.txt`), Node com `playwright`, ffmpeg. Efeitos novos: earshot, `pip install "earshot @ git+https://github.com/Leonxlnx/earshot"`.
+- Instalar: ver `LEIA-ME.md` (Python + `requirements.txt`, Node 18+ com `playwright` e Chromium dentro de `animacao/`, ffmpeg e curl no PATH). Efeitos novos: earshot, `pip install "earshot @ git+https://github.com/Leonxlnx/earshot"`.
 - A chave do Gemini nunca entra no repositório: segredo de rede no ambiente ou variável `GEMINI_API_KEY`.
