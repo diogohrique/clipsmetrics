@@ -1,10 +1,12 @@
+// Formato deitado (1920x1080): pôr a linha //@formato 16x9 no topo da cena.
 // Uso: node animar.js CENA.js NARRACAO.wav PALAVRAS.json INICIO SAIDA.mp4 [--quadros 1,2.5,6] [--audio MIX.wav]
 const {chromium}=require('playwright'),fs=require('fs'),path=require('path'),{spawnSync}=require('child_process');
 const [cena,nar,pal,ini0,saida]=process.argv.slice(2),op=k=>{const i=process.argv.indexOf(k);return i<0?null:process.argv[i+1]},FPS=30,ini=+ini0;
 const _fx=cena.replace(/\.js$/,'.corrige.json'),FIX=fs.existsSync(_fx)?JSON.parse(fs.readFileSync(_fx)):{}; // correções de legenda só desta cena
 (async()=>{const d=__dirname,fonte=fs.readFileSync(path.join(d,'../scripts/fontes/Montserrat-Black.ttf')).toString('base64');
 let ws=[];for(const s of JSON.parse(fs.readFileSync(pal)))for(const w of s.words){if(/^[.,]\d/.test(w.w)&&ws.length){ws.at(-1).w+=w.w;ws.at(-1).e=w.e}else ws.push({...w,w:FIX[w.w]||w.w})}
-const html=`<style>@font-face{font-family:M;src:url(data:font/ttf;base64,${fonte})}body{margin:0}</style><canvas id=c width=1080 height=1920></canvas><script>const PAL=${JSON.stringify(ws.map(w=>({w:w.w,s:w.s-ini,e:w.e-ini})))},NAR=${+(spawnSync('ffprobe',['-v','error','-show_entries','format=duration','-of','csv=p=0',nar]).stdout+'').trim()-ini};
+const deitado=/^\/\/@formato 16x9\s*$/m.test(fs.readFileSync(cena,'utf8'));
+const html=`<style>@font-face{font-family:M;src:url(data:font/ttf;base64,${fonte})}body{margin:0}</style><canvas id=c width=${deitado?1920:1080} height=${deitado?1080:1920}></canvas><script>const FORMATO='${deitado?'16x9':'9x16'}';const PAL=${JSON.stringify(ws.map(w=>({w:w.w,s:w.s-ini,e:w.e-ini})))},NAR=${+(spawnSync('ffprobe',['-v','error','-show_entries','format=duration','-of','csv=p=0',nar]).stdout+'').trim()-ini};
 ${fs.readFileSync(path.join(d,'motor.js'))}\n${fs.readFileSync(cena,'utf8').replace(/^\/\/@inclui (\S+) como (\S+)$/gm,(_,f,n)=>`const ${n}=(()=>{${fs.readFileSync(path.join(path.dirname(cena),f),'utf8')};return{cena,DUR}})();`).replace(/^\/\/@imagem (\S+) (\S+)$/gm,(_,n,f)=>`const ${n}=new Image();${n}.src='data:image/jpeg;base64,${fs.readFileSync(path.join(path.dirname(cena),f)).toString('base64')}';IMGS.push(${n});`)}</script>`;
 const b=await chromium.launch(),N=4,ps=await Promise.all([...Array(N)].map(async()=>{const p=await b.newPage();p.on('pageerror',e=>{console.error('ERRO',e.message);process.exit(1)});await p.setContent(html);await p.evaluate(()=>Promise.all([document.fonts.load('900 40px M'),...IMGS.map(i=>i.decode())]));return p}));
 const DUR=await ps[0].evaluate(()=>DUR);ws=ws.filter(w=>w.s>=ini-.05&&w.s<ini+DUR).map(w=>({w:w.w,s:w.s-ini,e:w.e-ini}));if(ws[0]&&ws[0].w=='e')ws.shift();

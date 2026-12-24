@@ -94,6 +94,7 @@ Compare com posts da mesma época e do mesmo caso, nunca com a média geral. Só
 - `python scripts/narrar.py roteiros/NOME.txt SAIDA.wav`. Nunca acelerar o áudio depois de pronto: soa artificial. O ritmo vem do estilo pedido.
 - Mandar o roteiro inteiro em um pedido só; o plano grátis tem limite por minuto e pode mudar.
 - Antes de narrar: conferir os fatos em fonte, mostrar o texto e esperar o ok.
+- Se a cota diária do modelo 3.1 acabar (10 pedidos/dia), usar a MESMA voz Puck no modelo de reserva, que tem cota grátis separada: `TTS_MODELO=gemini-2.5-flash-preview-tts python scripts/narrar.py ...`. O 2.5-pro não tem cota grátis.
 
 ## Vídeos animados (desenhados por código, sem CutPro e sem créditos)
 
@@ -102,6 +103,13 @@ Compare com posts da mesma época e do mesmo caso, nunca com a média geral. Só
 3. Uma cena por arquivo em `animacao/cenas/NOME.js`: `DUR`, `quadro(t,n)`, cenário próprio para cada lugar; nunca repetir a mesma montanha.
 4. Conferir antes: `node animacao/animar.js CENA NARRACAO PALAVRAS INICIO SAIDA --quadros 1,3,5` e olhar os quadros.
 5. Sons em `cenas/NOME.sons.json`; `animacao/mixar.py` junta voz, trilha gerada e efeitos (earshot). Escutar o nome que a earshot devolve: ela pode trocar o som pedido.
+### Formato: em pé (Shorts/Reels/TikTok) ou deitado (vídeo longo do YouTube)
+- Padrão: em pé, 1080x1920. Para vídeo longo do YouTube, pôr `//@formato 16x9` na primeira linha da cena: o `animar.js` passa a desenhar em 1920x1080.
+- No motor, use `W`, `H`, `CX` (centro x), `CY` (centro y) e `DEITADO` em vez de números fixos. Legenda (`LEG_Y`), título, `numero`, `placa`, `pilula`, `fita`, `neon`, `treme` e as marcas finais já se ajustam sozinhos; as marcas finais (`marcaFM`, `marcaCanal`) são desenhadas em pé e encaixadas no centro por `emPe()`.
+- Na tela deitada: título no topo (até y≈190), número grande em y≈300–420, conteúdo entre y≈220 e 880, legenda em y≈950. Usar a largura: cenário espalhado nos lados, não tudo no meio.
+- Cena de exemplo: `animacao/cenas/teste_16x9.js`. Thumbnail: `node animacao/thumb.js cenas/thumbs_X.js PASTA` (desenho em coordenadas 1280x720, salvo em 1920x1080).
+- Ao subir no agendador, informar `width:1920,height:1080` para vídeo deitado.
+
 6. Render final com `--audio MIX.wav`. Correções de palavra na legenda (nome errado pelo Whisper) vão em `cenas/NOME.corrige.json` ({"palavra como saiu": "como deve ficar"}), uma por vídeo; nunca no `animar.js`. Título em CAPS, legenda com a palavra falada em amarelo, nada cobrindo rosto.
 
 ### Aprendizados do primeiro vídeo (Top 5 lugares onde falta ar)
