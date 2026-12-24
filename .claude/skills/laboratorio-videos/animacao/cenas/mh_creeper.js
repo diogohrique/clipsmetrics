@@ -1,5 +1,5 @@
 // O MONSTRO QUE ERA PRA SER UM PORCO (Creeper, 2009). Tempos por âncora (roteiro mh_creeper.txt). Bloco genérico, sem a arte do jogo.
-const [S2,S3,S4,S5,S6,S7,S8,S9,TC,TL]=ancoras(['>porco','2009','trocou','Em','comportamento','Notch','Depois','Nasceu','Comenta','segue']);
+const [S2,S3,S4,S5,S6,S7,S8,S9,TC,TL]=ancoras(['Era','2009','trocou','Em','comportamento','Notch','Depois','Nasceu','Comenta','segue']);
 const DUR=Math.max(NAR+.6,TL+4.1), CORTES=[S2,S3,S4,S5,S6,S7,S8,S9,TL];
 // bicho de blocos: corpo w x h, cabeça e quatro patas; k de 0 (porco deitado) a 1 (em pé)
 function bicho(x,y,e,k,c,olhos=1,t=0){g.save();g.translate(x,y);g.scale(e,e);const bw=mix(300,110,k),bh=mix(110,300,k),lg=mix(70,46,k),cab=mix(120,120,k);

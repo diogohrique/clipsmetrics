@@ -1,5 +1,5 @@
 // OS JOGOS ENTERRADOS NO DESERTO (Atari, 1983). Tempos por âncora (roteiro mh_atari.txt). Sem arte do filme nem do jogo.
-const [S2,S3,S4,ENC,S5,S6,S7,S8,VEN,S9,S10,TC,TL]=ancoras(['trinta','lançou','feito','Encalhou','caminhões','décadas','Até','Cerca','vendidos','própria','compraria','Comenta','segue']);
+const [S2,S3,S4,ENC,S5,S6,S7,S8,VEN,S9,S10,TC,TL]=ancoras(['30','lançou','feito','Encalhou','caminhões','décadas','Até','Cerca','vendidos','própria','compraria','Comenta','segue']);
 const DUR=Math.max(NAR+.6,TL+4.1), CORTES=[S2,S3,S4,S5,S6,S7,S8,S9,S10,TL];
 function deserto(t,noite=0){ceu(noite?'#120a2a':'#f2a65a',noite?'#3a2a5a':'#ffd9a0');circ(820,noite?380:460,90,noite?'#f6f1ea':'#fff2b0');pol([[-50,1150],[300,1050],[700,1120],[1130,1040],[1130,1950],[-50,1950]],noite?'#4a3a5a':'#d9a85a');for(let i=0;i<3;i++){const x=150+i*380;ret(x,960,30,190,12,'#3f7a4a');ret(x-40,1010,40,18,8,'#3f7a4a');ret(x-40,970,18,58,8,'#3f7a4a');ret(x+30,1030,40,18,8,'#3f7a4a');ret(x+52,990,18,58,8,'#3f7a4a')}}
 function caminhao(x,y,e,t,k=0){g.save();g.translate(x,y);g.scale(e,e);ret(-200,-180,280,180,10,'#c8c2b0');g.save();g.translate(-200,-180);g.rotate(-k*.5);ret(0,0,280,40,6,'#a8a290');g.restore();ret(90,-140,120,140,16,'#e2384a');ret(120,-120,70,50,8,'#bfe6f7');circ(-130,0,36,'#12101f');circ(140,0,36,'#12101f');g.restore()}
