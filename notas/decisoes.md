@@ -131,4 +131,4 @@ A rotina diária completa, com conexões, legendas e séries, está em `notas/ro
 - YouTube pessoal: link de login reenviado (mesmo PKCE salvo). Depois do login, subir Casas Bahia, We Pink v3 e inauguração.
 - 11/12: YouTube @odiogohenrique reconectado pela API oficial (upload + leitura + Analytics). Casas Bahia v1 4K HDR publicado: https://youtube.com/shorts/gJXxhqJEp7k
 - 11/12: YouTube pessoal — NÃO subir a inauguração nem a We Pink de 09/12 (datados). Só o vídeo do dia (Casas Bahia). Regra: vídeo com data/evento passado não vai para o YouTube depois.
-- 24/12: Diogo liberou trocar a voz se a Puck der problema (pronúncia errada, Alcatraz/pegou, ou falha no texto longo). Ordem de troca: Charon, depois Orus. Avisar qual voz foi usada em cada vídeo.
+- 24/12: com o limite diário do gemini-3.1-flash-tts esgotado, usar a MESMA voz Puck no gemini-2.5-flash-preview-tts (cota separada, gratuita): TTS_MODELO=gemini-2.5-flash-preview-tts python3 scripts/narrar.py ... O 2.5-pro não tem cota grátis. A voz continua sendo a Puck.

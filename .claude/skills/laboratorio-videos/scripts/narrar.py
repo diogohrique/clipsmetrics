@@ -2,7 +2,8 @@
 Uso: python narrar.py ROTEIRO.txt SAIDA.wav
 A chave vai pelo ambiente: segredo de rede no cabecalho x-goog-api-key, ou variavel GEMINI_API_KEY."""
 import base64, json, os, re, subprocess, sys, time
-MODELO, VOZ = "gemini-3.1-flash-tts-preview", "Puck"
+import os
+MODELO, VOZ = os.environ.get("TTS_MODELO", "gemini-3.1-flash-tts-preview"), os.environ.get("TTS_VOZ", "Puck")
 ESTILO = ("Leia em português do Brasil como narrador de vídeo curto de curiosidades: ritmo rápido e "
           "contínuo, sem pausas longas, tom natural de conversa, animado:\n\n")
 URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODELO}:generateContent"
