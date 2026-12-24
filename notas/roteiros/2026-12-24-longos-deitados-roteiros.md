@@ -82,3 +82,8 @@ Walt Disney também se tornou a pessoa que mais ganhou Oscars na história: fora
 O que fica dessa história não é só o sucesso. É o momento em que tudo deu errado. A empresa quebrada. O personagem perdido. A equipe indo embora. Era o tipo de situação que faz qualquer pessoa desistir. E foi exatamente aí que ele criou a coisa mais importante da vida dele.
 Às vezes, perder o que você tem é o que te obriga a criar algo melhor. Você não controla quem vai embora nem o que vão tirar de você. Mas você controla o que faz depois.
 Qual foi a porta fechada que te levou pra algo melhor? Comenta aqui e segue o Mente Próspera.
+## Produção (24/12)
+- Diogo aprovou os roteiros com cerca de 5 min. Narrados em 1 pedido cada, voz Puck (modelo 2.5-flash): FM 4:51, CC 5:07, MH 4:54, MP 4:48.
+- Cenas 16:9: `animacao/cenas/deitado_*.js`. Thumbnails: `cenas/thumbs_deitados.js`, salvas em `videos_skill/thumbs_deitados/`.
+- Na Disney, o ratinho e o coelho são genéricos (cinza com orelha rosa, coelho bege), para não copiar personagens com marca registrada.
+- Pronúncias para o Diogo ouvir: "Peruggia" (o Whisper ouviu "Perugia/Perúdia"), "Pajitnov" (ouviu "Paget 9"), "Béroud" (ouviu "Luiz Berrou"), "Slavutych".
