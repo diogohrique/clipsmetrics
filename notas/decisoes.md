@@ -133,3 +133,4 @@ A rotina diária completa, com conexões, legendas e séries, está em `notas/ro
 - 11/12: YouTube pessoal — NÃO subir a inauguração nem a We Pink de 09/12 (datados). Só o vídeo do dia (Casas Bahia). Regra: vídeo com data/evento passado não vai para o YouTube depois.
 - 24/12: com o limite diário do gemini-3.1-flash-tts esgotado, usar a MESMA voz Puck no gemini-2.5-flash-preview-tts (cota separada, gratuita): TTS_MODELO=gemini-2.5-flash-preview-tts python3 scripts/narrar.py ... O 2.5-pro não tem cota grátis. A voz continua sendo a Puck.
 - 24/12: Diogo aprovou os 4 longos animados (verticais). Os PRÓXIMOS longos devem ser feitos em formato de vídeo longo do YouTube, deitado (16:9, 1920x1080), e não como Shorts. Para isso é preciso adaptar o motor da animação, que hoje só desenha em pé.
+- 24/12: os 4 longos animados foram agendados no Cut.Pro com aprovação: MP 29/12 às 20:10, CC 30/12 às 20:02, MH 02/01 às 20:36 e FM 03/01 às 19:59.
