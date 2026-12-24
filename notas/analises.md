@@ -144,3 +144,9 @@ Medianas dos posts com 1 a 7 dias:
 - 2º bloco (~1,1–1,3 mil, 2% de likes): histórias reais de superação (Hilária Mireski: câncer, paliativos, fumo aos 6 anos).
 - O que vai mal: sucesso/prosperidade abstratos ("Sem plantar não existe colheita" 172, "medo de prosperar" 334, "coração ensinável" 595) e dica de saúde/ciência (café, acordar às 5h).
 - Estoque livre nesse estilo: Paulo Vieira (infância/família/traição repete o pai), Ana Beatriz (filho de narcisista, psicopatas no Divã), Cury (votos de casamento, traidor chamado de amigo), Ana Claudia (sofrer contamina a família), Cleiton (mãe tóxica atrai pessoas tóxicas).
+
+## 24/12
+- O primeiro vídeo animado (Top 5 lugares onde falta ar, FM, 23/12) tem 178 views no IG, mas 72,2 s de tempo médio num vídeo de ~45 s (há replay). Os cortes normais do FM ficam em 14,2 s. A retenção é muito maior, só falta alcance. Comparar o TT e o YT em 25/12.
+- Seguidores em 1 dia: CC TikTok +55; os outros canais de 0 a +1. O YouTube do MP fez 19,2 mil views em 7 dias (mediana 1.080) e seguiu sem ganhar inscritos (94).
+- O YouTube do FM está 91% zerado (11 posts) e o do CC 56% zerado: os dois YouTube mais fracos.
+- O reel de teste da Casas Bahia chegou a 1.628 views, 50 curtidas e 16,4 s de tempo médio.
