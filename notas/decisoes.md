@@ -5,6 +5,7 @@ Registro com data de tudo o que o Diogo decidiu. A rotina diária lê este arqui
 Canais: Mente Próspera (MP), Fora do Mapa (FM), Corte Seco (CS), Modo Hype (MH), Casos de Crime (CC) e o perfil pessoal @diogohrique.
 
 ## 23/12
+- 24/12: Diogo aprovou agendar os vídeos animados de Oymyakon (31/12 19:27) e Longyearbyen (01/01 20:57) no FM, nas 3 redes, via Cut.Pro.
 - VÍDEOS ANIMADOS (skill laboratorio-videos, salva em .claude/skills/laboratorio-videos): testar no Fora do Mapa. 1º vídeo "Top 5 lugares onde falta ar" postado em 23/12 13:00 nas 3 redes (post Cut.Pro 138310479990366208; upload como vídeo pronto, sem crédito; TikTok marcado como conteúdo de IA). Comparar com o normal do FM em 48 h.
 - NARRAÇÃO DE IA: o Diogo liberou testar o modo História do Cut.Pro (narrado por IA); 1º teste no Fora do Mapa (Ilha das Cobras), a pedido dele ("ele narra sim no modo historia"). Isso substitui a regra antiga "nunca narração de IA" só para esse teste. O modo História só existe no site do Cut.Pro (não na API): eu escrevo o roteiro (até 1.000 caracteres, em notas/roteiros/) e o Diogo cria lá; o preço aparece antes de criar.
 - CAMPEONATOS ("DEIXA"): não entrar em nenhum agora. Avaliados os 18 abertos no Cut.Pro em 23/12 (Gabriel Utzig 4 descartado; Telma Abrahão e Ana Regina eram os que combinavam com o MP). Não oferecer de novo sem o Diogo pedir.
