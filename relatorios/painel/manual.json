@@ -3,8 +3,13 @@
  "alertas": [
   {
    "nivel": "bom",
-   "titulo": "Vídeo animado Top 5: 72 s de tempo médio no IG",
-   "detalhe": "O Top 5 do Fora do Mapa (45 s) tem tempo médio de 72 s no Instagram, ou seja, gente assistindo mais de uma vez, contra 14 s dos cortes normais do FM. Mas são só 178 views. As 17 animações novas (FM, CC, MH e MP) estão prontas, esperando a narração."
+   "titulo": "Vídeo animado Top 5: acima da média do FM em 48 h",
+   "detalhe": "Top 5 lugares onde falta ar: 494 views no TikTok (mediana do FM: 305) e 191 no IG (mediana 143), com 72 s de tempo médio no IG. No YouTube, 0 (o YT do FM está quase parado: mediana 1,5). Os 4 longos 16:9 (Pripyat, Mona Lisa, Tetris, Disney) estão prontos, esperando aprovação."
+  },
+  {
+   "nivel": "bom",
+   "titulo": "Casos de Crime no TikTok: +55 seguidores em 1 dia",
+   "detalhe": "86.186 → 86.241. Os outros canais ficaram quase parados (MP YT +2, FM IG +1)."
   },
   {
    "nivel": "bom",
@@ -221,38 +226,38 @@
  "estoque": [
   {
    "canal": "Casos de Crime",
-   "agendado_ate": "2026-12-28",
+   "agendado_ate": "2026-12-29",
    "cortes_prontos": 100,
    "dura_ate": "fim de dezembro",
-   "obs": "Maníaco do DF: TT/YT P1–12 até 28/12; IG P1–9. Filho Herói encerrado em P27."
+   "obs": "Maníaco do DF: TT/YT P1–15 até 29/12; IG P1–12. Longo animado (Grande Roubo do Trem) em 30/12 20:02."
   },
   {
    "canal": "Fora do Mapa",
-   "agendado_ate": "2026-12-28",
+   "agendado_ate": "2026-12-29",
    "cortes_prontos": 520,
    "dura_ate": "início de janeiro",
-   "obs": "TT+IG: Congo P1–28 até 28/12; 20 restantes. YT 1/dia à noite, só perigo; 28–30/12 = vídeos animados."
+   "obs": "TT+IG: Congo P1–31 até 29/12; 17 restantes. YT 1/dia à noite, só perigo; 28/12–01/01 = vídeos animados; longo 03/01."
   },
   {
    "canal": "Corte Seco",
-   "agendado_ate": "2026-12-28",
+   "agendado_ate": "2026-12-29",
    "cortes_prontos": 1000,
    "dura_ate": "janeiro",
-   "obs": "Desde 24/12: Flow com Porchat, Afonso Padilha e Rafael Portugal. Só TikTok + IG."
+   "obs": "Flow com Porchat, Afonso Padilha e Rafael Portugal. TT 3/dia, IG 1/dia."
   },
   {
    "canal": "Mente Próspera",
-   "agendado_ate": "2026-12-28",
+   "agendado_ate": "2026-12-29",
    "cortes_prontos": 600,
    "dura_ate": "fevereiro",
-   "obs": "Estilo novo (23/12): 2 relações + 1 superação por dia. TT+YT 3/dia, IG só à noite."
+   "obs": "Estilo relações + superação. Longo animado (Frankl) em 29/12 20:10; nesse dia o IG fica com o longo."
   },
   {
    "canal": "Modo Hype",
-   "agendado_ate": "2026-12-28",
+   "agendado_ate": "2026-12-29",
    "cortes_prontos": 530,
    "dura_ate": "fim de dezembro",
-   "obs": "The Last of Us P1–12 até 28/12 (IG+YT)."
+   "obs": "The Last of Us P1–15 até 29/12 (IG+YT). Longo animado (Minecraft) em 02/01."
   }
  ],
  "testes": [

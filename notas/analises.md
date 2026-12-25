@@ -2,6 +2,12 @@
 
 As mais novas ficam no topo. Os números completos de cada dia estão em `relatorios/metricas/dados/`. Os relatórios semanais estão em `relatorios/semanal/`.
 
+## 25/12
+- Vídeo animado Top 5 (FM, 23/12), 48 h depois: TikTok 494 views (mediana do FM 305, +62%), IG 191 (mediana 143, +34%, 72 s de tempo médio), YouTube 0 (mediana do FM YT 1,5). A animação rende acima do corte normal no TT e no IG; no YouTube do FM nada está andando.
+- Seguidores em 1 dia: CC TikTok +55 (86.241), MP YT +2, FM IG +1, @diogohrique IG +2; o resto parado.
+- 7 dias: MP YouTube segue o melhor (mediana 1.068); FM YouTube 91% zerados; MP IG 64% zerados; CC YouTube 56% zerados.
+- 29/12 agendado: Maníaco P13–15 (IG P10–12), Congo P29–31 (17 restantes), TLOU P13–15, MP (filho percebe a briga / professor do Rafael Portugal / traidor chamado de amigo; sem IG no dia do longo), CS 3 do Rafael Portugal.
+
 ## 12/12/2026
 - **@diogohrique:** IG 231 → 542 seguidores em 1 dia. Casas Bahia (11/12): 95.099 views, 985 compartilhamentos, 555 comentários, 167 salvamentos. Polêmica local com opinião de empresário = maior alcance do perfil até hoje. Teste da inauguração: 5.847 views (não foi promovido). TikTok (575 views/7d) e YouTube pessoal (15 inscritos) ainda pequenos: o público de Caruaru está no Instagram.
 - **Canais:** estáveis. YouTube segue o melhor (CC/MP/MH ~1.000 de mediana). IG do CS (94% zerados), MP (78%) e MH (50%) fracos. YT do FM 90% zerados (os avulsos começam em 13/12).
