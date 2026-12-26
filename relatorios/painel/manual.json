@@ -8,8 +8,8 @@
   },
   {
    "nivel": "bom",
-   "titulo": "Casos de Crime no TikTok: +55 seguidores em 1 dia",
-   "detalhe": "86.186 → 86.241. Os outros canais ficaram quase parados (MP YT +2, FM IG +1)."
+   "titulo": "Mente Próspera chegou a 100 inscritos no YouTube",
+   "detalhe": "96 → 100 em 1 dia; mediana de 1.116 views por Short na semana. Casos de Crime no TikTok +60 (86.301). Modo Hype YT +3, FM IG +2."
   },
   {
    "nivel": "bom",
@@ -226,38 +226,38 @@
  "estoque": [
   {
    "canal": "Casos de Crime",
-   "agendado_ate": "2026-12-29",
+   "agendado_ate": "2026-12-30",
    "cortes_prontos": 100,
    "dura_ate": "fim de dezembro",
-   "obs": "Maníaco do DF: TT/YT P1–15 até 29/12; IG P1–12. Longo animado (Grande Roubo do Trem) em 30/12 20:02."
+   "obs": "Maníaco do DF: TT/YT P1–18 até 30/12; IG P1–15. Longo animado (Grande Roubo do Trem) em 30/12 20:02."
   },
   {
    "canal": "Fora do Mapa",
-   "agendado_ate": "2026-12-29",
+   "agendado_ate": "2026-12-30",
    "cortes_prontos": 520,
    "dura_ate": "início de janeiro",
-   "obs": "TT+IG: Congo P1–31 até 29/12; 17 restantes. YT 1/dia à noite, só perigo; 28/12–01/01 = vídeos animados; longo 03/01."
+   "obs": "TT+IG: Congo P1–34 até 30/12; 13 restantes. YT 1/dia à noite, só perigo; 28/12–01/01 = vídeos animados; longo 03/01."
   },
   {
    "canal": "Corte Seco",
-   "agendado_ate": "2026-12-29",
+   "agendado_ate": "2026-12-30",
    "cortes_prontos": 1000,
    "dura_ate": "janeiro",
    "obs": "Flow com Porchat, Afonso Padilha e Rafael Portugal. TT 3/dia, IG 1/dia."
   },
   {
    "canal": "Mente Próspera",
-   "agendado_ate": "2026-12-29",
+   "agendado_ate": "2026-12-30",
    "cortes_prontos": 600,
    "dura_ate": "fevereiro",
    "obs": "Estilo relações + superação. Longo animado (Frankl) em 29/12 20:10; nesse dia o IG fica com o longo."
   },
   {
    "canal": "Modo Hype",
-   "agendado_ate": "2026-12-29",
+   "agendado_ate": "2026-12-30",
    "cortes_prontos": 530,
    "dura_ate": "fim de dezembro",
-   "obs": "The Last of Us P1–15 até 29/12 (IG+YT). Longo animado (Minecraft) em 02/01."
+   "obs": "The Last of Us P1–18 até 30/12 (IG+YT). Longo animado (Minecraft) em 02/01."
   }
  ],
  "testes": [

@@ -2,6 +2,11 @@
 
 As mais novas ficam no topo. Os números completos de cada dia estão em `relatorios/metricas/dados/`. Os relatórios semanais estão em `relatorios/semanal/`.
 
+## 26/12
+- Seguidores em 1 dia: MP YouTube 96 → 100 (+4), CC TikTok +60 (86.301), MH YouTube +3, FM IG +2, CC YouTube +2; @diogohrique IG −1.
+- 7 dias: MP YouTube mediana 1.116 (melhor canal), MH YouTube 788, CS TikTok 591. FM YouTube segue 90% zerados (mediana 2); MP IG 58% zerados.
+- 30/12 agendado: Maníaco P16–18 (IG P13–15), Congo P32–34 (13 restantes; pulei o peixe-boi de 86 s), TLOU P16–18, MP (frase que marca o filho / ultimato da Angela / sofrimento que passa pros filhos), CS 3 do Porchat sem política.
+
 ## 25/12
 - Vídeo animado Top 5 (FM, 23/12), 48 h depois: TikTok 494 views (mediana do FM 305, +62%), IG 191 (mediana 143, +34%, 72 s de tempo médio), YouTube 0 (mediana do FM YT 1,5). A animação rende acima do corte normal no TT e no IG; no YouTube do FM nada está andando.
 - Seguidores em 1 dia: CC TikTok +55 (86.241), MP YT +2, FM IG +1, @diogohrique IG +2; o resto parado.
