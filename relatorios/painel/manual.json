@@ -8,8 +8,13 @@
   },
   {
    "nivel": "bom",
-   "titulo": "Mente Próspera: viral no YouTube e 122 inscritos",
-   "detalhe": "\"O teste da amizade verdadeira\" (relações, estilo novo) passou de 8,3 mil views em 2 dias. Inscritos 100 → 122 em 1 dia. Casos de Crime TikTok +89 (86.390)."
+   "titulo": "Mente Próspera: 12,7 mil views e 135 inscritos no YouTube",
+   "detalhe": "\"O teste da amizade verdadeira\" chegou a 12.726 views. Inscritos 100 → 135 em 1 dia (+35). Casos de Crime TikTok +89 (86.390)."
+  },
+  {
+   "nivel": "atencao",
+   "titulo": "Casos de Crime: Maníaco do DF acaba em 01/01",
+   "detalhe": "Só resta 1 corte bom (Parte 22). É preciso escolher 2–3 casos novos para testar a Parte 1 a partir de 02/01."
   },
   {
    "nivel": "bom",
@@ -226,38 +231,38 @@
  "estoque": [
   {
    "canal": "Casos de Crime",
-   "agendado_ate": "2026-12-30",
+   "agendado_ate": "2026-12-31",
    "cortes_prontos": 100,
    "dura_ate": "fim de dezembro",
-   "obs": "Maníaco do DF: TT/YT P1–18 até 30/12; IG P1–15. Longo animado (Grande Roubo do Trem) em 30/12 20:02."
+   "obs": "Maníaco do DF: TT/YT P1–21 até 31/12; IG P1–18. Só resta 1 corte bom (P22): série acaba em 01/01; depois, teste de 2–3 casos novos."
   },
   {
    "canal": "Fora do Mapa",
-   "agendado_ate": "2026-12-30",
+   "agendado_ate": "2026-12-31",
    "cortes_prontos": 520,
    "dura_ate": "início de janeiro",
-   "obs": "TT+IG: Congo P1–34 até 30/12; 13 restantes. YT 1/dia à noite, só perigo; 28/12–01/01 = vídeos animados; longo 03/01."
+   "obs": "TT+IG: Congo P1–37 até 31/12; 10 restantes (acaba ~04/01). YT: animados até 01/01; longo 03/01."
   },
   {
    "canal": "Corte Seco",
-   "agendado_ate": "2026-12-30",
+   "agendado_ate": "2026-12-31",
    "cortes_prontos": 1000,
    "dura_ate": "janeiro",
    "obs": "Flow com Porchat, Afonso Padilha e Rafael Portugal. TT 3/dia, IG 1/dia."
   },
   {
    "canal": "Mente Próspera",
-   "agendado_ate": "2026-12-30",
+   "agendado_ate": "2026-12-31",
    "cortes_prontos": 600,
    "dura_ate": "fevereiro",
    "obs": "Estilo relações + superação. Longo animado (Frankl) em 29/12 20:10; nesse dia o IG fica com o longo."
   },
   {
    "canal": "Modo Hype",
-   "agendado_ate": "2026-12-30",
+   "agendado_ate": "2026-12-31",
    "cortes_prontos": 530,
    "dura_ate": "fim de dezembro",
-   "obs": "The Last of Us P1–18 até 30/12 (IG+YT). Longo animado (Minecraft) em 02/01."
+   "obs": "The Last of Us P1–21 até 31/12 (IG+YT). Longo animado (Minecraft) em 02/01."
   }
  ],
  "testes": [

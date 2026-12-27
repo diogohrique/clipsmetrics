@@ -2,6 +2,12 @@
 
 As mais novas ficam no topo. Os números completos de cada dia estão em `relatorios/metricas/dados/`. Os relatórios semanais estão em `relatorios/semanal/`.
 
+## 27/12 (rotina)
+- MP YouTube: "O teste da amizade verdadeira" 12.726 views; inscritos 100 → 135 em 1 dia. Mediana 1.150.
+- ERRO CORRIGIDO: 2 cortes do MP agendados para 31/12 já tinham saído em 24 e 25/12 (vieram das trocas do MP e de posts que a API deixa de listar). Apaguei e troquei (Paulo Vieira "criança que não é ouvida" e Divã "quem fica do seu lado"). usados_rebuild.py agora junta também posts*.json e mp_trocar.json.
+- 31/12 agendado: Maníaco P19–21 (IG P16–18), Congo P35–37 (10 restantes), TLOU P19–21 (pulei a cena do Henry, que fala de suicídio), MP, CS 3 do Porchat.
+- Maníaco do DF: só resta 1 corte bom (P22 em 01/01). Precisa de teste de série nova a partir de 02/01.
+
 ## 27/12 (atualização pedida, 02h BRT)
 - MP YouTube: "O teste da amizade verdadeira" (estilo relações) com 8.331 views e 536 curtidas em 2 dias; inscritos 100 → 122 em 1 dia. Mediana 1.142. Confirma o estilo de 23/12.
 - CC TikTok +89 (86.390); Maníaco P1 é o melhor do CC na semana (567 TT, 1.316 YT). FM IG +3 (20).
