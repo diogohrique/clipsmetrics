@@ -2,6 +2,11 @@
 
 As mais novas ficam no topo. Os números completos de cada dia estão em `relatorios/metricas/dados/`. Os relatórios semanais estão em `relatorios/semanal/`.
 
+## 27/12 (atualização pedida, 02h BRT)
+- MP YouTube: "O teste da amizade verdadeira" (estilo relações) com 8.331 views e 536 curtidas em 2 dias; inscritos 100 → 122 em 1 dia. Mediana 1.142. Confirma o estilo de 23/12.
+- CC TikTok +89 (86.390); Maníaco P1 é o melhor do CC na semana (567 TT, 1.316 YT). FM IG +3 (20).
+- Views 7 dias: MP 39,8 mil, MH 22,9 mil, FM 21,6 mil, CC 20,2 mil, CS 12,7 mil.
+
 ## 26/12
 - Seguidores em 1 dia: MP YouTube 96 → 100 (+4), CC TikTok +60 (86.301), MH YouTube +3, FM IG +2, CC YouTube +2; @diogohrique IG −1.
 - 7 dias: MP YouTube mediana 1.116 (melhor canal), MH YouTube 788, CS TikTok 591. FM YouTube segue 90% zerados (mediana 2); MP IG 58% zerados.
