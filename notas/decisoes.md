@@ -8,7 +8,8 @@ Canais: Mente Próspera (MP), Fora do Mapa (FM), Corte Seco (CS), Modo Hype (MH)
 - Aprovou os 4 longos deitados (16:9): propor datas antes de agendar.
 - Mente Próspera: testar 4 Shorts/dia no YouTube (o 4º só no YouTube, cortes de relações/amizade). Começa em 29/12 (4º post já agendado de 29/12 a 01/01). Avaliar em ~05/01.
 - Fora do Mapa no YouTube: parar os cortes; só animados e longos.
-- Próxima série do FM no TikTok/IG: pediu sugestões (ver analises.md 28/12).
+- FM TikTok/IG depois do Congo: "Parte um de cada". Testar a Parte 1 de Somália, Islândia, Rússia (aldeias) e do documentário novo da Amazônia (NatureDocs Brasil 0avPhg0B93g, processado em 28/12 por 79 créditos, com ok dele). Seguir com a de mais views em 48 h.
+- Capas dos longos deitados refeitas mais profissionais (não gostou das primeiras): foto real de domínio público quando houver, luz dramática, título enorme com contorno. Motor animacao/thumb2.js. Título dos longos também é muito importante: propor opções fortes.
 
 ## 23/12
 - 24/12: Diogo aprovou agendar os vídeos animados de Oymyakon (31/12 19:27) e Longyearbyen (01/01 20:57) no FM, nas 3 redes, via Cut.Pro.
