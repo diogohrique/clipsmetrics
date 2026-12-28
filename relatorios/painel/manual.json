@@ -8,13 +8,13 @@
   },
   {
    "nivel": "bom",
-   "titulo": "Mente Próspera: 12,7 mil views e 135 inscritos no YouTube",
-   "detalhe": "\"O teste da amizade verdadeira\" chegou a 12.726 views. Inscritos 100 → 135 em 1 dia (+35). Casos de Crime TikTok +89 (86.390)."
+   "titulo": "Mente Próspera: \"O teste da amizade verdadeira\" passou de 21 mil views",
+   "detalhe": "MP YouTube com 42,6 mil views em 7 dias (mediana 1.139) e 142 inscritos (+7). Modo Hype YouTube +6 (35)."
   },
   {
    "nivel": "atencao",
-   "titulo": "Casos de Crime: Maníaco do DF acaba em 01/01",
-   "detalhe": "Só resta 1 corte bom (Parte 22). É preciso escolher 2–3 casos novos para testar a Parte 1 a partir de 02/01."
+   "titulo": "Casos de Crime: teste de casos novos em 01/01",
+   "detalhe": "Parte 1 de Shannon Melendi e de Clodimar em 01/01 junto com o fim do Maníaco. Escolher o de mais views em 48 h. Congo: 7 cortes restantes."
   },
   {
    "nivel": "bom",
@@ -231,38 +231,38 @@
  "estoque": [
   {
    "canal": "Casos de Crime",
-   "agendado_ate": "2026-12-31",
+   "agendado_ate": "2027-01-01",
    "cortes_prontos": 100,
    "dura_ate": "fim de dezembro",
-   "obs": "Maníaco do DF: TT/YT P1–21 até 31/12; IG P1–18. Só resta 1 corte bom (P22): série acaba em 01/01; depois, teste de 2–3 casos novos."
+   "obs": "Maníaco do DF termina em 01/01 (P22; IG até P21). 01/01: teste da Parte 1 de Shannon Melendi (tarde) e Clodimar (noite), cortes do estoque, sem gastar créditos. Continuar o de mais views em 48 h."
   },
   {
    "canal": "Fora do Mapa",
-   "agendado_ate": "2026-12-31",
+   "agendado_ate": "2027-01-01",
    "cortes_prontos": 520,
    "dura_ate": "início de janeiro",
-   "obs": "TT+IG: Congo P1–37 até 31/12; 10 restantes (acaba ~04/01). YT: animados até 01/01; longo 03/01."
+   "obs": "TT+IG: Congo P1–40 até 01/01; 7 restantes (acaba ~03/01). YT: animados até 01/01; longo 03/01."
   },
   {
    "canal": "Corte Seco",
-   "agendado_ate": "2026-12-31",
+   "agendado_ate": "2027-01-01",
    "cortes_prontos": 1000,
    "dura_ate": "janeiro",
-   "obs": "Flow com Porchat, Afonso Padilha e Rafael Portugal. TT 3/dia, IG 1/dia."
+   "obs": "Flow com Porchat e Rafael Portugal. TT 3/dia, IG 1/dia."
   },
   {
    "canal": "Mente Próspera",
-   "agendado_ate": "2026-12-31",
+   "agendado_ate": "2027-01-01",
    "cortes_prontos": 600,
    "dura_ate": "fevereiro",
    "obs": "Estilo relações + superação. Longo animado (Frankl) em 29/12 20:10; nesse dia o IG fica com o longo."
   },
   {
    "canal": "Modo Hype",
-   "agendado_ate": "2026-12-31",
+   "agendado_ate": "2027-01-01",
    "cortes_prontos": 530,
    "dura_ate": "fim de dezembro",
-   "obs": "The Last of Us P1–21 até 31/12 (IG+YT). Longo animado (Minecraft) em 02/01."
+   "obs": "The Last of Us P1–24 até 01/01 (IG+YT). Longo animado em 02/01."
   }
  ],
  "testes": [

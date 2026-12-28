@@ -2,6 +2,12 @@
 
 As mais novas ficam no topo. Os números completos de cada dia estão em `relatorios/metricas/dados/`. Os relatórios semanais estão em `relatorios/semanal/`.
 
+## 28/12 (rotina)
+- 01/01 agendado. CC: Maníaco P22 (final, aviso "próximo caso") + Parte 1 de Shannon Melendi (sub 127330150110601216, início 519.74) e Clodimar (sub 127300137894154240, início 70.56), cortes do cache, sem créditos (regra 22/12 de teste de séries). Ted Bundy descartado (gráfico demais). IG Maníaco P19–21.
+- Congo P38–40 (7 restantes). TLOU P22–24 (próximo start>2167.1). MP: Ana Beatriz "quem não admite erro", Paulo Vieira infância e "soco da mãe". CS: Rafael Portugal x2 e Porchat "piada e fé".
+- MP YouTube "O teste da amizade verdadeira" 21.909 views; MP YT 42,6 mil em 7 dias. MH YT +6 inscritos.
+- Relatório semanal CC em relatorios/semanal/2026-12-28-casos-de-crime.md (YouTube +110%; Maníaco rende mais que Filho Herói nas 3 redes).
+
 ## 27/12 (rotina)
 - MP YouTube: "O teste da amizade verdadeira" 12.726 views; inscritos 100 → 135 em 1 dia. Mediana 1.150.
 - ERRO CORRIGIDO: 2 cortes do MP agendados para 31/12 já tinham saído em 24 e 25/12 (vieram das trocas do MP e de posts que a API deixa de listar). Apaguei e troquei (Paulo Vieira "criança que não é ouvida" e Divã "quem fica do seu lado"). usados_rebuild.py agora junta também posts*.json e mp_trocar.json.
