@@ -2,6 +2,14 @@
 
 As mais novas ficam no topo. Os números completos de cada dia estão em `relatorios/metricas/dados/`. Os relatórios semanais estão em `relatorios/semanal/`.
 
+## 28/12 — opções para a próxima série do FM (TikTok + IG, depois do Congo ~03/01)
+Todas já estão no cache, sem gastar créditos. Pela regra de 22/12, testar a Parte 1 de 2–3 opções em 04–06/01.
+1. Somália (Adilson está aqui, sub 127133988334215168): 49 cortes livres ≥7, média 39 s. Perigo + vida real (família que come 1x/dia). Pular as execuções.
+2. Islândia, "país mais desenvolvido" (sub 127330145647861760): 29 livres, média 44 s. Curiosidade positiva (140 presos, presidente sem segurança, aurora boreal).
+3. Rússia, aldeias isoladas (sub 127149102164742144): 21 livres, média 35 s. Abandono e desabafo dos moradores.
+Alternativa com fonte nova (natureza, parecida com o Congo): processar um documentário novo no Cut.Pro gasta créditos e precisa do ok.
+Longos deitados aprovados em 28/12. Datas propostas (só YouTube, vídeo normal): 04/01 CC Mona Lisa, 05/01 MH Tetris, 06/01 MP Disney, 07/01 FM Pripyat, por volta das 19h.
+
 ## 28/12 (rotina)
 - 01/01 agendado. CC: Maníaco P22 (final, aviso "próximo caso") + Parte 1 de Shannon Melendi (sub 127330150110601216, início 519.74) e Clodimar (sub 127300137894154240, início 70.56), cortes do cache, sem créditos (regra 22/12 de teste de séries). Ted Bundy descartado (gráfico demais). IG Maníaco P19–21.
 - Congo P38–40 (7 restantes). TLOU P22–24 (próximo start>2167.1). MP: Ana Beatriz "quem não admite erro", Paulo Vieira infância e "soco da mãe". CS: Rafael Portugal x2 e Porchat "piada e fé".

@@ -4,6 +4,12 @@ Registro com data de tudo o que o Diogo decidiu. A rotina diária lê este arqui
 
 Canais: Mente Próspera (MP), Fora do Mapa (FM), Corte Seco (CS), Modo Hype (MH), Casos de Crime (CC) e o perfil pessoal @diogohrique.
 
+## 28/12
+- Aprovou os 4 longos deitados (16:9): propor datas antes de agendar.
+- Mente Próspera: testar 4 Shorts/dia no YouTube (o 4º só no YouTube, cortes de relações/amizade). Começa em 29/12 (4º post já agendado de 29/12 a 01/01). Avaliar em ~05/01.
+- Fora do Mapa no YouTube: parar os cortes; só animados e longos.
+- Próxima série do FM no TikTok/IG: pediu sugestões (ver analises.md 28/12).
+
 ## 23/12
 - 24/12: Diogo aprovou agendar os vídeos animados de Oymyakon (31/12 19:27) e Longyearbyen (01/01 20:57) no FM, nas 3 redes, via Cut.Pro.
 - VÍDEOS ANIMADOS (skill laboratorio-videos, salva em .claude/skills/laboratorio-videos): testar no Fora do Mapa. 1º vídeo "Top 5 lugares onde falta ar" postado em 23/12 13:00 nas 3 redes (post Cut.Pro 138310479990366208; upload como vídeo pronto, sem crédito; TikTok marcado como conteúdo de IA). Comparar com o normal do FM em 48 h.
