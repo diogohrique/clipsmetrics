@@ -128,3 +128,16 @@ Compare com posts da mesma época e do mesmo caso, nunca com a média geral. Só
 - Nas cenas novas, os tempos vêm de `ancoras([...])` (em motor.js), que acha as palavras-âncora na narração. `'>palavra'` = início da palavra seguinte, `'<palavra'` = fim da palavra. `NAR` é a duração da narração. Use `DUR=Math.max(NAR+.6,TL+4.1)`.
 - Quando o áudio real chegar: narrar, transcrever e renderizar. A cena se ajusta sozinha. Evite âncoras em números ("sessenta" pode virar "60" na transcrição).
 - Peças prontas no motor: marOnda, arvoreB, pinheiro, pilula, carimbo, barco, navio, balao, contorno, tituloDuplo, marcaFM.
+
+## Modo equipe (vários agentes) — 29/12
+Para os animados (2 ou mais vídeos de uma vez), dividir o trabalho entre agentes em `.claude/agents/`:
+1. **lab-pesquisador**, um por tema, em paralelo: fatos com fonte, divergências, mitos, ganchos.
+2. O Claude principal escreve os roteiros com a pesquisa.
+3. **lab-checador**, um por roteiro, sem ver a pesquisa: confere frase por frase. Corrigir o que vier AJUSTAR antes de mostrar.
+4. Mostrar ao Diogo e esperar o ok.
+5. Narrar e transcrever no principal, um de cada vez (cota de 10 pedidos/dia). Corrigir as palavras da legenda.
+6. **lab-cenografo**, um por vídeo, em paralelo: cena, sons e quadros conferidos.
+7. Principal: mixar e renderizar o final.
+8. **lab-revisor**, um por vídeo: lista de problemas; corrigir e renderizar de novo.
+9. Mostrar ao Diogo e só agendar com o ok dele.
+Nenhum agente narra, agenda, usa Cut.Pro, gasta crédito ou recebe a chave do Gemini. Para um corte só ou tarefa pequena, fazer sem agentes.
