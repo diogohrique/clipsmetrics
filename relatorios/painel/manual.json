@@ -8,13 +8,13 @@
   },
   {
    "nivel": "bom",
-   "titulo": "Mente Próspera: \"O teste da amizade verdadeira\" passou de 21 mil views",
-   "detalhe": "MP YouTube com 42,6 mil views em 7 dias (mediana 1.139) e 142 inscritos (+7). Modo Hype YouTube +6 (35)."
+   "titulo": "Mente Próspera: 25,5 mil views no \"teste da amizade\" e 155 inscritos",
+   "detalhe": "MP YouTube +13 inscritos hoje; 47,9 mil views em 7 dias. Teste de 4 Shorts/dia começa hoje."
   },
   {
-   "nivel": "atencao",
-   "titulo": "Casos de Crime: teste de casos novos em 01/01",
-   "detalhe": "Parte 1 de Shannon Melendi e de Clodimar em 01/01 junto com o fim do Maníaco. Escolher o de mais views em 48 h. Congo: 7 cortes restantes."
+   "nivel": "info",
+   "titulo": "Aviso de seguir: efeito pequeno até agora",
+   "detalhe": "Seguidores por mil views 22–29/12 quase iguais aos de 15–22/12 (MP YT 1,28 vs 1,42; FM IG 1,03 vs 0,63). O ganho acompanha as views."
   },
   {
    "nivel": "bom",
@@ -231,38 +231,38 @@
  "estoque": [
   {
    "canal": "Casos de Crime",
-   "agendado_ate": "2027-01-01",
+   "agendado_ate": "2027-01-02",
    "cortes_prontos": 100,
    "dura_ate": "fim de dezembro",
-   "obs": "Maníaco do DF termina em 01/01 (P22; IG até P21). 01/01: teste da Parte 1 de Shannon Melendi (tarde) e Clodimar (noite), cortes do estoque, sem gastar créditos. Continuar o de mais views em 48 h."
+   "obs": "Teste de casos novos: Shannon P1 e Clodimar P1 em 01/01, P2 de ambos + Idaho P1 em 02/01. Em 03/01 escolher o de mais views. Longo deitado (Mona Lisa) em 04/01."
   },
   {
    "canal": "Fora do Mapa",
-   "agendado_ate": "2027-01-01",
+   "agendado_ate": "2027-01-02",
    "cortes_prontos": 520,
    "dura_ate": "início de janeiro",
-   "obs": "TT+IG: Congo P1–40 até 01/01; 7 restantes (acaba ~03/01). YT: animados até 01/01; longo 03/01."
+   "obs": "TT+IG: Congo P1–43 até 02/01; 4 restantes. Depois teste de Parte 1: Somália, Islândia, Rússia e Amazônia (cache). YT: longo 03/01, deitado 07/01."
   },
   {
    "canal": "Corte Seco",
-   "agendado_ate": "2027-01-01",
+   "agendado_ate": "2027-01-02",
    "cortes_prontos": 1000,
    "dura_ate": "janeiro",
-   "obs": "Flow com Porchat e Rafael Portugal. TT 3/dia, IG 1/dia."
+   "obs": "Flow com Rafael Portugal e Porchat. TT 3/dia, IG 1/dia."
   },
   {
    "canal": "Mente Próspera",
-   "agendado_ate": "2027-01-01",
+   "agendado_ate": "2027-01-02",
    "cortes_prontos": 600,
    "dura_ate": "fevereiro",
-   "obs": "Estilo relações + superação. Longo animado (Frankl) em 29/12 20:10; nesse dia o IG fica com o longo."
+   "obs": "TT 3/dia, YT 4/dia (teste desde 29/12), IG 1/dia. Longo 29/12; deitado (Disney) 06/01."
   },
   {
    "canal": "Modo Hype",
-   "agendado_ate": "2027-01-01",
+   "agendado_ate": "2027-01-02",
    "cortes_prontos": 530,
    "dura_ate": "fim de dezembro",
-   "obs": "The Last of Us P1–24 até 01/01 (IG+YT). Longo animado em 02/01."
+   "obs": "The Last of Us P1–27 até 02/01. Longo animado 02/01; deitado (Tetris) 05/01."
   }
  ],
  "testes": [

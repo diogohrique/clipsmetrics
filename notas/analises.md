@@ -2,6 +2,12 @@
 
 As mais novas ficam no topo. Os números completos de cada dia estão em `relatorios/metricas/dados/`. Os relatórios semanais estão em `relatorios/semanal/`.
 
+## 29/12 (rotina)
+- 02/01 agendado. CC: Shannon P2 (polícia apaga provas), Clodimar P2 (quarto 55), Idaho P1 (sub 127300116360597504, início 463.18, a foto antes do crime); IG: Maníaco P22, Shannon P1, Clodimar P1. Congo P41–43 (4 restantes). TLOU P25–27. MP 3 + 4º só YouTube. CS Rafael Portugal x3.
+- AVISO DE SEGUIR (comparação pedida para 29/12), seguidores por mil views, 15–22/12 vs 22–29/12: MP YT 1,42 → 1,28; MH YT 0,38 → 0,40; FM IG 0,63 → 1,03; CC YT 1,30 → 0,92; CC TT 85 → 47 (troca de série); CS TT 0 → 0,09. Conclusão: o aviso não mudou a taxa de forma clara; o ganho de seguidores acompanha as views (vídeo viral).
+- MP no estilo novo: YouTube 42,2 mil → 51,6 mil views na semana; "O teste da amizade verdadeira" 25,5 mil. Mediana 1.171.
+- FM YouTube: com o animado de 28/12, as views da semana subiram de 1.030 para 3.096.
+
 ## 28/12 — opções para a próxima série do FM (TikTok + IG, depois do Congo ~03/01)
 Todas já estão no cache, sem gastar créditos. Pela regra de 22/12, testar a Parte 1 de 2–3 opções em 04–06/01.
 1. Somália (Adilson está aqui, sub 127133988334215168): 49 cortes livres ≥7, média 39 s. Perigo + vida real (família que come 1x/dia). Pular as execuções.
