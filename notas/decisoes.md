@@ -4,6 +4,9 @@ Registro com data de tudo o que o Diogo decidiu. A rotina diária lê este arqui
 
 Canais: Mente Próspera (MP), Fora do Mapa (FM), Corte Seco (CS), Modo Hype (MH), Casos de Crime (CC) e o perfil pessoal @diogohrique.
 
+## 29/12
+- Fora do Mapa YouTube: fazer 2 vídeos animados por semana (skill laboratorio-videos). Primeiros roteiros: fm_natron (Lago Natron) e fm_centralia (Centralia). Próximos temas sugeridos: Dallol/Danakil (Etiópia) e Ilha Bouvet.
+
 ## 28/12
 - Aprovou os 4 longos deitados (16:9): propor datas antes de agendar.
 - Mente Próspera: testar 4 Shorts/dia no YouTube (o 4º só no YouTube, cortes de relações/amizade). Começa em 29/12 (4º post já agendado de 29/12 a 01/01). Avaliar em ~05/01.
