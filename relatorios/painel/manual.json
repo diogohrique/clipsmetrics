@@ -2,109 +2,29 @@
  "nota": "Partes do painel escritas à mão (o resto vem dos dados coletados). Atualize aqui e rode ferramentas/painel/gerar.py.",
  "alertas": [
   {
-   "nivel": "bom",
-   "titulo": "Vídeo animado Top 5: acima da média do FM em 48 h",
-   "detalhe": "Top 5 lugares onde falta ar: 494 views no TikTok (mediana do FM: 305) e 191 no IG (mediana 143), com 72 s de tempo médio no IG. No YouTube, 0 (o YT do FM está quase parado: mediana 1,5). Os 4 longos 16:9 (Pripyat, Mona Lisa, Tetris, Disney) estão prontos, esperando aprovação."
+   "nivel": "alerta",
+   "titulo": "Animados do FM: 0 views no YouTube, bons no TikTok e IG",
+   "detalhe": "Analista do FM (30/12): Top 5 e Ilha das Cobras tiveram 0 views no YT, mas +47% e 2,9x a mediana no TT/IG. Desde 30/12 os 6 animados (Natron 04/01 a Hashima 18/01) vão nas 3 redes. Reavaliar em 05/01."
   },
   {
    "nivel": "bom",
-   "titulo": "Mente Próspera: 25,5 mil views no \"teste da amizade\" e 155 inscritos",
-   "detalhe": "MP YouTube +13 inscritos hoje; 47,9 mil views em 7 dias. Teste de 4 Shorts/dia começa hoje."
+   "titulo": "Mente Próspera: 160 inscritos no YouTube",
+   "detalhe": "+5 hoje; 50 mil views em 7 dias, mediana 1.293. Meta da semana (CEO): 205 inscritos."
+  },
+  {
+   "nivel": "bom",
+   "titulo": "FM YouTube +4 inscritos (65)",
+   "detalhe": "Primeiro ganho desde 10/12. Teste de shorts de perigo vivido nos dias sem animado: Somália em 02/01."
   },
   {
    "nivel": "info",
-   "titulo": "Aviso de seguir: efeito pequeno até agora",
-   "detalhe": "Seguidores por mil views 22–29/12 quase iguais aos de 15–22/12 (MP YT 1,28 vs 1,42; FM IG 1,03 vs 0,63). O ganho acompanha as views."
+   "titulo": "Equipe de agentes rodou pela 1ª vez (30/12)",
+   "detalhe": "5 analistas + auditor + CEO. Plano em relatorios/agentes/2026-12-30-plano-ceo.md; decisões sem crédito aprovadas."
   },
   {
-   "nivel": "bom",
-   "titulo": "Aviso de seguir no fim dos cortes",
-   "detalhe": "Desde 22/12 todo corte agendado termina com \"Segue pra ver a Parte N+1\" (séries) ou \"Segue pra mais\". Legendas sem \"Comenta 1/2\", agora com pergunta do vídeo. Corte Seco no IG: 1/dia."
-  },
-  {
-   "nivel": "bom",
-   "titulo": "Reel de teste da Casas Bahia: 1.628 views",
-   "detalhe": "Em 24/12: 1.628 views, 50 curtidas, 16,4 s de tempo médio. Falta o Diogo decidir se compartilha com os seguidores."
-  },
-  {
-   "nivel": "bom",
-   "titulo": "Instagram do Mente Próspera: agora 1/dia",
-   "detalhe": "Decisão do Diogo em 22/12 (78% zerados com 3/dia). Só o post da noite vai para o IG; TikTok e YouTube seguem 3/dia."
-  },
-  {
-   "nivel": "bom",
-   "titulo": "YouTube do Fora do Mapa: 1/dia só perigo",
-   "detalhe": "Decisão do Diogo em 22/12 (92% zerados com 2/dia). Fila de 22 a 26/12 ajustada: Somália e Coreia do Norte."
-  },
-  {
-   "nivel": "atencao",
-   "titulo": "Casos de Crime: semana 14–20/12",
-   "detalhe": "TikTok 82,2 mil → 15,8 mil views (−81%) com a troca para o Filho Herói; YouTube 11 mil → 5,8 mil; Instagram +13% e tempo médio 15,9 → 25 s. Relatório em relatorios/semanal/2026-12-21-casos-de-crime.md."
-  },
-  {
-   "nivel": "atencao",
-   "titulo": "Submissões do Cut.Pro expiram em 30 dias",
-   "detalhe": "Congo expirou em 19/12; quase todas as outras vencem em 22–23/12. Os cortes continuam postando: a lista de 3.825 cortes foi salva no repositório (relatorios/estoque/cortes.json)."
-  },
-  {
-   "nivel": "bom",
-   "titulo": "YouTube do Casos de Crime voltou a distribuir",
-   "detalhe": "Conta sem avisos (Diogo conferiu em 17/12). Filho Herói P4 898 e P5 1.071 views (17/12); Esposa Perversa P10 e P12 passaram de mil. Ainda oscila (P6 com 1 view)."
-  },
-  {
-   "nivel": "atencao",
-   "titulo": "Casos de Crime: Maníaco do DF começa em 25/12",
-   "detalhe": "Filho Herói não pegou no TikTok (107–436 views por post). Decisão do Diogo em 21/12: trocar. TikTok/YouTube P1–3 em 25/12; Instagram começa em 26/12."
-  },
-  {
-   "nivel": "bom",
-   "titulo": "@diogohrique chegou a 701 seguidores no IG",
-   "detalhe": "Último sábado antes do Natal (19/12): 2,9 mil IG em 1 dia. Loja em ponto próprio: 1,9 mil IG, 577 YT, 494 TT. YouTube pessoal 23 → 25 inscritos."
-  },
-  {
-   "nivel": "bom",
-   "titulo": "YouTube do Mente Próspera: 41 → 89 inscritos",
-   "detalhe": "39 mil views em 7 dias, mediana 1.067, nenhum zerado. \"Toda pessoa difícil na sua vida tem uma função\" já passa de 23 mil."
-  },
-  {
-   "nivel": "bom",
-   "titulo": "Modo Hype: The Last of Us começa em 25/12",
-   "detalhe": "Decisão do Diogo em 21/12. P1–3 agendados em 25/12 (Instagram + YouTube). 50 cortes com nota ≥7."
-  },
-  {
-   "nivel": "atencao",
-   "titulo": "Modo Hype · Instagram caiu",
-   "detalhe": "Mediana IG 0 views e 67% zerados. Resident Evil começa em 16/12 (P7–9 em 18/12)."
-  },
-  {
-   "nivel": "critico",
-   "titulo": "TikTok do Casos de Crime caiu 92% na semana",
-   "detalhe": "234 mil → 18 mil views (30/11–06/12); recurso das recompensas recusado em 08/12. Reaplicar em janeiro."
-  },
-  {
-   "nivel": "bom",
-   "titulo": "Instagram do Mente Próspera: agora 1/dia",
-   "detalhe": "Decisão do Diogo em 22/12 (78% zerados com 3/dia). Só o post da noite vai para o IG; TikTok e YouTube seguem 3/dia."
-  },
-  {
-   "nivel": "atencao",
-   "titulo": "YouTube do Corte Seco parado",
-   "detalhe": "Zerava sempre. Desde 08/12 o CS posta só TikTok + Instagram (3/dia)."
-  },
-  {
-   "nivel": "atencao",
-   "titulo": "YouTube do Fora do Mapa em pausa até 12/12",
-   "detalhe": "A partir de 13/12: 2/dia só no YT, curiosidades avulsas de outros países, sem 'Parte N'. Comparar ~20/12."
-  },
-  {
-   "nivel": "bom",
-   "titulo": "Fora do Mapa: Congo no ar desde 19/12",
-   "detalhe": "Congo P1–16 agendados até 24/12; 31 cortes restantes. Submissão expirou em 19/12, mas os cortes continuam postando (lista salva em cache)."
-  },
-  {
-   "nivel": "critico",
-   "titulo": "YouTube do Fora do Mapa (avulsos) quase zerado",
-   "detalhe": "Semana 13–19/12: 14 avulsos, 1.049 views, mas 1.012 vieram de um só (Somália, explosões). Os outros 13 somam 37. Proposta: pausar ou manter 1/dia só com temas de perigo."
+   "nivel": "alerta",
+   "titulo": "Coreia do Norte: só 8 cortes livres",
+   "detalhe": "Para o teste de Parte 1 do FM. Se vencer, a série dura menos de 3 dias; considerar outra fonte."
   }
  ],
  "campeonatos": [
@@ -152,17 +72,24 @@
  "tarefas": [
   {
    "quem": "Você",
+   "tarefa": "Apagar do Drive o JSON do client_secret do Google",
+   "prazo": "31/12",
+   "status": "pendente",
+   "id": "client-secret"
+  },
+  {
+   "quem": "Você",
+   "tarefa": "Fixar no perfil a Parte 1 das séries novas: Histórias do Rafael Portugal (CS) e Pessoas difíceis (MP) em 03/01",
+   "prazo": "03/01",
+   "status": "pendente",
+   "id": "fixar-series-03"
+  },
+  {
+   "quem": "Você",
    "tarefa": "Fixar no perfil a Parte 1 das séries: Congo (Fora do Mapa), The Last of Us (Modo Hype, 25/12) e Maníaco do DF (Casos de Crime, 25/12 TikTok e 26/12 IG)",
    "prazo": "26/12",
    "status": "pendente",
    "id": "fixar-parte1"
-  },
-  {
-   "quem": "Você",
-   "tarefa": "Abrir o YouTube Studio do Casos de Crime e ver se há aviso (conteúdo reutilizado / direitos autorais)",
-   "prazo": "17/12",
-   "status": "feito",
-   "id": "yt-studio-cc"
   },
   {
    "quem": "Você",
@@ -212,57 +139,43 @@
    "prazo": "janeiro",
    "status": "agendado",
    "id": "recurso-cc-tiktok"
-  },
-  {
-   "quem": "Você",
-   "tarefa": "Fonte do MP e do CS depois da Angela: decidido em 18/12 (MP Joel Jota + Divã/Ana Beatriz; CS Flow com comediantes)",
-   "prazo": "2026-12-18",
-   "status": "feito",
-   "id": "mp-cs-pos-angela"
-  },
-  {
-   "quem": "Você",
-   "tarefa": "Escolher a próxima saga do Modo Hype depois do Resident Evil (sugestão: The Last of Us)",
-   "prazo": "2026-12-20",
-   "status": "feito",
-   "id": "mh-proxima-saga"
   }
  ],
  "estoque": [
   {
    "canal": "Casos de Crime",
-   "agendado_ate": "2027-01-02",
+   "agendado_ate": "2027-01-03",
    "cortes_prontos": 100,
-   "dura_ate": "fim de dezembro",
-   "obs": "Teste de casos novos: Shannon P1 e Clodimar P1 em 01/01, P2 de ambos + Idaho P1 em 02/01. Em 03/01 escolher o de mais views. Longo deitado (Mona Lisa) em 04/01."
+   "dura_ate": "meados de janeiro",
+   "obs": "Shannon P3, Clodimar P3, Idaho P2 em 03/01 (IG: P2/P2/P1). Esposa Perversa P4 de novo no YouTube em 03/01 (teste). Escolher o caso em 03/01 olhando a P4, não só a P1."
   },
   {
    "canal": "Fora do Mapa",
-   "agendado_ate": "2027-01-02",
+   "agendado_ate": "2027-01-03",
    "cortes_prontos": 520,
    "dura_ate": "início de janeiro",
-   "obs": "TT+IG: Congo P1–43 até 02/01; 4 restantes. Depois teste de Parte 1: Somália, Islândia, Rússia e Amazônia (cache). YT: longo 03/01, deitado 07/01."
+   "obs": "Congo P44–46 em 03/01; falta P47. Teste de Parte 1: Somália, Islândia, Amazônia, Coreia do Norte. Animados nas 3 redes 04/01–18/01. YT: perigo em 02/01."
   },
   {
    "canal": "Corte Seco",
-   "agendado_ate": "2027-01-02",
-   "cortes_prontos": 1000,
+   "agendado_ate": "2027-01-03",
+   "cortes_prontos": 240,
    "dura_ate": "janeiro",
-   "obs": "Flow com Rafael Portugal e Porchat. TT 3/dia, IG 1/dia."
+   "obs": "Teste \"Histórias do Rafael Portugal | Parte N\" no TikTok desde 03/01 (7 dias). IG 1/dia."
   },
   {
    "canal": "Mente Próspera",
-   "agendado_ate": "2027-01-02",
+   "agendado_ate": "2027-01-03",
    "cortes_prontos": 600,
    "dura_ate": "fevereiro",
-   "obs": "TT 3/dia, YT 4/dia (teste desde 29/12), IG 1/dia. Longo 29/12; deitado (Disney) 06/01."
+   "obs": "Teste \"Pessoas difíceis | Parte N\" no TikTok desde 03/01. YT 4/dia; IG 1/dia."
   },
   {
    "canal": "Modo Hype",
-   "agendado_ate": "2027-01-02",
+   "agendado_ate": "2027-01-03",
    "cortes_prontos": 530,
-   "dura_ate": "fim de dezembro",
-   "obs": "The Last of Us P1–27 até 02/01. Longo animado 02/01; deitado (Tetris) 05/01."
+   "dura_ate": "~09/01",
+   "obs": "The Last of Us até P30 em 03/01 (22 restantes). IG 1/dia à noite desde 03/01. Próxima: Parte 1 de Metal Gear e Silent Hill em 08–10/01."
   }
  ],
  "testes": [
