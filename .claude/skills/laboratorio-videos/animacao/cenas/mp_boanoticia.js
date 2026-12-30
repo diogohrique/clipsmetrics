@@ -37,7 +37,7 @@ function grafico(t){ceu('#fbe3c8','#f4c49a');g.strokeStyle='rgba(120,70,40,.12)'
  const k=sai(seg(t,S3+.3,S3+1));seta(320,880,760,880,'#2fae60',1,k);if(k>=1)seta(760,960,320,960,'#2fae60',0,1);
  numero(t,'ACHAM QUE É RECÍPROCO','94%','','',aQuase,aQuase+.01,S4);coracao(540,1080,60,'#ff5b7a',mola(seg(t,aQuase+.4,aQuase+.8)))}
 // 4) na prática: só metade é de mão dupla
-function pratica(t){ceu('#3a1a2e','#6a3040');const P=[[700,1],[870,0],[1040,1],[1210,0]];P.forEach(([y,d],i)=>{const q=seg(t,S4+.2+i*.25,S4+.6+i*.25);if(q<=0)return;g.globalAlpha=q;ret(70,y-80,940,150,30,'rgba(255,255,255,.07)');pessoa(200,y+60,.85,'#e2574c',i,d?1:0,t);pessoa(880,y+60,.85,'#5b7bd5',i+1,d?1:0,t);
+function pratica(t){ceu('#3a1a2e','#6a3040');const P=[[700,1],[870,0],[1040,1],[1210,0]];P.forEach(([y,d],i)=>{const q=seg(t,S4-.05+i*.15,S4+.25+i*.15);if(q<=0)return;g.globalAlpha=q;ret(70,y-80,940,150,30,'rgba(255,255,255,.07)');pessoa(200,y+60,.85,'#e2574c',i,d?1:0,t);pessoa(880,y+60,.85,'#5b7bd5',i+1,d?1:0,t);
   seta(290,y-20,790,y-20,d?'#3fe0a0':'#ff5b7a',d,sai(seg(t,S4+.4+i*.25,S4+.9+i*.25)),12);g.globalAlpha=1;
   const m=seg(t,aMetade+.2,aMetade+.5);if(m>0)txt(d?'MÃO DUPLA':'MÃO ÚNICA',540,y+40,34,d?'#3fe0a0':'#ff8fb1',{a:m,borda:8})});
  carimbo('SÓ METADE É DE MÃO DUPLA',CX,500,seg(t,aMetade,aMetade+.3),'#ffd23e',52,-.06)}
@@ -48,11 +48,11 @@ function pergunta(t){ceu('#2a1a3a','#c86a5a','#f0a070');predios(1200,'#6a3a4a',8
 // 6) a boa notícia contada no celular
 function noticia(t){ceu('#ffb37a','#ff8fb1');for(let i=0;i<7;i++)circ(rnd(i)*W,300+rnd(i+3)*1200,60+rnd(i+6)*90,'rgba(255,255,255,.12)');
  pilula('ESTUDOS SOBRE RELAÇÕES PRÓXIMAS',398,seg(t,aRel,aRel+.3),'#12101f','#fff',40);
- const e=mix(.7,1.08,sai(seg(t,S6,S6+.6))),k=.5*seg(t,aAcont,aAcont+.3)+.5*seg(t,aBoa,aBoa+.3);celular(540,880,e,['>OI! ADIVINHA...','>BOA NOTÍCIA!'],t,k);
+ const e=mix(.7,1.08,sai(seg(t,S6,S6+.6))),k=.5*seg(t,S6,S6+.3)+.5*seg(t,aBoa,aBoa+.3);celular(540,880,e,['>OI! ADIVINHA...','>BOA NOTÍCIA!'],t,k);
  const b=seg(t,aBoa,aBoa+.4);if(b>0){for(let i=0;i<10;i++){const a=i*.628+t,r=mix(250,420,b);g.save();g.globalAlpha=1-b*.3;g.translate(540+Math.cos(a)*r,880+Math.sin(a)*r*1.1);g.rotate(t*3);pol([[0,-26],[8,-8],[26,0],[8,8],[0,26],[-8,8],[-26,0],[-8,-8]],'#ffd23e');g.restore()}brilho(540,880,500,'#fff1a8',.35*b)}}
 // 7) três reações, cada cartão entra na palavra falada
 function reacoes(t){ceu('#2a1a3a','#7a3a5a');
- cartao(560,seg(t,aQueBom,aQueBom+.35),'#d8d4e0','QUE BOM...','#4a4a5a',()=>pessoa(210,200,1.55,'#8a93a8',0,0,t,0,1));
+ cartao(560,seg(t,S7,S7+.35),'#d8d4e0','QUE BOM...','#4a4a5a',()=>pessoa(210,200,1.55,'#8a93a8',0,0,t,0,1));
  cartao(860,seg(t,aAponte,aAponte+.35),'#ffb0b0','MAS E O RISCO?','#8a1a2a',()=>{pessoa(210,200,1.55,'#6a5a78',1,-1,t);txt('!',300,-40,70,'#e2384a',{borda:0})});
  const v=seg(t,aVibre,aVibre+.35);cartao(1160,v,'#ffe27a','ME CONTA TUDO!','#12101f',()=>{pessoa(210,210,1.55,'#2fae60',2,1,t,1);confete(t,600,40,30,v)})}
 // 8) o terceiro cartão cresce: elo entre as duas pessoas

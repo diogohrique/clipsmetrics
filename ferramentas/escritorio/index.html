@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Escritório dos agentes</title>
+<meta name="claude:search" content="Escritório em pixel art, no estilo de jogo visto de cima, com uma sala para cada agente que trabalha nos canais. Você anda pelo corredor com as setas ou tocando numa sala, vê o que cada agente fez por último e deixa um pedido ou recado. Parece um mini RPG de escritório.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#14121f;--ink:#f4efe6;--mut:#b9b1c9;--acc:#ffd23e;--card:#221d33;--line:#3a3252}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+header{max-width:1240px;margin:0 auto;padding:18px 16px 8px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline}
+h1{font:700 36px/1.05 "Pixelify Sans",monospace;margin:0;color:var(--acc)}
+header p{margin:0;color:var(--mut);font-size:15px}
+main{max-width:1240px;margin:0 auto;padding:0 16px 32px;display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:16px}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}}
+#jogo{width:100%;aspect-ratio:1000/640;background:#0c0a14;border:4px solid #3a3252;border-radius:10px;image-rendering:pixelated;touch-action:none;display:block}
+.dica{color:var(--mut);font-size:13px;margin:6px 2px 0}
+aside{background:var(--card);border:4px solid var(--line);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:12px}
+aside h2{font:700 26px/1.1 "Pixelify Sans",monospace;margin:0}
+.papel{color:var(--mut);font-size:14px;margin:0}
+.st{display:flex;gap:8px;align-items:center;font-size:14px}
+.bola{width:12px;height:12px;border-radius:50%;background:#6a6480;flex:none}
+.bola.on{background:#3fe0a0;box-shadow:0 0 8px #3fe0a0}
+.ult{background:#171326;border-radius:8px;padding:10px 12px;font-size:14px}
+.ult b{color:var(--acc)}
+label{font-size:14px;color:var(--mut)}
+textarea{width:100%;min-height:84px;font:16px/1.4 Inter,sans-serif;background:#120f1e;color:var(--ink);border:2px solid var(--line);border-radius:8px;padding:10px;resize:vertical}
+textarea:focus,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button{min-height:44px;font:700 16px "Pixelify Sans",monospace;background:var(--acc);color:#14121f;border:0;border-radius:8px;padding:0 18px;cursor:pointer}
+button:disabled{opacity:.5;cursor:default}
+.ped{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;max-height:320px;overflow:auto}
+.ped li{background:#171326;border-left:4px solid #6a6480;border-radius:6px;padding:8px 10px;font-size:14px}
+.ped li.feito{border-color:#3fe0a0}.ped li.lendo{border-color:var(--acc)}
+.ped .r{color:#9fe8c8;margin-top:4px}
+.ped small{color:var(--mut)}
+.aviso{font-size:13px;color:var(--mut)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+<h1>Escritório dos agentes</h1>
+<p>Ande pelo corredor e entre numa sala para ver o que cada agente fez e deixar um pedido.</p>
+</header>
+<main>
+<section>
+<canvas id="jogo" width="1000" height="640" aria-label="Mapa do escritório"></canvas>
+<p class="dica">Setas ou WASD para andar · toque numa sala para ir até ela · luz verde = trabalhando agora</p>
+</section>
+<aside id="painel" aria-live="polite">
+<h2 id="nome">Corredor</h2>
+<p class="papel" id="papel">Entre numa sala para ver o agente.</p>
+<div class="st"><span class="bola" id="bola"></span><span id="estado">—</span></div>
+<div class="ult" id="ult">—</div>
+<form id="form" hidden>
+<label for="pedido" id="lbl">Deixar um pedido</label>
+<textarea id="pedido" maxlength="1500" placeholder="Ex.: pesquisa 2 temas de perigo para o Fora do Mapa"></textarea>
+<div style="display:flex;gap:10px;align-items:center;margin-top:8px"><button id="enviar" type="submit">Enviar pedido</button><span class="aviso" id="msg"></span></div>
+</form>
+<ul class="ped" id="lista"></ul>
+<p class="aviso">Os pedidos ficam guardados aqui. O Claude lê na próxima conversa ou na rotina das 9h17 e responde na própria sala. Os agentes só aparecem trabalhando quando o Claude chama algum.</p>
+</aside>
+</main>
+<script>
+{
+const S=[
+ {id:'voce',nome:'Sua sala',papel:'Diogo, dono dos canais. Aqui ficam seus recados gerais.',cor:'#ffd23e',x:20,y:20,w:180,h:240,mesa:'#8a5a3a'},
+ {id:'claude',nome:'Claude',papel:'Gerente: roda a rotina diária, chama os agentes e executa os pedidos.',cor:'#d97757',x:210,y:20,w:180,h:240,mesa:'#5a3a6a'},
+ {id:'ceo',nome:'CEO',papel:'Lê as análises e a auditoria e monta o plano de ação da semana.',cor:'#7c4dff',x:400,y:20,w:180,h:240,mesa:'#3a2a5a'},
+ {id:'auditor',nome:'Auditor',papel:'Procura erros e riscos em cada setor e propõe melhorias.',cor:'#e2384a',x:590,y:20,w:180,h:240,mesa:'#5a2a2a'},
+ {id:'analistas',nome:'Analistas de canal',papel:'Cinco analistas, um por canal (MP, FM, CS, MH, CC): o que viraliza e o que dá seguidor.',cor:'#3fa7a0',x:780,y:20,w:200,h:240,mesa:'#2a4a4a',n:5},
+ {id:'pesquisador',nome:'Pesquisador',papel:'Pesquisa temas e fatos com fonte para os vídeos animados.',cor:'#5b7bd5',x:20,y:380,w:180,h:240,mesa:'#2a3a6a'},
+ {id:'checador',nome:'Checador',papel:'Confere cada frase do roteiro em fontes independentes.',cor:'#f2b134',x:210,y:380,w:180,h:240,mesa:'#5a4a2a'},
+ {id:'cenografo',nome:'Cenógrafo',papel:'Desenha as cenas animadas e confere os quadros.',cor:'#d56fa0',x:400,y:380,w:180,h:240,mesa:'#5a2a4a'},
+ {id:'revisor',nome:'Revisor',papel:'Revisa o vídeo final quadro a quadro antes de chegar em você.',cor:'#7ab55c',x:590,y:380,w:180,h:240,mesa:'#3a5a2a'},
+ {id:'cacador',nome:'Caçador de cortes',papel:'Procura vídeos-fonte e séries novas para cortes (só propõe).',cor:'#ff8f4a',x:780,y:380,w:200,h:240,mesa:'#5a3a2a'}];
+const cv=document.getElementById('jogo'),g=cv.getContext('2d');
+const CY=320,PORTA=[];S.forEach(s=>{s.px=s.x+s.w/2;s.py=s.y<CY?s.y+s.h:s.y});
+let st={},ped=[],db=null,P={x:500,y:CY,alvo:null,dir:1,passo:0},sala=null,teclas={};
+const $=i=>document.getElementById(i),fmt=s=>s==null?'':String(s);
+function px(x,y,w,h,c){g.fillStyle=c;g.fillRect(Math.round(x),Math.round(y),Math.round(w),Math.round(h))}
+function boneco(x,y,c,t,trab,dorme,sentado){const b=trab?Math.sin(t*14)*2:0;
+ px(x-9,y-34+b*.3,18,18,'#f0c8a0');px(x-10,y-38,20,7,'#2b2440');px(x-12,y-16,24,20,c);
+ if(!sentado){const p=Math.sin(t)*3;px(x-9,y+4,7,10+p,'#2b2440');px(x+2,y+4,7,10-p,'#2b2440')}
+ if(trab){px(x-16,y-6+b,6,6,'#f0c8a0');px(x+10,y-6-b,6,6,'#f0c8a0')}
+ if(dorme){g.fillStyle='#b9b1c9';g.font='14px "Pixelify Sans",monospace';g.fillText('z',x+12,y-40-(t*8%10));g.fillText('Z',x+20,y-52-(t*8%10))}}
+function sala1(s,t){const on=st[s.id]?.trabalhando,dentro=sala===s;
+ px(s.x,s.y,s.w,s.h,'#3a3252');px(s.x+6,s.y+6,s.w-12,s.h-12,dentro?'#6a5a48':'#5a4c3c');
+ for(let i=0;i<s.w-12;i+=24)px(s.x+6+i,s.y+6,1,s.h-12,'rgba(0,0,0,.12)');
+ const top=s.y<CY;px(s.x+6,top?s.y+6:s.y+s.h-26,s.w-12,20,s.cor);
+ g.fillStyle='#14121f';g.font='700 15px "Pixelify Sans",monospace';g.textAlign='center';g.fillText(s.nome,s.px,top?s.y+21:s.y+s.h-11);
+ px(s.px-22,top?s.y+s.h-6:s.y,44,6,'#0c0a14');
+ const n=s.n||1,my=top?s.y+110:s.y+130;
+ for(let i=0;i<n;i++){const mx=n>1?s.x+26+i*(s.w-52)/(n-1):s.px;
+  boneco(mx,my-6,s.cor,t+i,on,!on&&s.id!=='voce',1);
+  px(mx-(n>1?16:34),my,n>1?32:68,18,s.mesa);px(mx-(n>1?10:14),my-12,n>1?20:28,12,on?'#bfe6f7':'#2a2f3e');
+  if(n>1){g.fillStyle='#f4efe6';g.font='11px "Pixelify Sans",monospace';g.fillText(['MP','FM','CS','MH','CC'][i],mx,my+32)}}
+ if(s.id==='voce'){px(s.x+20,my+40,26,30,'#2f8f4e');px(s.x+28,my+30,10,12,'#4fbf6e')}
+ if(s.id==='claude'){px(s.x+s.w-44,my+36,26,26,'#f4efe6');px(s.x+s.w-40,my+40,18,4,'#d97757');px(s.x+s.w-40,my+48,14,4,'#d97757')}
+ const k=(ped.filter(p=>p.sala===s.id&&p.status!=='feito')).length;
+ if(k){circ(s.x+s.w-16,top?s.y+40:s.y+16,11,'#e2384a');g.fillStyle='#fff';g.font='700 13px Inter';g.fillText(k,s.x+s.w-16,(top?s.y+40:s.y+16)+5)}
+ if(on){circ(s.x+16,top?s.y+40:s.y+16,6,'#3fe0a0')}
+ g.textAlign='left'}
+function circ(x,y,r,c){g.fillStyle=c;g.beginPath();g.arc(x,y,r,0,7);g.fill()}
+function desenha(t){px(0,0,1000,640,'#0c0a14');px(0,CY-50,1000,100,'#2c2740');for(let i=0;i<1000;i+=40)px(i,CY-50,20,100,'rgba(255,255,255,.025)');
+ for(let i=60;i<1000;i+=180){px(i,CY-8,26,22,'#3a5a3a');px(i+6,CY-24,14,18,'#4fbf6e')}
+ S.forEach(s=>sala1(s,t));
+ boneco(P.x,P.y+12,'#ffd23e',P.passo,false,false,false);g.fillStyle='#ffd23e';g.font='700 12px "Pixelify Sans",monospace';g.textAlign='center';g.fillText('VOCÊ',P.x,P.y-36);g.textAlign='left'}
+function entra(s){if(sala===s)return;sala=s;mostra()}
+function passo(dt){let vx=0,vy=0;const v=220*dt;
+ if(teclas.ArrowLeft||teclas.a)vx-=v;if(teclas.ArrowRight||teclas.d)vx+=v;if(teclas.ArrowUp||teclas.w)vy-=v;if(teclas.ArrowDown||teclas.s)vy+=v;
+ if(vx||vy)P.alvo=null;
+ if(P.alvo){const a=P.alvo[0],dx=a.x-P.x,dy=a.y-P.y,d=Math.hypot(dx,dy);if(d<4){P.x=a.x;P.y=a.y;P.alvo.shift();if(!P.alvo.length)P.alvo=null}else{vx=dx/d*v;vy=dy/d*v}}
+ const nx=P.x+vx,ny=P.y+vy;if(pode(nx,ny)){P.x=nx;P.y=ny}else if(pode(nx,P.y))P.x=nx;else if(pode(P.x,ny))P.y=ny;
+ if(vx||vy)P.passo+=dt*10;
+ const s=S.find(s=>P.x>s.x+6&&P.x<s.x+s.w-6&&P.y>s.y+6&&P.y<s.y+s.h-6);if(s)entra(s);else if(sala&&Math.abs(P.y-CY)<50){sala=null;mostra()}}
+function pode(x,y){if(x<14||x>986||y<30||y>630)return false;if(Math.abs(y-CY)<61)return true;
+ const s=S.find(s=>x>s.x&&x<s.x+s.w&&y>s.y&&y<s.y+s.h);if(!s)return false;
+ const dentro=x>s.x+12&&x<s.x+s.w-12&&y>s.y+12&&y<s.y+s.h-12,porta=Math.abs(x-s.px)<20;return dentro||porta}
+function vai(s){const fora={x:s.px,y:CY},dentro={x:s.px,y:s.y<CY?s.y+s.h-70:s.y+70};
+ P.alvo=Math.abs(P.y-CY)<44?[fora,dentro]:[{x:P.x,y:CY},fora,dentro];if(sala===s)P.alvo=[dentro]}
+cv.addEventListener('pointerdown',e=>{const r=cv.getBoundingClientRect(),x=(e.clientX-r.left)*1000/r.width,y=(e.clientY-r.top)*640/r.height;
+ const s=S.find(s=>x>s.x&&x<s.x+s.w&&y>s.y&&y<s.y+s.h);if(s)vai(s);else if(Math.abs(y-CY)<50)P.alvo=[{x:P.x,y:CY},{x,y:CY}]});
+addEventListener('keydown',e=>{if(e.target.tagName==='TEXTAREA')return;const k=e.key.length===1?e.key.toLowerCase():e.key;if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','w','a','s','d'].includes(k)){teclas[k]=1;e.preventDefault()}});
+addEventListener('keyup',e=>{const k=e.key.length===1?e.key.toLowerCase():e.key;teclas[k]=0});
+function mostra(){const s=sala;$('form').hidden=!s;
+ if(!s){$('nome').textContent='Corredor';$('papel').textContent='Entre numa sala para ver o agente.';$('estado').textContent='—';$('bola').className='bola';$('ult').textContent='—';$('lista').textContent='';return}
+ const a=st[s.id]||{};$('nome').textContent=s.nome;$('papel').textContent=s.papel;
+ $('bola').className='bola'+(a.trabalhando?' on':'');$('estado').textContent=a.trabalhando?('Trabalhando agora'+(a.tarefa?': '+a.tarefa:'')):'Esperando o próximo chamado';
+ const u=$('ult');u.textContent='';if(a.ultima){const b=document.createElement('b');b.textContent='Último trabalho ('+fmt(a.quando)+'): ';u.append(b,fmt(a.ultima))}else u.textContent='Ainda sem registro.';
+ $('lbl').textContent=s.id==='voce'?'Deixar um recado geral':'Deixar um pedido para '+s.nome;listar()}
+function listar(){const l=$('lista');l.textContent='';if(!sala)return;
+ ped.filter(p=>p.sala===sala.id).sort((a,b)=>(b.em||'').localeCompare(a.em||'')).slice(0,20).forEach(p=>{const li=document.createElement('li');li.className=p.status==='feito'?'feito':p.status==='lendo'?'lendo':'';
+  const sm=document.createElement('small');sm.textContent=(p.em||'').slice(0,16).replace('T',' ')+' · '+(p.status==='feito'?'feito':p.status==='lendo'?'em andamento':'esperando o Claude');
+  const tx=document.createElement('div');tx.textContent=fmt(p.texto);li.append(sm,tx);if(p.resposta){const r=document.createElement('div');r.className='r';r.textContent='↳ '+fmt(p.resposta);li.append(r)}l.append(li)})}
+$('form').addEventListener('submit',async e=>{e.preventDefault();const t=$('pedido').value.trim();if(!t||!sala)return;if(!db){$('msg').textContent='Sem conexão com o banco agora.';return}
+ $('enviar').disabled=true;$('msg').textContent='Enviando…';
+ try{const d=new Date(),em=new Date(d.getTime()-d.getTimezoneOffset()*6e4).toISOString().slice(0,19);
+  await db.collection('pedidos').add({sala:sala.id,texto:t.slice(0,1500),em,status:'novo'});$('pedido').value='';$('msg').textContent='Pedido deixado na sala.'}
+ catch(err){$('msg').textContent='Não consegui salvar. Tente de novo.'}finally{$('enviar').disabled=false}});
+let ant=performance.now();function loop(n){const dt=Math.min(.05,(n-ant)/1000);ant=n;passo(dt);desenha(n/1000);requestAnimationFrame(loop)}requestAnimationFrame(loop);
+(async()=>{try{db=await window.claude?.use?.('db')}catch(e){db=null}if(!db){$('msg').textContent='Pedidos indisponíveis nesta visualização.';return}
+ db.doc('status/agentes').onSnapshot(sn=>{st=sn.exists?(sn.data().agentes||{}):{};mostra()},()=>{});
+ db.collection('pedidos').onSnapshot(sn=>{ped=sn.docs.map(d=>({id:d.id,...d.data()}));listar()},()=>{})})();
+}
+</script>
+</body>
+</html>
