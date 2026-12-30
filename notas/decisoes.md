@@ -4,6 +4,11 @@ Registro com data de tudo o que o Diogo decidiu. A rotina diária lê este arqui
 
 Canais: Mente Próspera (MP), Fora do Mapa (FM), Corte Seco (CS), Modo Hype (MH), Casos de Crime (CC) e o perfil pessoal @diogohrique.
 
+## 30/12
+- Criados os agentes da skill (pesquisador, checador, cenógrafo, revisor) e de gestão (analista por canal, caçador de cortes, auditor, CEO).
+- Plano do CEO 30/12: aprovadas todas as decisões que não gastam crédito (itens 1–10 menos o episódio novo do CC). Ver notas/rotina.md "DECISÕES DE 30/12".
+- Pendente do Diogo: apagar do Drive o JSON do client_secret do Google.
+
 ## 29/12
 - Fora do Mapa YouTube: fazer 2 vídeos animados por semana (skill laboratorio-videos). Primeiros roteiros: fm_natron (Lago Natron) e fm_centralia (Centralia). Próximos temas sugeridos: Dallol/Danakil (Etiópia) e Ilha Bouvet.
 
