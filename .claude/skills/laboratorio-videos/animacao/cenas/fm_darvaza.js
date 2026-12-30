@@ -49,7 +49,7 @@ function satelite(t){ceu('#060d08','#0e1a10');const X=110,Y=400,L=860,Al=820;ret
  g.fillStyle='#1e3a22';g.fillRect(X,Y,L,Al);for(let i=0;i<40;i++){g.globalAlpha=.25;g.beginPath();g.ellipse(X+rnd(i)*L,Y+rnd(i+6)*Al,40+rnd(i+2)*120,14+rnd(i+3)*30,rnd(i)*3,0,7);g.fillStyle=i%2?'#2e5634':'#14281a';g.fill()}g.globalAlpha=1;
  const zo=mix(1,1.5,suave(seg(t,S5,A[15])));g.translate(CX,Y+Al/2);g.scale(zo,zo);circ(0,0,46,'#0a140c');const f=seg(t,A[15],A[15]+.5);if(f>0){circ(0,0,30*f,'#d8ffd0');brilho(0,0,120,'#9aff9a',.8*f)}g.restore();
  g.save();g.globalAlpha=.18;for(let y=Y;y<Y+Al;y+=6){g.fillStyle='#000';g.fillRect(X,y,L,2)}g.restore();g.save();g.globalAlpha=.08+.04*Math.sin(t*20);g.fillStyle='#9aff9a';g.fillRect(X,Y+passa(t*240,Al),L,40);g.restore();
- txt('SAT',X+30,Y+40,30,'#9aff9a',{borda:0,al:'left'});txt(t<A[16]?'ANOS 70':'ANOS 80',X+L-30,Y+Al-36,34,'#9aff9a',{borda:0,al:'right'});
+ txt('SAT',X+30,Y+40,30,'#9aff9a',{borda:0,al:'left'});txt(t<22.9?'ANOS 70':'ANOS 80',X+L-30,Y+Al-36,34,'#9aff9a',{borda:0,al:'right'});
  g.strokeStyle='#9aff9a';g.lineWidth=4;g.beginPath();g.moveTo(CX-40,Y+Al/2-90);g.lineTo(CX-40,Y+Al/2-110);g.lineTo(CX-20,Y+Al/2-110);g.moveTo(CX+40,Y+Al/2+90);g.lineTo(CX+40,Y+Al/2+110);g.lineTo(CX+20,Y+Al/2+110);g.stroke();
  if(t<A[16])pilula('IMAGENS ANTIGAS',1650,seg(t,A[14],A[14]+.25),'#12101f','#9aff9a',56);carimbo('ANOS 80',CX,1650,seg(t,A[16],A[16]+.25),'#ffd23e',96)}
 function corte(t){ceu('#1a1a3a','#5a3a5a');const Y=780,X0=160,X1=920;
@@ -74,5 +74,5 @@ function chamas(t){ceu('#0a0a1e','#1a1430');estrelas(t,40,600);const X=CX,Y=1010
  grande(t,'AS CHAMAS ENCOLHERAM','SÓ 1/3',A[32],S9);
  if(t<A[33])pilula('SEGUNDO O GOVERNO',1650,seg(t,A[29],A[29]+.25),'#12101f','#fff',54);carimbo('PLANO: APAGAR DE VEZ',CX,1650,seg(t,A[33],A[33]+.3),'#e2384a',60)}
 function fim(t){const u=t-S9;ceu('#070a1f','#1a1640','#3a2440');estrelas(t);duna(1120,50,5,'#2a1c3a');cratera(CX,1790,560,150,t,.8);gente(CX+430,1680,1,4,t);
- const k=mola(seg(u,.05,.45));if(k>0){g.save();g.translate(CX,560);g.scale(k,k);txt('VOCÊ CHEGARIA',0,0,96,'#fff');txt('NA BEIRADA?',0,125,120,'#ffd23e');g.restore()}balao(CX,900,mola(seg(t,TC-.05,TC+.35)))}
+ const k=mola(seg(u,.05,.45));if(k>0){g.save();g.translate(CX,560);g.scale(k,k);txt('TERIA CORAGEM',0,0,96,'#fff');txt('DE IR NA BEIRADA?',0,125,96,'#ffd23e');g.restore()}balao(CX,900,mola(seg(t,TC-.05,TC+.35)))}
 function quadro(t,n){limpa();treme(t,[.3,A[7],A[11],A[16]],()=>{t<S2?abre(t):t<S3?mapa(t):t<S4?sonda(t):t<S5?gasFogo(t):t<S6?satelite(t):t<S7?corte(t):t<S8?explorador(t):t<S9?chamas(t):t<TL?fim(t):marcaFM(t,TL)});CORTES.forEach(c=>flash(t,c));vinheta(.42);tituloDuplo(t,['O FOGO NO DESERTO','QUE NÃO APAGA'],TL);legenda(t,LEG);grao(n)}
