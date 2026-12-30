@@ -8,6 +8,7 @@ Canais: Mente Próspera (MP), Fora do Mapa (FM), Corte Seco (CS), Modo Hype (MH)
 - Criados os agentes da skill (pesquisador, checador, cenógrafo, revisor) e de gestão (analista por canal, caçador de cortes, auditor, CEO).
 - Plano do CEO 30/12: aprovadas todas as decisões que não gastam crédito (itens 1–10 menos o episódio novo do CC). Ver notas/rotina.md "DECISÕES DE 30/12".
 - Pendente do Diogo: apagar do Drive o JSON do client_secret do Google.
+- Coreia do Norte no teste de Parte 1 do FM: aceita como SÉRIE CURTA (só 8 cortes livres, ~3 dias). Se vencer, roda até acabar e passa para a 2ª colocada do teste, sem gastar crédito.
 
 ## 29/12
 - Fora do Mapa YouTube: fazer 2 vídeos animados por semana (skill laboratorio-videos). Primeiros roteiros: fm_natron (Lago Natron) e fm_centralia (Centralia). Próximos temas sugeridos: Dallol/Danakil (Etiópia) e Ilha Bouvet.
