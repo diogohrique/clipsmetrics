@@ -141,3 +141,9 @@ Para os animados (2 ou mais vídeos de uma vez), dividir o trabalho entre agente
 8. **lab-revisor**, um por vídeo: lista de problemas; corrigir e renderizar de novo.
 9. Mostrar ao Diogo e só agendar com o ok dele.
 Nenhum agente narra, agenda, usa Cut.Pro, gasta crédito ou recebe a chave do Gemini. Para um corte só ou tarefa pequena, fazer sem agentes.
+### Equipe de análise e gestão (30/12)
+- **analista-canal** (um por canal, em paralelo): relatório em `relatorios/agentes/` com o que viraliza, o que dá seguidor, temas e formatos para a semana. O **lab-pesquisador** e o **cacador-cortes** leem esse relatório antes de propor temas.
+- **cacador-cortes** (um por canal): vídeos-fonte e séries novas para cortes; só propõe, processar custa crédito e precisa do ok do Diogo.
+- **auditor**: erros, riscos e melhorias de cada setor (rotina, agendamentos, estoque, skill, dados, segurança).
+- **ceo**: junta analistas + auditoria + decisões e escreve o plano de ação da semana com as decisões que precisam do Diogo.
+- Ordem semanal (segunda): analistas e auditor em paralelo → CEO → plano mostrado ao Diogo → o que ele aprovar vira tarefa da rotina.
