@@ -4,6 +4,9 @@ Registro com data de tudo o que o Diogo decidiu. A rotina diária lê este arqui
 
 Canais: Mente Próspera (MP), Fora do Mapa (FM), Corte Seco (CS), Modo Hype (MH), Casos de Crime (CC) e o perfil pessoal @diogohrique.
 
+## 31/12
+- Campeonato Angela Sirino (estendido): "Posta a Angela no MP". O post da NOITE do MP (TT+IG+YT, a história de superação) passa a ser um corte da Angela, sempre com "#cutpro #turma14depsicanalise #psicanalise @angelasirino" em todas as redes, enquanto o campeonato estiver aberto. Já trocados 01–04/01. Evitar os cortes pesados (suicídio, abuso, morte detalhada) e os em que outra pessoa fala.
+
 ## 30/12
 - Criados os agentes da skill (pesquisador, checador, cenógrafo, revisor) e de gestão (analista por canal, caçador de cortes, auditor, CEO).
 - Plano do CEO 30/12: aprovadas todas as decisões que não gastam crédito (itens 1–10 menos o episódio novo do CC). Ver notas/rotina.md "DECISÕES DE 30/12".
