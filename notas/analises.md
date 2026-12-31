@@ -2,6 +2,11 @@
 
 As mais novas ficam no topo. Os números completos de cada dia estão em `relatorios/metricas/dados/`. Os relatórios semanais estão em `relatorios/semanal/`.
 
+## 31/12
+- Seguidores (vs 30/12): MP YT 163 (+3), FM IG 24 (+2), FM YT 66 (+1), CC TT +42, CC YT +1; MH YT parado em 39 apesar de 35,8 mil views em 7 dias.
+- 7 dias: MP YT 54 mil (mediana 1.319); MH YT 35,8 mil (1.310); FM YT mediana 1.010 sem zerados; CS TT mediana 606 (subindo); CC YT 39% zerados.
+- Campeonato Angela estendido: 5 vídeos (2 posts do MP) fora por falta das tags.
+
 ## 30/12
 - Seguidores (vs 29/12): MP YT 160 (+5), FM YT 65 (+4, primeiro ganho desde 10/12), MH YT 39 (+3), MH IG 3 (+1), CC TT +51, CC IG −1; resto parado.
 - 7 dias: MP YT 50 mil views (mediana 1.293); MH YT 26,6 mil (1.210); CC YT mediana 815 (28% zerados, Maníaco P9–12 ainda novos); CS TT mediana 545; FM YT mediana 929 com 43% zerados (animados com 0).

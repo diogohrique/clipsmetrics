@@ -3,6 +3,16 @@
  "alertas": [
   {
    "nivel": "alerta",
+   "titulo": "Campeonato Angela Sirino estendido: 5 vídeos fora do ranking",
+   "detalhe": "2 posts do MP (26/12 e 30/12) saíram sem as tags #cutpro #turma14depsicanalise #psicanalise @angelasirino. Diogo corrige à mão; daqui pra frente todo corte da Angela leva as tags."
+  },
+  {
+   "nivel": "alerta",
+   "titulo": "Casos de Crime YouTube: 39% de zerados",
+   "detalhe": "Mediana 682 em 7 dias. Conferir no YouTube Studio se há aviso (os Maníaco P9–12 seguiam com 0–5 views)."
+  },
+  {
+   "nivel": "alerta",
    "titulo": "Animados do FM: 0 views no YouTube, bons no TikTok e IG",
    "detalhe": "Analista do FM (30/12): Top 5 e Ilha das Cobras tiveram 0 views no YT, mas +47% e 2,9x a mediana no TT/IG. Desde 30/12 os 6 animados (Natron 04/01 a Hashima 18/01) vão nas 3 redes. Reavaliar em 05/01."
   },
@@ -40,8 +50,8 @@
    "fim": "2026-12-23",
    "pagamento": "R$1 a cada mil views, até R$200 por vídeo",
    "agendado_ate": "2026-12-23",
-   "status": "encerrado",
-   "obs": "Karina Bacchi como fonte desde 06/12; 23/12 fecha com JesusCopy. Depois: MP Joel Jota/Divã, CS Flow."
+   "status": "estendido",
+   "obs": "Estendido (31/12). 5 vídeos fora por falta das tags na descrição. Fim novo a confirmar."
   },
   {
    "nome": "Ícaro de Carvalho",
@@ -65,6 +75,13 @@
   }
  ],
  "tarefas": [
+  {
+   "quem": "Você",
+   "tarefa": "Corrigir a descrição dos 5 vídeos da Angela (links no chat de 31/12)",
+   "prazo": "hoje",
+   "status": "pendente",
+   "id": "angela-tags"
+  },
   {
    "quem": "Você",
    "tarefa": "Apagar do Drive o JSON do client_secret do Google",
@@ -139,35 +156,35 @@
  "estoque": [
   {
    "canal": "Casos de Crime",
-   "agendado_ate": "2027-01-03",
+   "agendado_ate": "2027-01-04",
    "cortes_prontos": 100,
    "dura_ate": "meados de janeiro",
    "obs": "Shannon P3, Clodimar P3, Idaho P2 em 03/01 (IG: P2/P2/P1). Esposa Perversa P4 de novo no YouTube em 03/01 (teste). Escolher o caso em 03/01 olhando a P4, não só a P1."
   },
   {
    "canal": "Fora do Mapa",
-   "agendado_ate": "2027-01-03",
+   "agendado_ate": "2027-01-04",
    "cortes_prontos": 520,
    "dura_ate": "início de janeiro",
-   "obs": "Congo P44–46 em 03/01; falta P47. Teste de Parte 1: Somália, Islândia, Amazônia, Coreia do Norte. Animados nas 3 redes 04/01–18/01. YT: perigo em 02/01."
+   "obs": "Congo termina em 04/01 (P47). Teste de Parte 1: Amazônia e Somália em 04/01; Coreia do Norte e Islândia em 05/01. Animados nas 3 redes 04/01–18/01."
   },
   {
    "canal": "Corte Seco",
-   "agendado_ate": "2027-01-03",
+   "agendado_ate": "2027-01-04",
    "cortes_prontos": 240,
    "dura_ate": "janeiro",
    "obs": "Teste \"Histórias do Rafael Portugal | Parte N\" no TikTok desde 03/01 (7 dias). IG 1/dia."
   },
   {
    "canal": "Mente Próspera",
-   "agendado_ate": "2027-01-03",
+   "agendado_ate": "2027-01-04",
    "cortes_prontos": 600,
    "dura_ate": "fevereiro",
    "obs": "Teste \"Pessoas difíceis | Parte N\" no TikTok desde 03/01. YT 4/dia; IG 1/dia."
   },
   {
    "canal": "Modo Hype",
-   "agendado_ate": "2027-01-03",
+   "agendado_ate": "2027-01-04",
    "cortes_prontos": 530,
    "dura_ate": "~09/01",
    "obs": "The Last of Us até P30 em 03/01 (22 restantes). IG 1/dia à noite desde 03/01. Próxima: Parte 1 de Metal Gear e Silent Hill em 08–10/01."

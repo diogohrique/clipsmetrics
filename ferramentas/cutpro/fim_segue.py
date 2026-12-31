@@ -9,7 +9,7 @@ def texto(canal,meta):
     m=re.search(r'Parte (\d+)',s)
     if canal in('FM','MH','CC') and m: return f'SEGUE PRA VER A PARTE {int(m.group(1))+1} 👉'
     return {'MP':'SEGUE PRA MAIS 🧠','CS':'SEGUE PRA RIR TODO DIA 😂','FMYT':'SEGUE PRA MAIS LUGARES ASSIM 🌍'}.get(canal)
-ESP={'127332038453370881':'SEGUE PRA VER O PRÓXIMO CASO 📁','127286726644867072':'SEGUE PRA MAIS CASOS 📁','127120378270715904':'AMANHÃ: SAGA THE LAST OF US 🍄'}
+ESP={'126024691181297664':'SEGUE PRA VER A PRÓXIMA SÉRIE 👉','127332038453370881':'SEGUE PRA VER O PRÓXIMO CASO 📁','127286726644867072':'SEGUE PRA MAIS CASOS 📁','127120378270715904':'AMANHÃ: SAGA THE LAST OF US 🍄'}
 def alvo():
     F=json.load(open('fila17.json'));lim=(dt.datetime.utcnow()+dt.timedelta(minutes=40)).strftime('%Y-%m-%dT%H:%M')
     out={}
