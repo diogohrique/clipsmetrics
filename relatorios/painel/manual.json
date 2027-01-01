@@ -3,13 +3,13 @@
  "alertas": [
   {
    "nivel": "alerta",
-   "titulo": "Campeonato Angela Sirino estendido: 5 vídeos fora do ranking",
-   "detalhe": "2 posts do MP (26/12 e 30/12) saíram sem as tags #cutpro #turma14depsicanalise #psicanalise @angelasirino. Diogo corrige à mão; daqui pra frente todo corte da Angela leva as tags."
+   "titulo": "Casos de Crime YouTube parou de distribuir desde 27/12",
+   "detalhe": "Maníaco P1–8 tiveram 600–1.300 views; da P9 (27/12) em diante, 0 a 10 views cada. O longo do trem teve 0. Mesmo padrão de 10–14/12. Conferir o YouTube Studio (avisos, conteúdo reutilizado, direitos autorais)."
   },
   {
    "nivel": "alerta",
-   "titulo": "Casos de Crime YouTube: 39% de zerados",
-   "detalhe": "Mediana 682 em 7 dias. Conferir no YouTube Studio se há aviso (os Maníaco P9–12 seguiam com 0–5 views)."
+   "titulo": "Campeonato Angela Sirino estendido: 5 vídeos fora do ranking",
+   "detalhe": "2 posts do MP (26/12 e 30/12) saíram sem as tags #cutpro #turma14depsicanalise #psicanalise @angelasirino. Diogo corrige à mão; daqui pra frente todo corte da Angela leva as tags."
   },
   {
    "nivel": "alerta",
@@ -156,35 +156,35 @@
  "estoque": [
   {
    "canal": "Casos de Crime",
-   "agendado_ate": "2027-01-04",
+   "agendado_ate": "2027-01-05",
    "cortes_prontos": 100,
    "dura_ate": "meados de janeiro",
    "obs": "Shannon P3, Clodimar P3, Idaho P2 em 03/01 (IG: P2/P2/P1). Esposa Perversa P4 de novo no YouTube em 03/01 (teste). Escolher o caso em 03/01 olhando a P4, não só a P1."
   },
   {
    "canal": "Fora do Mapa",
-   "agendado_ate": "2027-01-04",
+   "agendado_ate": "2027-01-05",
    "cortes_prontos": 520,
    "dura_ate": "início de janeiro",
    "obs": "Congo termina em 04/01 (P47). Teste de Parte 1: Amazônia e Somália em 04/01; Coreia do Norte e Islândia em 05/01. Animados nas 3 redes 04/01–18/01."
   },
   {
    "canal": "Corte Seco",
-   "agendado_ate": "2027-01-04",
+   "agendado_ate": "2027-01-05",
    "cortes_prontos": 240,
    "dura_ate": "janeiro",
    "obs": "Teste \"Histórias do Rafael Portugal | Parte N\" no TikTok desde 03/01 (7 dias). IG 1/dia."
   },
   {
    "canal": "Mente Próspera",
-   "agendado_ate": "2027-01-04",
+   "agendado_ate": "2027-01-05",
    "cortes_prontos": 600,
    "dura_ate": "fevereiro",
    "obs": "Teste \"Pessoas difíceis | Parte N\" no TikTok desde 03/01. YT 4/dia; IG 1/dia."
   },
   {
    "canal": "Modo Hype",
-   "agendado_ate": "2027-01-04",
+   "agendado_ate": "2027-01-05",
    "cortes_prontos": 530,
    "dura_ate": "~09/01",
    "obs": "The Last of Us até P30 em 03/01 (22 restantes). IG 1/dia à noite desde 03/01. Próxima: Parte 1 de Metal Gear e Silent Hill em 08–10/01."

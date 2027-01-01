@@ -2,6 +2,11 @@
 
 As mais novas ficam no topo. Os números completos de cada dia estão em `relatorios/metricas/dados/`. Os relatórios semanais estão em `relatorios/semanal/`.
 
+## 01/01
+- CC YouTube: da Maníaco P9 (27/12) em diante, todos os Shorts com 0–10 views (P1–8: 618–1.324). Longo do trem: 0. Mediana 7 dias caiu para 8 (53% zerados). Mesmo padrão da pausa de 10–14/12. Pedir ao Diogo para olhar o YouTube Studio.
+- Seguidores (vs 31/12): MP YT 167 (+4), FM YT 69 (+3), MH YT 40 (+1), CS TT 35 (+1), CC TT +28.
+- 7 dias: MP YT 55,9 mil (mediana 1.397); MH YT 33,8 mil; FM YT mediana 1.097; FM IG 11,5 mil.
+
 ## 31/12
 - Seguidores (vs 30/12): MP YT 163 (+3), FM IG 24 (+2), FM YT 66 (+1), CC TT +42, CC YT +1; MH YT parado em 39 apesar de 35,8 mil views em 7 dias.
 - 7 dias: MP YT 54 mil (mediana 1.319); MH YT 35,8 mil (1.310); FM YT mediana 1.010 sem zerados; CS TT mediana 606 (subindo); CC YT 39% zerados.
