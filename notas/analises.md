@@ -3,7 +3,7 @@
 As mais novas ficam no topo. Os números completos de cada dia estão em `relatorios/metricas/dados/`. Os relatórios semanais estão em `relatorios/semanal/`.
 
 ## 01/01
-- CC YouTube: da Maníaco P9 (27/12) em diante, todos os Shorts com 0–10 views (P1–8: 618–1.324). Longo do trem: 0. Mediana 7 dias caiu para 8 (53% zerados). Mesmo padrão da pausa de 10–14/12. Pedir ao Diogo para olhar o YouTube Studio.
+- CC YouTube: da Maníaco P9 (27/12) em diante, todos os Shorts com 0–10 views (P1–8: 618–1.324). Longo do trem: 0. Mediana 7 dias caiu para 8 (53% zerados). Mesmo padrão da pausa de 10–14/12. Diogo conferiu o YouTube Studio em 01/01: sem aviso. Seguir postando (em 10–14/12 voltou sozinho quando o caso mudou) e reavaliar em 04/01; se os casos novos (Shannon/Clodimar/Idaho, no ar desde 01/01) também ficarem com 0–10 views, propor pausa de 3–4 dias no YouTube do CC.
 - Seguidores (vs 31/12): MP YT 167 (+4), FM YT 69 (+3), MH YT 40 (+1), CS TT 35 (+1), CC TT +28.
 - 7 dias: MP YT 55,9 mil (mediana 1.397); MH YT 33,8 mil; FM YT mediana 1.097; FM IG 11,5 mil.
 
