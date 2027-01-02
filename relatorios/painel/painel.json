@@ -4,17 +4,17 @@
    "canal": "Casos de Crime",
    "rede": "instagram",
    "posts": 18,
-   "views": 1203,
-   "mediana": 76,
-   "zerados_pct": 28,
-   "ig_tempo_s": 10.0
+   "views": 1322,
+   "mediana": 96,
+   "zerados_pct": 17,
+   "ig_tempo_s": 11.0
   },
   {
    "canal": "Casos de Crime",
    "rede": "tiktok",
    "posts": 19,
-   "views": 9792,
-   "mediana": 285,
+   "views": 8977,
+   "mediana": 202,
    "zerados_pct": 0,
    "ig_tempo_s": null
   },
@@ -22,44 +22,44 @@
    "canal": "Casos de Crime",
    "rede": "youtube",
    "posts": 19,
-   "views": 7782,
-   "mediana": 8,
-   "zerados_pct": 37,
+   "views": 4813,
+   "mediana": 7,
+   "zerados_pct": 42,
    "ig_tempo_s": null
   },
   {
    "canal": "Corte Seco",
    "rede": "instagram",
    "posts": 6,
-   "views": 994,
-   "mediana": 156,
+   "views": 1047,
+   "mediana": 166,
    "zerados_pct": 0,
-   "ig_tempo_s": 17.6
+   "ig_tempo_s": 18.8
   },
   {
    "canal": "Corte Seco",
    "rede": "tiktok",
-   "posts": 17,
-   "views": 10285,
-   "mediana": 545,
+   "posts": 18,
+   "views": 10875,
+   "mediana": 538,
    "zerados_pct": 0,
    "ig_tempo_s": null
   },
   {
    "canal": "Fora do Mapa",
    "rede": "instagram",
+   "posts": 22,
+   "views": 13015,
+   "mediana": 166,
+   "zerados_pct": 0,
+   "ig_tempo_s": 16.2
+  },
+  {
+   "canal": "Fora do Mapa",
+   "rede": "tiktok",
    "posts": 21,
-   "views": 11505,
-   "mediana": 162,
-   "zerados_pct": 0,
-   "ig_tempo_s": 16.7
-  },
-  {
-   "canal": "Fora do Mapa",
-   "rede": "tiktok",
-   "posts": 20,
-   "views": 5206,
-   "mediana": 228,
+   "views": 5757,
+   "mediana": 260,
    "zerados_pct": 0,
    "ig_tempo_s": null
   },
@@ -67,8 +67,8 @@
    "canal": "Fora do Mapa",
    "rede": "youtube",
    "posts": 6,
-   "views": 5673,
-   "mediana": 1097,
+   "views": 5908,
+   "mediana": 1202,
    "zerados_pct": 0,
    "ig_tempo_s": null
   },
@@ -76,26 +76,26 @@
    "canal": "Mente Próspera",
    "rede": "instagram",
    "posts": 6,
-   "views": 185,
+   "views": 231,
    "mediana": 5,
    "zerados_pct": 50,
-   "ig_tempo_s": 10.4
+   "ig_tempo_s": 11.8
   },
   {
    "canal": "Mente Próspera",
    "rede": "tiktok",
    "posts": 19,
-   "views": 6455,
-   "mediana": 351,
+   "views": 5980,
+   "mediana": 318,
    "zerados_pct": 0,
    "ig_tempo_s": null
   },
   {
    "canal": "Mente Próspera",
    "rede": "youtube",
-   "posts": 21,
-   "views": 55949,
-   "mediana": 1397,
+   "posts": 22,
+   "views": 35403,
+   "mediana": 1264,
    "zerados_pct": 0,
    "ig_tempo_s": null
   },
@@ -103,17 +103,17 @@
    "canal": "Modo Hype",
    "rede": "instagram",
    "posts": 18,
-   "views": 2241,
-   "mediana": 141,
-   "zerados_pct": 11,
-   "ig_tempo_s": 14.1
+   "views": 2276,
+   "mediana": 148,
+   "zerados_pct": 17,
+   "ig_tempo_s": 12.4
   },
   {
    "canal": "Modo Hype",
    "rede": "youtube",
    "posts": 18,
-   "views": 33818,
-   "mediana": 1184,
+   "views": 36231,
+   "mediana": 1322,
    "zerados_pct": 0,
    "ig_tempo_s": null
   }
@@ -122,28 +122,28 @@
   {
    "canal": "Casos de Crime",
    "inscritos": 597,
-   "views_7d": 7782,
-   "pct_assistido": null,
-   "duracao_media_s": null,
-   "ganhos": 10,
-   "perdidos": 0
-  },
-  {
-   "canal": "Fora do Mapa",
-   "inscritos": 69,
-   "views_7d": 5673,
+   "views_7d": 4813,
    "pct_assistido": null,
    "duracao_media_s": null,
    "ganhos": 8,
    "perdidos": 0
   },
   {
-   "canal": "Mente Próspera",
-   "inscritos": 167,
-   "views_7d": 55949,
+   "canal": "Fora do Mapa",
+   "inscritos": 73,
+   "views_7d": 5908,
    "pct_assistido": null,
    "duracao_media_s": null,
-   "ganhos": 71,
+   "ganhos": 12,
+   "perdidos": 0
+  },
+  {
+   "canal": "Mente Próspera",
+   "inscritos": 181,
+   "views_7d": 35403,
+   "pct_assistido": null,
+   "duracao_media_s": null,
+   "ganhos": 81,
    "perdidos": 0
   },
   {
@@ -157,8 +157,8 @@
   },
   {
    "canal": "Modo Hype",
-   "inscritos": 40,
-   "views_7d": 33818,
+   "inscritos": 43,
+   "views_7d": 36231,
    "pct_assistido": null,
    "duracao_media_s": null,
    "ganhos": 15,
@@ -166,84 +166,6 @@
   }
  ],
  "views_dia": [
-  {
-   "data": "2026-12-18",
-   "canal": "Casos de Crime",
-   "rede": "instagram",
-   "views": 326
-  },
-  {
-   "data": "2026-12-18",
-   "canal": "Casos de Crime",
-   "rede": "tiktok",
-   "views": 732
-  },
-  {
-   "data": "2026-12-18",
-   "canal": "Casos de Crime",
-   "rede": "youtube",
-   "views": 8
-  },
-  {
-   "data": "2026-12-18",
-   "canal": "Corte Seco",
-   "rede": "instagram",
-   "views": 512
-  },
-  {
-   "data": "2026-12-18",
-   "canal": "Corte Seco",
-   "rede": "tiktok",
-   "views": 1588
-  },
-  {
-   "data": "2026-12-18",
-   "canal": "Fora do Mapa",
-   "rede": "instagram",
-   "views": 1468
-  },
-  {
-   "data": "2026-12-18",
-   "canal": "Fora do Mapa",
-   "rede": "tiktok",
-   "views": 1081
-  },
-  {
-   "data": "2026-12-18",
-   "canal": "Fora do Mapa",
-   "rede": "youtube",
-   "views": 1013
-  },
-  {
-   "data": "2026-12-18",
-   "canal": "Mente Próspera",
-   "rede": "instagram",
-   "views": 25
-  },
-  {
-   "data": "2026-12-18",
-   "canal": "Mente Próspera",
-   "rede": "tiktok",
-   "views": 601
-  },
-  {
-   "data": "2026-12-18",
-   "canal": "Mente Próspera",
-   "rede": "youtube",
-   "views": 3250
-  },
-  {
-   "data": "2026-12-18",
-   "canal": "Modo Hype",
-   "rede": "instagram",
-   "views": 439
-  },
-  {
-   "data": "2026-12-18",
-   "canal": "Modo Hype",
-   "rede": "youtube",
-   "views": 2400
-  },
   {
    "data": "2026-12-19",
    "canal": "Casos de Crime",
@@ -800,7 +722,7 @@
    "data": "2026-12-26",
    "canal": "Casos de Crime",
    "rede": "tiktok",
-   "views": 4835
+   "views": 4876
   },
   {
    "data": "2026-12-26",
@@ -830,13 +752,13 @@
    "data": "2026-12-26",
    "canal": "Fora do Mapa",
    "rede": "tiktok",
-   "views": 847
+   "views": 1014
   },
   {
    "data": "2026-12-26",
    "canal": "Fora do Mapa",
    "rede": "youtube",
-   "views": 13
+   "views": 17
   },
   {
    "data": "2026-12-26",
@@ -848,13 +770,13 @@
    "data": "2026-12-26",
    "canal": "Mente Próspera",
    "rede": "tiktok",
-   "views": 1142
+   "views": 1147
   },
   {
    "data": "2026-12-26",
    "canal": "Mente Próspera",
    "rede": "youtube",
-   "views": 4523
+   "views": 4529
   },
   {
    "data": "2026-12-26",
@@ -866,19 +788,19 @@
    "data": "2026-12-26",
    "canal": "Modo Hype",
    "rede": "youtube",
-   "views": 3805
+   "views": 3806
   },
   {
    "data": "2026-12-27",
    "canal": "Casos de Crime",
    "rede": "instagram",
-   "views": 244
+   "views": 245
   },
   {
    "data": "2026-12-27",
    "canal": "Casos de Crime",
    "rede": "tiktok",
-   "views": 1028
+   "views": 1040
   },
   {
    "data": "2026-12-27",
@@ -908,13 +830,13 @@
    "data": "2026-12-27",
    "canal": "Fora do Mapa",
    "rede": "tiktok",
-   "views": 1128
+   "views": 1143
   },
   {
    "data": "2026-12-27",
    "canal": "Fora do Mapa",
    "rede": "youtube",
-   "views": 1226
+   "views": 1227
   },
   {
    "data": "2026-12-27",
@@ -926,13 +848,13 @@
    "data": "2026-12-27",
    "canal": "Mente Próspera",
    "rede": "tiktok",
-   "views": 1077
+   "views": 1079
   },
   {
    "data": "2026-12-27",
    "canal": "Mente Próspera",
    "rede": "youtube",
-   "views": 4477
+   "views": 4485
   },
   {
    "data": "2026-12-27",
@@ -944,19 +866,19 @@
    "data": "2026-12-27",
    "canal": "Modo Hype",
    "rede": "youtube",
-   "views": 5667
+   "views": 5670
   },
   {
    "data": "2026-12-28",
    "canal": "Casos de Crime",
    "rede": "instagram",
-   "views": 231
+   "views": 233
   },
   {
    "data": "2026-12-28",
    "canal": "Casos de Crime",
    "rede": "tiktok",
-   "views": 1058
+   "views": 1080
   },
   {
    "data": "2026-12-28",
@@ -980,7 +902,7 @@
    "data": "2026-12-28",
    "canal": "Fora do Mapa",
    "rede": "instagram",
-   "views": 1099
+   "views": 1100
   },
   {
    "data": "2026-12-28",
@@ -992,7 +914,7 @@
    "data": "2026-12-28",
    "canal": "Fora do Mapa",
    "rede": "youtube",
-   "views": 1018
+   "views": 1020
   },
   {
    "data": "2026-12-28",
@@ -1010,7 +932,7 @@
    "data": "2026-12-28",
    "canal": "Mente Próspera",
    "rede": "youtube",
-   "views": 4079
+   "views": 4131
   },
   {
    "data": "2026-12-28",
@@ -1022,19 +944,19 @@
    "data": "2026-12-28",
    "canal": "Modo Hype",
    "rede": "youtube",
-   "views": 6946
+   "views": 6969
   },
   {
    "data": "2026-12-29",
    "canal": "Casos de Crime",
    "rede": "instagram",
-   "views": 187
+   "views": 188
   },
   {
    "data": "2026-12-29",
    "canal": "Casos de Crime",
    "rede": "tiktok",
-   "views": 733
+   "views": 754
   },
   {
    "data": "2026-12-29",
@@ -1052,25 +974,25 @@
    "data": "2026-12-29",
    "canal": "Corte Seco",
    "rede": "tiktok",
-   "views": 1685
+   "views": 1691
   },
   {
    "data": "2026-12-29",
    "canal": "Fora do Mapa",
    "rede": "instagram",
-   "views": 2308
+   "views": 2313
   },
   {
    "data": "2026-12-29",
    "canal": "Fora do Mapa",
    "rede": "tiktok",
-   "views": 854
+   "views": 858
   },
   {
    "data": "2026-12-29",
    "canal": "Fora do Mapa",
    "rede": "youtube",
-   "views": 1237
+   "views": 1239
   },
   {
    "data": "2026-12-29",
@@ -1082,13 +1004,13 @@
    "data": "2026-12-29",
    "canal": "Mente Próspera",
    "rede": "tiktok",
-   "views": 1220
+   "views": 1328
   },
   {
    "data": "2026-12-29",
    "canal": "Mente Próspera",
    "rede": "youtube",
-   "views": 7541
+   "views": 7749
   },
   {
    "data": "2026-12-29",
@@ -1100,7 +1022,7 @@
    "data": "2026-12-29",
    "canal": "Modo Hype",
    "rede": "youtube",
-   "views": 11703
+   "views": 11789
   },
   {
    "data": "2026-12-30",
@@ -1112,7 +1034,7 @@
    "data": "2026-12-30",
    "canal": "Casos de Crime",
    "rede": "tiktok",
-   "views": 616
+   "views": 693
   },
   {
    "data": "2026-12-30",
@@ -1130,25 +1052,25 @@
    "data": "2026-12-30",
    "canal": "Corte Seco",
    "rede": "tiktok",
-   "views": 1849
+   "views": 1858
   },
   {
    "data": "2026-12-30",
    "canal": "Fora do Mapa",
    "rede": "instagram",
-   "views": 3042
+   "views": 3049
   },
   {
    "data": "2026-12-30",
    "canal": "Fora do Mapa",
    "rede": "tiktok",
-   "views": 612
+   "views": 614
   },
   {
    "data": "2026-12-30",
    "canal": "Fora do Mapa",
    "rede": "youtube",
-   "views": 1176
+   "views": 1194
   },
   {
    "data": "2026-12-30",
@@ -1160,13 +1082,13 @@
    "data": "2026-12-30",
    "canal": "Mente Próspera",
    "rede": "tiktok",
-   "views": 665
+   "views": 676
   },
   {
    "data": "2026-12-30",
    "canal": "Mente Próspera",
    "rede": "youtube",
-   "views": 4611
+   "views": 5014
   },
   {
    "data": "2026-12-30",
@@ -1178,192 +1100,270 @@
    "data": "2026-12-30",
    "canal": "Modo Hype",
    "rede": "youtube",
-   "views": 2989
+   "views": 3122
   },
   {
    "data": "2026-12-31",
    "canal": "Casos de Crime",
    "rede": "instagram",
-   "views": 108
+   "views": 122
   },
   {
    "data": "2026-12-31",
    "canal": "Casos de Crime",
    "rede": "tiktok",
-   "views": 461
+   "views": 534
   },
   {
    "data": "2026-12-31",
    "canal": "Casos de Crime",
    "rede": "youtube",
-   "views": 9
+   "views": 19
   },
   {
    "data": "2026-12-31",
    "canal": "Corte Seco",
    "rede": "instagram",
-   "views": 208
+   "views": 210
   },
   {
    "data": "2026-12-31",
    "canal": "Corte Seco",
    "rede": "tiktok",
-   "views": 1775
+   "views": 1827
   },
   {
    "data": "2026-12-31",
    "canal": "Fora do Mapa",
    "rede": "instagram",
-   "views": 3078
+   "views": 3110
   },
   {
    "data": "2026-12-31",
    "canal": "Fora do Mapa",
    "rede": "tiktok",
-   "views": 622
+   "views": 1300
   },
   {
    "data": "2026-12-31",
    "canal": "Fora do Mapa",
    "rede": "youtube",
-   "views": 1055
+   "views": 1211
   },
   {
    "data": "2026-12-31",
    "canal": "Mente Próspera",
    "rede": "instagram",
-   "views": 176
+   "views": 177
   },
   {
    "data": "2026-12-31",
    "canal": "Mente Próspera",
    "rede": "tiktok",
-   "views": 457
+   "views": 679
   },
   {
    "data": "2026-12-31",
    "canal": "Mente Próspera",
    "rede": "youtube",
-   "views": 3579
+   "views": 9495
   },
   {
    "data": "2026-12-31",
    "canal": "Modo Hype",
    "rede": "instagram",
-   "views": 319
+   "views": 321
   },
   {
    "data": "2026-12-31",
    "canal": "Modo Hype",
    "rede": "youtube",
-   "views": 3686
+   "views": 4875
+  },
+  {
+   "data": "2027-01-01",
+   "canal": "Casos de Crime",
+   "rede": "instagram",
+   "views": 134
+  },
+  {
+   "data": "2027-01-01",
+   "canal": "Casos de Crime",
+   "rede": "tiktok",
+   "views": 1572
+  },
+  {
+   "data": "2027-01-01",
+   "canal": "Casos de Crime",
+   "rede": "youtube",
+   "views": 6
+  },
+  {
+   "data": "2027-01-01",
+   "canal": "Corte Seco",
+   "rede": "instagram",
+   "views": 156
+  },
+  {
+   "data": "2027-01-01",
+   "canal": "Corte Seco",
+   "rede": "tiktok",
+   "views": 1046
+  },
+  {
+   "data": "2027-01-01",
+   "canal": "Fora do Mapa",
+   "rede": "instagram",
+   "views": 3066
+  },
+  {
+   "data": "2027-01-01",
+   "canal": "Fora do Mapa",
+   "rede": "tiktok",
+   "views": 982
+  },
+  {
+   "data": "2027-01-01",
+   "canal": "Fora do Mapa",
+   "rede": "youtube",
+   "views": 1073
+  },
+  {
+   "data": "2027-01-01",
+   "canal": "Mente Próspera",
+   "rede": "instagram",
+   "views": 0
+  },
+  {
+   "data": "2027-01-01",
+   "canal": "Mente Próspera",
+   "rede": "tiktok",
+   "views": 986
+  },
+  {
+   "data": "2027-01-01",
+   "canal": "Mente Próspera",
+   "rede": "youtube",
+   "views": 5275
+  },
+  {
+   "data": "2027-01-01",
+   "canal": "Modo Hype",
+   "rede": "instagram",
+   "views": 339
+  },
+  {
+   "data": "2027-01-01",
+   "canal": "Modo Hype",
+   "rede": "youtube",
+   "views": 3705
   }
  ],
  "top": [
   {
-   "canal": "Mente Próspera",
-   "rede": "youtube",
-   "titulo": "O teste da amizade verdadeira 🤝 #shorts",
-   "views": 26774,
-   "id": "K6jVYx5tCKQ"
-  },
-  {
    "canal": "Modo Hype",
    "rede": "youtube",
    "titulo": "O episódio que dividiu os fãs ⚔️ | The Last of Us Parte 14 #shorts",
-   "views": 9484,
+   "views": 9548,
    "id": "zP_bwewxt_w"
+  },
+  {
+   "canal": "Mente Próspera",
+   "rede": "youtube",
+   "titulo": "Quem fica do seu lado quando você cai 💔 #shorts",
+   "views": 7153,
+   "id": "yY2xjmW8JAw"
   },
   {
    "canal": "Modo Hype",
    "rede": "youtube",
    "titulo": "O invasor era o Frank 🔫 | The Last of Us Parte 11 #shorts",
-   "views": 4305,
+   "views": 4324,
    "id": "rYvBaUK0MCc"
   },
   {
    "canal": "Mente Próspera",
    "rede": "youtube",
    "titulo": "Um professor mudou a vida dele 🎭 #shorts",
-   "views": 4253,
+   "views": 4273,
    "id": "-YLoJ5EuJtE"
   },
   {
    "canal": "Casos de Crime",
    "rede": "tiktok",
    "titulo": "Caso Maníaco do DF Parte 4: outra mulher, Genir, sai do condomínio ru....",
-   "views": 4216,
+   "views": 4251,
    "id": "7723639774564748562"
-  },
-  {
-   "canal": "Mente Próspera",
-   "rede": "youtube",
-   "titulo": "Amor x paixão ❤️ #shorts",
-   "views": 2676,
-   "id": "WysxVWIVn70"
   },
   {
    "canal": "Modo Hype",
    "rede": "youtube",
    "titulo": "A mordida da Ellie 🦠 | The Last of Us Parte 7 #shorts",
-   "views": 2512,
+   "views": 2515,
    "id": "1l8YagMd1I0"
   },
   {
    "canal": "Mente Próspera",
    "rede": "youtube",
    "titulo": "Cuidado com quem faz tudo por sucesso 😨 #shorts",
-   "views": 2288,
+   "views": 2290,
    "id": "z6Oo5qVBNbw"
+  },
+  {
+   "canal": "Modo Hype",
+   "rede": "youtube",
+   "titulo": "O sangue da Ellie 🩸 | The Last of Us Parte 19 #shorts",
+   "views": 2271,
+   "id": "U3SQKng0_9M"
   },
   {
    "canal": "Mente Próspera",
    "rede": "youtube",
    "titulo": "Quando os pais perdem o encanto pelos filhos 👨‍👩‍👧 #shorts",
-   "views": 1884,
+   "views": 2031,
    "id": "9n5GUHYjDeE"
   },
   {
    "canal": "Mente Próspera",
    "rede": "youtube",
    "titulo": "Ela chorava no carro antes de entrar em casa 💪 #shorts",
-   "views": 1833,
+   "views": 1872,
    "id": "6lunmu5uoIU"
   },
   {
    "canal": "Mente Próspera",
    "rede": "youtube",
-   "titulo": "A risada na sala da UTI 😂 #shorts",
-   "views": 1711,
-   "id": "_dH0WjQrTUk"
+   "titulo": "Quem nunca admite o erro 🙄 #shorts",
+   "views": 1785,
+   "id": "COqYEOrRKwI"
   },
   {
    "canal": "Modo Hype",
    "rede": "youtube",
-   "titulo": "O sangue da Ellie 🩸 | The Last of Us Parte 19 #shorts",
-   "views": 1700,
-   "id": "U3SQKng0_9M"
+   "titulo": "\"Você não é minha filha\" 💔 | The Last of Us Parte 22 #shorts",
+   "views": 1751,
+   "id": "oQQEODLrL9A"
   },
   {
    "canal": "Mente Próspera",
    "rede": "youtube",
    "titulo": "Seu filho percebe toda briga 👧 #shorts",
-   "views": 1685,
+   "views": 1719,
    "id": "tEw8m04salA"
+  },
+  {
+   "canal": "Mente Próspera",
+   "rede": "youtube",
+   "titulo": "A risada na sala da UTI 😂 #shorts",
+   "views": 1713,
+   "id": "_dH0WjQrTUk"
   },
   {
    "canal": "Modo Hype",
    "rede": "youtube",
    "titulo": "Os estágios do infectado 🧟 | The Last of Us Parte 4 #shorts",
-   "views": 1668,
+   "views": 1669,
    "id": "hC9o38ARNzY"
-  },
-  {
-   "canal": "Mente Próspera",
-   "rede": "youtube",
-   "titulo": "Quem fica do seu lado quando você cai 💔 #shorts",
-   "views": 1615,
-   "id": "yY2xjmW8JAw"
   }
  ],
  "seguidores_hist": [
@@ -4432,6 +4432,90 @@
    "canal": "Modo Hype",
    "rede": "youtube",
    "seguidores": 40
+  },
+  {
+   "data": "2027-01-02",
+   "canal": "Casos de Crime",
+   "rede": "instagram",
+   "seguidores": 141
+  },
+  {
+   "data": "2027-01-02",
+   "canal": "Casos de Crime",
+   "rede": "tiktok",
+   "seguidores": 86711
+  },
+  {
+   "data": "2027-01-02",
+   "canal": "Casos de Crime",
+   "rede": "youtube",
+   "seguidores": 597
+  },
+  {
+   "data": "2027-01-02",
+   "canal": "Corte Seco",
+   "rede": "instagram",
+   "seguidores": 3
+  },
+  {
+   "data": "2027-01-02",
+   "canal": "Corte Seco",
+   "rede": "tiktok",
+   "seguidores": 35
+  },
+  {
+   "data": "2027-01-02",
+   "canal": "Corte Seco",
+   "rede": "youtube",
+   "seguidores": 0
+  },
+  {
+   "data": "2027-01-02",
+   "canal": "Fora do Mapa",
+   "rede": "instagram",
+   "seguidores": 28
+  },
+  {
+   "data": "2027-01-02",
+   "canal": "Fora do Mapa",
+   "rede": "tiktok",
+   "seguidores": 13
+  },
+  {
+   "data": "2027-01-02",
+   "canal": "Fora do Mapa",
+   "rede": "youtube",
+   "seguidores": 73
+  },
+  {
+   "data": "2027-01-02",
+   "canal": "Mente Próspera",
+   "rede": "instagram",
+   "seguidores": 1
+  },
+  {
+   "data": "2027-01-02",
+   "canal": "Mente Próspera",
+   "rede": "tiktok",
+   "seguidores": 25
+  },
+  {
+   "data": "2027-01-02",
+   "canal": "Mente Próspera",
+   "rede": "youtube",
+   "seguidores": 181
+  },
+  {
+   "data": "2027-01-02",
+   "canal": "Modo Hype",
+   "rede": "instagram",
+   "seguidores": 3
+  },
+  {
+   "data": "2027-01-02",
+   "canal": "Modo Hype",
+   "rede": "youtube",
+   "seguidores": 43
   }
  ],
  "alertas": [
@@ -4443,7 +4527,7 @@
   {
    "nivel": "alerta",
    "titulo": "Casos de Crime YouTube parou de distribuir desde 27/12",
-   "detalhe": "Maníaco P1–8 tiveram 600–1.300 views; da P9 (27/12) em diante, 0 a 10 views cada. O longo do trem teve 0. Mesmo padrão de 10–14/12. Conferir o YouTube Studio (avisos, conteúdo reutilizado, direitos autorais)."
+   "detalhe": "Sem aviso no Studio (Diogo conferiu 01/01). Casos novos também com 1–3 views no YouTube (Shannon P1 1, Clodimar P1 3), enquanto no TikTok fizeram ~200. Proposta: pausar o YouTube do CC por 3–4 dias."
   },
   {
    "nivel": "alerta",
@@ -4595,35 +4679,35 @@
  "estoque": [
   {
    "canal": "Casos de Crime",
-   "agendado_ate": "2027-01-05",
+   "agendado_ate": "2027-01-06",
    "cortes_prontos": 100,
    "dura_ate": "meados de janeiro",
    "obs": "Shannon P3, Clodimar P3, Idaho P2 em 03/01 (IG: P2/P2/P1). Esposa Perversa P4 de novo no YouTube em 03/01 (teste). Escolher o caso em 03/01 olhando a P4, não só a P1."
   },
   {
    "canal": "Fora do Mapa",
-   "agendado_ate": "2027-01-05",
+   "agendado_ate": "2027-01-06",
    "cortes_prontos": 520,
    "dura_ate": "início de janeiro",
    "obs": "Congo termina em 04/01 (P47). Teste de Parte 1: Amazônia e Somália em 04/01; Coreia do Norte e Islândia em 05/01. Animados nas 3 redes 04/01–18/01."
   },
   {
    "canal": "Corte Seco",
-   "agendado_ate": "2027-01-05",
+   "agendado_ate": "2027-01-06",
    "cortes_prontos": 240,
    "dura_ate": "janeiro",
    "obs": "Teste \"Histórias do Rafael Portugal | Parte N\" no TikTok desde 03/01 (7 dias). IG 1/dia."
   },
   {
    "canal": "Mente Próspera",
-   "agendado_ate": "2027-01-05",
+   "agendado_ate": "2027-01-06",
    "cortes_prontos": 600,
    "dura_ate": "fevereiro",
    "obs": "Teste \"Pessoas difíceis | Parte N\" no TikTok desde 03/01. YT 4/dia; IG 1/dia."
   },
   {
    "canal": "Modo Hype",
-   "agendado_ate": "2027-01-05",
+   "agendado_ate": "2027-01-06",
    "cortes_prontos": 530,
    "dura_ate": "~09/01",
    "obs": "The Last of Us até P30 em 03/01 (22 restantes). IG 1/dia à noite desde 03/01. Próxima: Parte 1 de Metal Gear e Silent Hill em 08–10/01."
@@ -4675,8 +4759,8 @@
  ],
  "_meta": [
   {
-   "atualizado": "2027-01-01T12:22:14Z",
-   "base": "posts-2027-01-01.json"
+   "atualizado": "2027-01-02T12:21:31Z",
+   "base": "posts-2027-01-02.json"
   }
  ]
 }
